@@ -82,11 +82,12 @@ FEATURES = [
     ('🖍️', 'Colour and share verses', 'Tap verses to colour them, copy them, or share them as text or a beautiful picture.'),
     ('📱', 'Any screen', 'Works upright or sideways, on phones and tablets.'),
     ('📜', 'The whole Bible', 'All 66 books with section headings, the words of Jesus in red, notes, saved verses, related verses and search.'),
-    ('🇬🇭', 'English and Twi', 'Use the app and read the Bible in English or Asante Twi. More languages are coming.'),
+    ('🌍', 'English, Twi and French', 'Use the app and read the Bible in English, Asante Twi or French (Louis Segond 1910). More languages are coming.'),
 ]
 
 # Newest first. Add a line here with every app update.
 RELEASES = [
+    ('0.9.7', 'November 2026', 'Ninth Hour now speaks French: choose Français in Settings for the whole app, the prayers and the full Bible in the Louis Segond 1910, with the words of Jesus in red. Listening in French is coming soon.'),
     ('0.9.6', 'November 2026', 'Ninth Hour now tells you when a new version is ready and updates in the background while you carry on, so you always have the latest.'),
     ('0.9.5', 'November 2026', 'In English, the highlighted verse now follows Bob Souer\u2019s voice as he reads.'),
     ('0.9.4', 'November 2026', 'Today\u2019s word is simpler: read the verse yourself, with a short saying to think on underneath, and share it with one tap.'),

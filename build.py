@@ -4,6 +4,7 @@ import pathlib
 ROOT = pathlib.Path(__file__).parent
 LEGAL = pathlib.Path('/home/claude/ninth-hour/legal')
 PLAY = 'https://play.google.com/store/apps/details?id=org.ninthhour.app'
+APPSTORE = 'https://apps.apple.com/app/id6839584853'
 
 CSS = """
 :root{--bg:#0B1026;--gold:#F5C451;--peach:#FFB38A;--rose:#B3577A;--violet:#2A1E5C;--text:#F4EFE6;--muted:#C9C3D9;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12)}
@@ -87,6 +88,7 @@ FEATURES = [
 
 # Newest first. Add a line here with every app update.
 RELEASES = [
+    ('0.9.8', 'November 2026', 'A new welcome: the first time you open Ninth Hour, night turns to dawn, a bell rings, and a glowing light leads you through a few slow breaths before you begin. Ninth Hour is now on iPhone too.'),
     ('0.9.7', 'November 2026', 'Ninth Hour now speaks French: choose Français in Settings for the whole app, the prayers and the full Bible in the Louis Segond 1910, with the words of Jesus in red. Listening in French is coming soon.'),
     ('0.9.6', 'November 2026', 'Ninth Hour now tells you when a new version is ready and updates in the background while you carry on, so you always have the latest.'),
     ('0.9.5', 'November 2026', 'In English, the highlighted verse now follows Bob Souer\u2019s voice as he reads.'),
@@ -111,8 +113,8 @@ home = f"""
 <section class="hero"><div class="wrap">
 <div><h1>Ninth Hour</h1><p class="tag">Prayer &amp; Devotion</p>
 <p class="lead">Pray at the hours God's people have kept since Bible times, and read His Word every day. A calm, beautiful companion for your walk with God.</p>
-<a class="btn" href="{PLAY}">▶ Get it on Google Play</a>
-<p class="small">Android now &middot; iPhone coming soon &middot; 7-day free trial of Premium</p></div>
+<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a>
+<p class="small">Android &amp; iPhone &middot; 7-day free trial of Premium</p></div>
 <img class="phone" src="img/1-today.jpg" alt="Ninth Hour Today screen" width="300">
 </div></section>
 

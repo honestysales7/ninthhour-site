@@ -82,12 +82,16 @@ FEATURES = [
     ('🔊', 'Listen to the Word', 'Hear each chapter read aloud by a professional Bible narrator, slower or faster.'),
     ('🖍️', 'Colour and share verses', 'Tap verses to colour them, copy them, or share them as text or a beautiful picture.'),
     ('📱', 'Any screen', 'Works upright or sideways, on phones and tablets.'),
+    ('📝', 'Prayer list', 'Write down what you are praying for. Your requests come round in your times of prayer, and you can look back on the prayers God has answered.'),
+    ('⏰', 'A pattern for every hour', 'Mornings to offer the day, the Lord’s Prayer line by line at midday, and a quiet look back over the day at night.'),
     ('📜', 'The whole Bible', 'All 66 books with section headings, the words of Jesus in red, notes, saved verses, related verses and search.'),
+    ('🎧', 'Listen anywhere', 'Start the reading from any verse, and pause or carry on from your lock screen or headphones.'),
     ('🌍', 'English, Twi and French', 'Use the app and read the Bible in English, Asante Twi or French (Louis Segond 1910). More languages are coming.'),
 ]
 
 # Newest first. Add a line here with every app update.
 RELEASES = [
+    ('0.10.0', 'December 2026', 'A prayer list: write down what you are praying for, see your requests in each time of prayer, and mark the prayers God has answered. Each hour now has its own pattern: offer the day in the morning, pray the Lord’s Prayer line by line at midday, and look back over the day at night. Start listening from any verse, and pause or carry on from your lock screen. Each book of the Bible opens with a short introduction. One missed day a week no longer puts your lamp out. Outside the UK, you can now choose the King James Version.'),
     ('0.9.8', 'November 2026', 'A new welcome: the first time you open Ninth Hour, night turns to dawn, a bell rings, and a glowing light leads you through a few slow breaths before you begin. Ninth Hour is now on iPhone too.'),
     ('0.9.7', 'November 2026', 'Ninth Hour now speaks French: choose Français in Settings for the whole app, the prayers and the full Bible in the Louis Segond 1910, with the words of Jesus in red. Listening in French is coming soon.'),
     ('0.9.6', 'November 2026', 'Ninth Hour now tells you when a new version is ready and updates in the background while you carry on, so you always have the latest.'),

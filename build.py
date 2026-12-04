@@ -91,6 +91,7 @@ FEATURES = [
 
 # Newest first. Add a line here with every app update.
 RELEASES = [
+    ('0.10.1', 'December 2026', 'Friendlier notifications: your first call each morning now brings today’s word with a question to carry through the day. Through December, an Advent walk leads you day by day from the promise of Isaiah to the manger on Christmas Day. And if you have been away for a few days, a kind note invites you back, never a telling-off. You can turn these off in Settings.'),
     ('0.10.0', 'December 2026', 'A prayer list: write down what you are praying for, see your requests in each time of prayer, and mark the prayers God has answered. Each hour now has its own pattern: offer the day in the morning, pray the Lord’s Prayer line by line at midday, and look back over the day at night. Start listening from any verse, and pause or carry on from your lock screen. Each book of the Bible opens with a short introduction. One missed day a week no longer puts your lamp out. Outside the UK, you can now choose the King James Version.'),
     ('0.9.8', 'November 2026', 'A new welcome: the first time you open Ninth Hour, night turns to dawn, a bell rings, and a glowing light leads you through a few slow breaths before you begin. Ninth Hour is now on iPhone too.'),
     ('0.9.7', 'November 2026', 'Ninth Hour now speaks French: choose Français in Settings for the whole app, the prayers and the full Bible in the Louis Segond 1910, with the words of Jesus in red. Listening in French is coming soon.'),

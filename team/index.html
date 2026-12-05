@@ -79,7 +79,7 @@ import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWith
 import { getFirestore, collection, query, where, onSnapshot, doc, getDoc, getDocs, setDoc, deleteDoc, updateDoc, addDoc, serverTimestamp, increment, Timestamp } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
 
 // Same public config as the app (src/constants/firebase.ts). Security comes from firestore.rules.
-const CONFIG = null;
+const CONFIG = { apiKey: 'AIzaSyAV3781JtlMFNzjqPgqimLLfvadBudYWdM', authDomain: 'ninth-hour-b8507.firebaseapp.com', projectId: 'ninth-hour-b8507', storageBucket: 'ninth-hour-b8507.firebasestorage.app', messagingSenderId: '830925813492', appId: '1:830925813492:web:46dee0b94a3c2d88b2d0a1',};
 const OWNERS = ['apps@honestysales.com', 'sales@honestysales.com'];
 const $ = (id) => document.getElementById(id);
 const show = (id, on = true) => $(id).classList.toggle('hide', !on);

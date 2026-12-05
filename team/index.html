@@ -80,7 +80,7 @@ import { getFirestore, collection, query, where, onSnapshot, doc, getDoc, getDoc
 
 // Same public config as the app (src/constants/firebase.ts). Security comes from firestore.rules.
 const CONFIG = { apiKey: 'AIzaSyAV3781JtlMFNzjqPgqimLLfvadBudYWdM', authDomain: 'ninth-hour-b8507.firebaseapp.com', projectId: 'ninth-hour-b8507', storageBucket: 'ninth-hour-b8507.firebasestorage.app', messagingSenderId: '830925813492', appId: '1:830925813492:web:46dee0b94a3c2d88b2d0a1',};
-const OWNERS = ['apps@honestysales.com', 'sales@honestysales.com'];
+const OWNERS = ['prayer@ninthhour.org', 'apps@honestysales.com', 'sales@honestysales.com'];
 const $ = (id) => document.getElementById(id);
 const show = (id, on = true) => $(id).classList.toggle('hide', !on);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);

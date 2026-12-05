@@ -167,6 +167,18 @@ for slug, title in [('privacy', 'Privacy Policy'), ('terms', 'Terms of Use')]:
     d.mkdir(exist_ok=True)
     (d / 'index.html').write_text(page(f'{title} | Ninth Hour', f'Ninth Hour {title.lower()}.', body, 1))
 
+DELETE = '''<main class="legal"><h1>Delete your Ninth Hour account</h1>
+<p>You only have a Ninth Hour account if you signed up to send prayer requests or share testimonies. Deleting it removes your account, your name and email, your prayer requests with their updates, and your testimonies and their photos.</p>
+<h2>In the app</h2>
+<ol><li>Open Ninth Hour and tap <b>Ask for prayer</b>.</li><li>Tap your name (👤) at the top right.</li><li>Tap <b>Delete my account</b>, enter your password and confirm.</li></ol>
+<p>Everything is deleted straight away.</p>
+<h2>Without the app</h2>
+<p>Email <a href="mailto:hello@ninthhour.org?subject=Delete%20my%20Ninth%20Hour%20account">hello@ninthhour.org</a> from the address you signed up with and ask us to delete your account. We will delete it and everything above within 30 days and confirm by email.</p>
+<p>Your prayer record, reading and journal stay only on your phone and are removed when you uninstall the app.</p></main>'''
+d = ROOT / 'delete-account'
+d.mkdir(exist_ok=True)
+(d / 'index.html').write_text(page('Delete your account | Ninth Hour', 'How to delete your Ninth Hour account and data.', DELETE, 1))
+
 (ROOT / 'CNAME').write_text('ninthhour.org\n')
 (ROOT / '404.html').write_text(page('Not found | Ninth Hour', 'Page not found', '<main class="legal"><h1>Page not found</h1><p><a href="/">Back to Ninth Hour</a></p></main>'))
 print('built')

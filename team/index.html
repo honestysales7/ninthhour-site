@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Prayer team | Ninth Hour</title>
+<link rel="icon" href="/favicon.png">
+<style>
+  :root{--bg:#0B1026;--card:#151B3D;--gold:#F5C451;--text:#FFF8EC;--soft:#C9CEE0;--faint:#8A90AA;--sage:#7FD8B0;--violet:#A99BFF;--danger:#FF8F7A}
+  *{box-sizing:border-box}body{margin:0;background:linear-gradient(#0B1026,#121842);min-height:100vh;color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  header{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;background:rgba(11,16,38,.95);z-index:5}
+  header img{width:36px;height:36px;border-radius:9px}header b{color:var(--gold);letter-spacing:2px}header .sp{flex:1}
+  main{max-width:860px;margin:0 auto;padding:18px}
+  .card{background:rgba(255,255,255,.05);border-radius:16px;padding:16px;margin:12px 0}
+  .urgent{border-left:4px solid var(--danger)}.done{border-left:4px solid var(--sage)}.prayed{border-left:4px solid var(--gold)}
+  input,textarea,select{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:var(--text);font:inherit}
+  textarea{min-height:70px}
+  button{border:0;border-radius:999px;padding:10px 18px;font:600 15px system-ui;cursor:pointer;background:var(--gold);color:#2A1A00;margin:6px 6px 0 0}
+  button.ghost{background:transparent;color:var(--gold);border:1px solid rgba(245,196,81,.5)}button.bad{background:transparent;color:var(--danger);border:1px solid rgba(255,143,122,.5)}
+  .tabs button{background:transparent;color:var(--soft);border:1px solid rgba(255,255,255,.15)}.tabs button.on{background:var(--gold);color:#2A1A00}
+  .meta{color:var(--faint);font-size:13px}.ref{font-weight:700;letter-spacing:1px;color:var(--soft);font-size:13px}
+  .badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(245,196,81,.15);color:var(--gold);margin-left:6px}
+  .note{border-left:3px solid rgba(255,255,255,.15);padding:4px 10px;margin:6px 0;color:var(--soft)}
+  .note.team{border-color:var(--gold)}
+  .photos img{width:180px;height:180px;object-fit:cover;border-radius:12px;margin:6px 6px 0 0}
+  .hide{display:none}h1{font-family:Georgia,serif;font-weight:700}a{color:var(--gold)}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+</style>
+</head><body>
+<header><img src="/favicon.png" alt=""><b>NINTH HOUR · PRAYER TEAM</b><span class="sp"></span><span id="who" class="meta"></span><button id="out" class="ghost hide">Sign out</button></header>
+<main>
+  <div id="notready" class="card hide"><h1>Not switched on yet</h1><p>The prayer team page will work as soon as the Ninth Hour online service is connected.</p></div>
+
+  <div id="login" class="card hide">
+    <h1>Sign in</h1>
+    <p class="meta">For the Ninth Hour prayer team only. Prayer requests are private.</p>
+    <input id="em" type="email" placeholder="Email" autocomplete="email"><br><br>
+    <input id="pw" type="password" placeholder="Password" autocomplete="current-password">
+    <div class="row"><button id="signin">Sign in</button><button id="signup" class="ghost">Create a team account</button><button id="reset" class="ghost">Forgot password</button></div>
+    <p id="loginmsg" class="meta"></p>
+  </div>
+
+  <div id="notteam" class="card hide">
+    <h1>Almost there</h1>
+    <p>You are signed in as <b id="ntemail"></b>, but you are not on the prayer team yet. Ask Edwin to add this email on the Team tab.</p>
+    <p id="verify" class="hide">Please confirm your email first: <button id="sendverify">Send confirmation email</button> then sign out and in again.</p>
+  </div>
+
+  <div id="app" class="hide">
+    <div class="tabs row">
+      <button data-tab="req" class="on">🙏 Requests</button>
+      <button data-tab="ts">✨ Testimonies</button>
+      <button data-tab="rep">🚩 Reports</button>
+      <button data-tab="team" id="teamtab" class="hide">👥 Team</button>
+    </div>
+
+    <section id="req">
+      <div class="row" style="margin-top:12px">
+        <select id="filter" style="max-width:260px"><option value="open">Waiting for prayer</option><option value="prayed">Prayed for</option><option value="answered">Answered</option><option value="all">All</option></select>
+        <span id="count" class="meta"></span>
+      </div>
+      <div id="reqs"></div>
+    </section>
+
+    <section id="ts" class="hide"><p class="meta">Testimonies appear in the app only after you approve them.</p><div id="tss"></div></section>
+    <section id="rep" class="hide"><div id="reps"></div></section>
+    <section id="team" class="hide">
+      <div class="card"><h3>Add a team member</h3><p class="meta">They first create an account here (or in the app) with their email, then you add them.</p>
+        <div class="row"><input id="addem" type="email" placeholder="their email" style="max-width:320px">
+        <select id="addrole" style="max-width:160px"><option value="member">Member</option><option value="admin">Admin</option></select>
+        <button id="add">Add</button></div><p id="addmsg" class="meta"></p></div>
+      <div id="members"></div>
+    </section>
+  </div>
+</main>
+
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js';
+import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword, sendPasswordResetEmail, sendEmailVerification, signOut } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js';
+import { getFirestore, collection, query, where, onSnapshot, doc, getDoc, getDocs, setDoc, deleteDoc, updateDoc, addDoc, serverTimestamp, increment, Timestamp } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
+
+// Same public config as the app (src/constants/firebase.ts). Security comes from firestore.rules.
+const CONFIG = null;
+const OWNERS = ['apps@honestysales.com', 'sales@honestysales.com'];
+const $ = (id) => document.getElementById(id);
+const show = (id, on = true) => $(id).classList.toggle('hide', !on);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const when = (v) => { const d = v instanceof Timestamp ? v.toDate() : new Date(v || Date.now()); return d.toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }); };
+const CAT = { health: '🏥 Health', family: '👨‍👩‍👧 Family', work: '💼 Work', finances: '💷 Finances', faith: '✝️ Faith', grief: '🕊️ Grief', guidance: '🧭 Guidance', other: '🙏 Other' };
+
+if (!CONFIG) { show('notready'); throw new Error('not configured'); }
+const app = initializeApp(CONFIG);
+const auth = getAuth(app);
+const db = getFirestore(app);
+let me = null, myName = '', isAdmin = false, unsub = [];
+
+document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
+  ['req', 'ts', 'rep', 'team'].forEach((s) => show(s, s === b.dataset.tab));
+});
+$('signin').onclick = () => signInWithEmailAndPassword(auth, $('em').value.trim(), $('pw').value).catch((e) => $('loginmsg').textContent = 'Could not sign in: ' + e.code);
+$('signup').onclick = async () => { try { const c = await createUserWithEmailAndPassword(auth, $('em').value.trim(), $('pw').value); await setDoc(doc(db, 'users', c.user.uid), { name: c.user.email.split('@')[0], email: c.user.email.toLowerCase(), lang: 'en', createdAt: serverTimestamp() }); await sendEmailVerification(c.user); } catch (e) { $('loginmsg').textContent = 'Could not create: ' + e.code; } };
+$('reset').onclick = () => sendPasswordResetEmail(auth, $('em').value.trim()).then(() => $('loginmsg').textContent = 'Reset email sent.').catch((e) => $('loginmsg').textContent = e.code);
+$('out').onclick = () => signOut(auth);
+$('sendverify').onclick = () => sendEmailVerification(auth.currentUser).then(() => alert('Sent. Open the email, then sign out and in again.'));
+
+onAuthStateChanged(auth, async (u) => {
+  unsub.forEach((f) => f()); unsub = [];
+  me = u; show('out', !!u); $('who').textContent = u ? u.email : '';
+  ['login', 'notteam', 'app'].forEach((s) => show(s, false));
+  if (!u) return show('login');
+  const owner = OWNERS.includes(u.email) && u.emailVerified;
+  let t = null; try { t = (await getDoc(doc(db, 'team', u.uid))).data(); } catch {}
+  if (!owner && !t) { $('ntemail').textContent = u.email; show('verify', OWNERS.includes(u.email) && !u.emailVerified); return show('notteam'); }
+  isAdmin = owner || t?.role === 'admin'; myName = t?.name || u.email.split('@')[0];
+  show('teamtab', isAdmin); show('app');
+  watchRequests(); watchTestimonies(); watchReports(); if (isAdmin) watchTeam();
+});
+
+// ---------- Requests ----------
+let REQS = [];
+$('filter').onchange = drawRequests;
+function watchRequests() {
+  unsub.push(onSnapshot(collection(db, 'requests'), (s) => { REQS = s.docs.map((d) => ({ id: d.id, ...d.data() })); drawRequests(); }, (e) => $('reqs').textContent = e.message));
+}
+function drawRequests() {
+  const f = $('filter').value;
+  const list = REQS.filter((r) => f === 'all' || (f === 'answered' ? r.answered : f === 'prayed' ? !r.answered && r.prayedCount > 0 : !r.answered && !r.prayedCount))
+    .sort((a, b) => (b.urgent - a.urgent) || ((b.updatedAt?.toMillis?.() || 0) - (a.updatedAt?.toMillis?.() || 0)));
+  $('count').textContent = `${list.length} request${list.length === 1 ? '' : 's'}`;
+  $('reqs').innerHTML = list.map((r) => `
+    <div class="card ${r.answered ? 'done' : r.urgent ? 'urgent' : r.prayedCount ? 'prayed' : ''}" id="r-${r.id}">
+      <div class="row"><span class="ref">${esc(r.ref)}</span>${r.urgent ? '<span class="badge" style="color:var(--danger)">URGENT</span>' : ''}${r.answered ? '<span class="badge" style="color:var(--sage)">ANSWERED</span>' : ''}${r.prayedCount ? `<span class="badge">prayed ×${r.prayedCount}</span>` : ''}</div>
+      <p><b>${esc(r.name)}</b> · ${CAT[r.category] || esc(r.category)} · <span class="meta">${when(r.createdAt)} · ${esc(r.lang)}</span></p>
+      <p style="white-space:pre-wrap">${esc(r.text)}</p>
+      <div class="notes" id="n-${r.id}"></div>
+      <textarea id="w-${r.id}" placeholder="Optional: a word back to ${esc(r.name)} (they will see it in the app)"></textarea>
+      <div class="row"><button data-act="prayed" data-id="${r.id}">🙏 We prayed</button><button class="ghost" data-act="word" data-id="${r.id}">💬 Send word only</button><button class="ghost" data-act="notes" data-id="${r.id}">Show updates</button></div>
+    </div>`).join('') || '<p class="meta">Nothing here.</p>';
+  $('reqs').querySelectorAll('button').forEach((b) => b.onclick = () => act(b.dataset.act, b.dataset.id));
+}
+async function act(kind, id) {
+  if (kind === 'notes') return showNotes(id);
+  const text = $('w-' + id).value.trim();
+  if (kind === 'word' && !text) return alert('Write the word first.');
+  await addDoc(collection(db, 'requests', id, 'notes'), { kind, text, by: me.uid, byName: myName, at: serverTimestamp() });
+  await updateDoc(doc(db, 'requests', id), { updatedAt: serverTimestamp(), ...(kind === 'prayed' ? { prayedCount: increment(1), lastPrayedAt: serverTimestamp() } : {}) });
+  $('w-' + id).value = ''; showNotes(id);
+}
+async function showNotes(id) {
+  const s = await getDocs(collection(db, 'requests', id, 'notes'));
+  const notes = s.docs.map((d) => d.data()).sort((a, b) => (a.at?.toMillis?.() || 0) - (b.at?.toMillis?.() || 0));
+  $('n-' + id).innerHTML = notes.map((n) => `<div class="note ${n.kind === 'prayed' || n.kind === 'word' ? 'team' : ''}">${{ prayed: '🙏 Prayed', word: '💬 Word sent', update: '📝 Update from them', answered: '🎉 They marked it answered' }[n.kind] || n.kind} · <span class="meta">${when(n.at)}${n.byName ? ' · ' + esc(n.byName) : ''}</span>${n.text ? `<br>${esc(n.text)}` : ''}</div>`).join('') || '<p class="meta">No updates yet.</p>';
+}
+
+// ---------- Testimonies ----------
+function watchTestimonies() {
+  unsub.push(onSnapshot(collection(db, 'testimonies'), async (s) => {
+    const list = s.docs.map((d) => ({ id: d.id, ...d.data() })).sort((a, b) => (a.status === 'pending' ? -1 : 1) - (b.status === 'pending' ? -1 : 1) || (b.createdAt?.toMillis?.() || 0) - (a.createdAt?.toMillis?.() || 0));
+    $('tss').innerHTML = list.map((t) => `<div class="card ${t.status === 'approved' ? 'done' : t.status === 'pending' ? 'prayed' : ''}">
+      <div class="row"><b>${esc(t.name)}</b><span class="badge">${esc(t.status)}</span><span class="meta">${when(t.createdAt)}</span></div>
+      <p style="white-space:pre-wrap">${esc(t.text)}</p><div class="photos" id="p-${t.id}"></div>
+      <div class="row">${t.status !== 'approved' ? `<button data-s="approved" data-id="${t.id}">✅ Approve</button>` : ''}${t.status !== 'hidden' ? `<button class="bad" data-s="hidden" data-id="${t.id}">Hide</button>` : ''}</div></div>`).join('') || '<p class="meta">No testimonies yet.</p>';
+    $('tss').querySelectorAll('button').forEach((b) => b.onclick = () => updateDoc(doc(db, 'testimonies', b.dataset.id), { status: b.dataset.s }));
+    for (const t of list.filter((x) => x.photos > 0)) {
+      const ps = await getDocs(collection(db, 'testimonies', t.id, 'photos'));
+      const el = $('p-' + t.id); if (el) el.innerHTML = ps.docs.map((p) => `<img src="data:image/jpeg;base64,${p.data().data}" alt="photo">`).join('');
+    }
+  }));
+}
+
+// ---------- Reports ----------
+function watchReports() {
+  unsub.push(onSnapshot(collection(db, 'reports'), (s) => {
+    $('reps').innerHTML = s.docs.map((d) => { const r = d.data(); return `<div class="card urgent"><p>Testimony <b>${esc(r.testimonyId)}</b> reported · <span class="meta">${when(r.at)}</span></p><p class="meta">${esc(r.reason)}</p><button class="ghost" data-id="${d.id}">Dismiss</button></div>`; }).join('') || '<p class="meta">No reports.</p>';
+    $('reps').querySelectorAll('button').forEach((b) => b.onclick = () => deleteDoc(doc(db, 'reports', b.dataset.id)));
+  }));
+}
+
+// ---------- Team ----------
+function watchTeam() {
+  unsub.push(onSnapshot(collection(db, 'team'), (s) => {
+    $('members').innerHTML = s.docs.map((d) => { const m = d.data(); return `<div class="card row"><b>${esc(m.name)}</b><span class="meta">${esc(m.email)}</span><span class="badge">${esc(m.role)}</span><span style="flex:1"></span><button class="bad" data-id="${d.id}">Remove</button></div>`; }).join('');
+    $('members').querySelectorAll('button').forEach((b) => b.onclick = () => confirm('Remove from the team?') && deleteDoc(doc(db, 'team', b.dataset.id)));
+  }));
+}
+$('add').onclick = async () => {
+  const email = $('addem').value.trim().toLowerCase();
+  const s = await getDocs(query(collection(db, 'users'), where('email', '==', email)));
+  if (s.empty) return $('addmsg').textContent = 'No account with that email yet. Ask them to create one first.';
+  const u = s.docs[0];
+  await setDoc(doc(db, 'team', u.id), { role: $('addrole').value, name: u.data().name || email, email });
+  $('addmsg').textContent = 'Added ' + email; $('addem').value = '';
+};
+</script>
+</body></html>

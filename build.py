@@ -91,6 +91,7 @@ FEATURES = [
 
 # Newest first. Add a line here with every app update.
 RELEASES = [
+    ('0.10.6', 'December 2026', 'Keep listening: when a chapter finishes reading aloud, Ninth Hour now carries on to the next chapter by itself, one after another, until you stop. You can turn this off with the switch under the listen button.'),
     ('0.10.5', 'December 2026', 'Easier typing: the keyboard no longer covers the box you are writing in, whether you are asking for prayer, creating an account, sharing a testimony or writing in your journal. The prayer topics are also easier to read.'),
     ('0.10.4', 'December 2026', 'Share a whole chapter: tap ↗ at the top of any chapter, or “Whole chapter” when you select verses, to send the full chapter with every verse numbered.'),
     ('0.10.3', 'December 2026', 'Ask for prayer: send a request to the Ninth Hour prayer team and receive a verse of encouragement straight away, a reference number, and a note when the team has prayed for you. Your requests stay private. Testimonies: share what God has done, with up to two photos, and be encouraged by others. You only need an account for these, and you can delete it at any time.'),

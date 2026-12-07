@@ -91,6 +91,7 @@ FEATURES = [
 
 # Newest first. Add a line here with every app update.
 RELEASES = [
+    ('0.10.8', 'December 2026', 'Daily devotionals: a short teaching every day on prayer and the Word, written for Ninth Hour, with the Bible verse, a prayer and a question to think about. Find it on the Today page.'),
     ('0.10.7', 'December 2026', 'Listening chapter after chapter is now smooth: the next chapter starts the moment one ends, and the words on screen stay with the reading, even with your phone locked.'),
     ('0.10.6', 'December 2026', 'Keep listening: when a chapter finishes reading aloud, Ninth Hour now carries on to the next chapter by itself, one after another, until you stop. You can turn this off with the switch under the listen button.'),
     ('0.10.5', 'December 2026', 'Easier typing: the keyboard no longer covers the box you are writing in, whether you are asking for prayer, creating an account, sharing a testimony or writing in your journal. The prayer topics are also easier to read.'),

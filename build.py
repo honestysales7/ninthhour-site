@@ -91,6 +91,7 @@ FEATURES = [
 
 # Newest first. Add a line here with every app update.
 RELEASES = [
+    ('0.10.11', 'December 2026', 'Verse pictures: select verses and tap Image to make a picture of them. Choose from six backgrounds, square for a post or tall for your status, and share it anywhere. Today’s word on your home screen: add the Ninth Hour widget to see the day’s verse every time you unlock your phone.'),
     ('0.10.10', 'December 2026', 'Ninth Hour is now free for everyone: every prayer plan, the full daily readings, every prayer length and all the call sounds, with nothing to buy. If you had Premium, it stops at its next renewal and you keep everything.'),
     ('0.10.8', 'December 2026', 'Daily devotionals: a short teaching every day on prayer and the Word, written for Ninth Hour, with the Bible verse, a prayer and a question to think about. Find it on the Today page.'),
     ('0.10.7', 'December 2026', 'Listening chapter after chapter is now smooth: the next chapter starts the moment one ends, and the words on screen stay with the reading, even with your phone locked.'),

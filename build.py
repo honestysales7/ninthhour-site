@@ -91,6 +91,7 @@ FEATURES = [
 
 # Newest first. Add a line here with every app update.
 RELEASES = [
+    ('0.10.12', 'December 2026', 'Reading plans: the Bible in a year, the New Testament in 90 days, the Gospels in 30 days, Psalms and Proverbs in a month, and 7-day plans on prayer, faith, peace and healing. Tick off each day at your own pace. Prayer circles: start a private group with family and friends, invite them with a code, share what to pray for and tap “I prayed”. Backup and sync: when you’re signed in, your highlights, notes, bookmarks and reading plans are saved to your account and follow you to a new phone. You’ll also hear when someone has prayed for you, and the app works better with screen readers.'),
     ('0.10.11', 'December 2026', 'Verse pictures: select verses and tap Image to make a picture of them. Choose from six backgrounds, square for a post or tall for your status, and share it anywhere. Today’s word on your home screen: add the Ninth Hour widget to see the day’s verse every time you unlock your phone.'),
     ('0.10.10', 'December 2026', 'Ninth Hour is now free for everyone: every prayer plan, the full daily readings, every prayer length and all the call sounds, with nothing to buy. If you had Premium, it stops at its next renewal and you keep everything.'),
     ('0.10.8', 'December 2026', 'Daily devotionals: a short teaching every day on prayer and the Word, written for Ninth Hour, with the Bible verse, a prayer and a question to think about. Find it on the Today page.'),

@@ -176,7 +176,7 @@ for slug, title in [('privacy', 'Privacy Policy'), ('terms', 'Terms of Use')]:
     (d / 'index.html').write_text(page(f'{title} | Ninth Hour', f'Ninth Hour {title.lower()}.', body, 1))
 
 DELETE = '''<main class="legal"><h1>Delete your Ninth Hour account</h1>
-<p>You only have a Ninth Hour account if you signed up to send prayer requests or share testimonies. Deleting it removes your account, your name and email, your prayer requests with their updates, and your testimonies and their photos.</p>
+<p>You only have a Ninth Hour account if you signed up to send prayer requests or share testimonies. Deleting it removes your account, your name and email, your prayer requests with their updates, your testimonies and their photos, and your backup of highlights, notes and reading plans.</p>
 <h2>In the app</h2>
 <ol><li>Open Ninth Hour and tap <b>Ask for prayer</b>.</li><li>Tap your name (👤) at the top right.</li><li>Tap <b>Delete my account</b>, enter your password and confirm.</li></ol>
 <p>Everything is deleted straight away.</p>

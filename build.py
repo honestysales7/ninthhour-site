@@ -240,6 +240,7 @@ d.mkdir(exist_ok=True)
 (d / 'index.html').write_text(page('Support Ninth Hour | Ninth Hour', 'Give any amount to help keep Ninth Hour free for everyone.', GIVE, 1))
 
 (ROOT / 'CNAME').write_text('ninthhour.org\n')
+(ROOT / '.nojekyll').write_text('')  # keeps app/_expo (the web app's code) on GitHub Pages
 # Pages inside the web app (/app/...) are opened by the app itself: GitHub Pages sends them here, so load the app.
 APP_FALLBACK = '<script>if(location.pathname.indexOf("/app/")===0){fetch("/app/index.html").then(function(r){return r.text()}).then(function(h){document.open();document.write(h);document.close();});}</script>'
 (ROOT / '404.html').write_text(page('Not found | Ninth Hour', 'Page not found', APP_FALLBACK + '<main class="legal"><h1>Page not found</h1><p><a href="/">Back to Ninth Hour</a></p></main>'))

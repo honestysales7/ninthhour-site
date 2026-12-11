@@ -132,8 +132,8 @@ home = f"""
 <section class="hero"><div class="wrap">
 <div><h1>Ninth Hour</h1><p class="tag">Prayer &amp; Devotion</p>
 <p class="lead">Pray at the hours God's people have kept since Bible times, and read His Word every day. A calm, beautiful companion for your walk with God.</p>
-<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a>
-<p class="small">Android &amp; iPhone &middot; Free, with nothing to buy</p></div>
+<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a> <a class="btn" href="/app/">🌐 Use it in your browser</a>
+<p class="small">Android, iPhone and the web &middot; Free, with nothing to buy</p></div>
 <img class="phone" src="img/1-today.jpg" alt="Ninth Hour Today screen" width="300">
 </div></section>
 
@@ -159,12 +159,17 @@ home = f"""
 <div class="hours">{''.join(f'<div class="hour"><b>{a}</b><span>{b}</span></div>' for a, b in HOURS)}</div>
 </div></section>
 
+<section id="family"><div class="wrap">
+<h2>For the whole family</h2>
+<p class="sub"><b>Kids Bible stories</b>: picture books children can read and follow, with a memory verse and a question to talk about. <b>Teens</b>: short Bible lessons on honouring parents, friendships, purity, marriage, wisdom and hard work. <b>Sunday school</b>: ready-to-teach lesson plans for preschool, children, teenagers and adults.</p>
+</div></section>
+
 <section><div class="wrap"><p class="verse">“Peter and John were going up into the temple at the hour of prayer, the ninth hour.”<small>Acts 3:1 (World English Bible)</small></p></div></section>
 
 <section id="free"><div class="wrap">
 <h2>Free for everyone</h2>
-<p class="sub">Every prayer plan, the full daily readings, every prayer length, all the call sounds and the daily devotional are free. No subscription, no adverts, nothing to buy.</p>
-<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a>
+<p class="sub">Every prayer plan, the full daily readings, every prayer length, all the call sounds and the daily devotional are free. No subscription, no adverts, nothing to buy. If it blesses you, you can <a href="/give/">support Ninth Hour</a> with a gift of any amount.</p>
+<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a> <a class="btn" href="/app/">🌐 Use it in your browser</a>
 </div></section>
 """
 
@@ -189,6 +194,53 @@ d = ROOT / 'delete-account'
 d.mkdir(exist_ok=True)
 (d / 'index.html').write_text(page('Delete your account | Ninth Hour', 'How to delete your Ninth Hour account and data.', DELETE, 1))
 
+
+# ---- Give: any amount, on the website (gifts inside the phone apps go through Google Play / the App Store) ----
+# GIVE_LINK is the card/PayPal payment link; "{amount}" is replaced by the amount the donor types (e.g. 12.50).
+# Leave it empty and the page says online giving opens soon.
+GIVE_LINK = 'https://paypal.me/ninthhour/{amount}GBP'
+GIVE = f"""<main class="legal"><h1>Support Ninth Hour</h1>
+<p>Ninth Hour is free, with no adverts, for everyone. If it has blessed you, a gift helps us keep it free and keep adding Bible stories, lessons and features for families everywhere.</p>
+<div id="give" style="margin:28px 0;padding:22px;border-radius:20px;background:rgba(245,196,81,.10)">
+<label for="amt" style="font-weight:800;color:var(--gold)">Your gift (£)</label>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:12px 0">
+<button type="button" class="amt" data-v="5">£5</button><button type="button" class="amt" data-v="10">£10</button><button type="button" class="amt" data-v="25">£25</button><button type="button" class="amt" data-v="50">£50</button>
+</div>
+<input id="amt" type="number" inputmode="decimal" min="1" step="0.01" placeholder="Type any amount" style="width:100%;font-size:22px;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.25);color:#fff">
+<p id="msg" class="small" style="min-height:1.4em"></p>
+<button id="go" type="button" class="btn" style="border:0;cursor:pointer">❤️ Give</button>
+</div>
+<p class="small">Honesty Sales Ltd, which makes Ninth Hour, is not a registered charity, so gifts are not tax-deductible. A gift unlocks nothing extra: everything in Ninth Hour stays free. In the phone app you can also give through Google Play or the App Store.</p>
+<p class="small">Questions? <a href="mailto:hello@ninthhour.org">hello@ninthhour.org</a></p>
+</main>
+<style>.amt{{font:inherit;font-weight:800;font-size:18px;padding:12px 18px;border-radius:14px;border:1px solid rgba(245,196,81,.5);background:transparent;color:#fff;cursor:pointer}}.amt.on{{background:var(--gold);color:#1B1446}}</style>
+<script>
+(function(){{
+  var LINK = {GIVE_LINK!r};
+  var amt = document.getElementById('amt'), go = document.getElementById('go'), msg = document.getElementById('msg');
+  var q = new URLSearchParams(location.search).get('amount'); if (q) amt.value = q;
+  function pick(v){{ amt.value = v; update(); }}
+  document.querySelectorAll('.amt').forEach(function(b){{ b.onclick = function(){{ pick(b.dataset.v); }}; }});
+  function update(){{
+    var v = parseFloat(amt.value);
+    document.querySelectorAll('.amt').forEach(function(b){{ b.classList.toggle('on', parseFloat(b.dataset.v) === v); }});
+    go.textContent = v >= 1 ? '❤️ Give £' + v.toFixed(2).replace(/[.]00$/, '') : '❤️ Give';
+  }}
+  amt.oninput = update; update();
+  go.onclick = function(){{
+    var v = parseFloat(amt.value);
+    if (!(v >= 1)) {{ msg.textContent = 'Please enter an amount of £1 or more.'; return; }}
+    if (!LINK) {{ msg.textContent = 'Online giving opens very soon. Thank you for your kindness!'; return; }}
+    location.href = LINK.replace('{{amount}}', v.toFixed(2));
+  }};
+}})();
+</script>"""
+d = ROOT / 'give'
+d.mkdir(exist_ok=True)
+(d / 'index.html').write_text(page('Support Ninth Hour | Ninth Hour', 'Give any amount to help keep Ninth Hour free for everyone.', GIVE, 1))
+
 (ROOT / 'CNAME').write_text('ninthhour.org\n')
-(ROOT / '404.html').write_text(page('Not found | Ninth Hour', 'Page not found', '<main class="legal"><h1>Page not found</h1><p><a href="/">Back to Ninth Hour</a></p></main>'))
+# Pages inside the web app (/app/...) are opened by the app itself: GitHub Pages sends them here, so load the app.
+APP_FALLBACK = '<script>if(location.pathname.indexOf("/app/")===0){fetch("/app/index.html").then(function(r){return r.text()}).then(function(h){document.open();document.write(h);document.close();});}</script>'
+(ROOT / '404.html').write_text(page('Not found | Ninth Hour', 'Page not found', APP_FALLBACK + '<main class="legal"><h1>Page not found</h1><p><a href="/">Back to Ninth Hour</a></p></main>'))
 print('built')

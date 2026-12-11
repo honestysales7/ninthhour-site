@@ -131,8 +131,8 @@ home = f"""
 <section class="hero"><div class="wrap">
 <div><h1>Ninth Hour</h1><p class="tag">Prayer &amp; Devotion</p>
 <p class="lead">Pray at the hours God's people have kept since Bible times, and read His Word every day. A calm, beautiful companion for your walk with God.</p>
-<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a>
-<p class="small">Android &amp; iPhone &middot; Free, with nothing to buy</p></div>
+<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a> <a class="btn" href="/app/">🌐 Use it in your browser</a>
+<p class="small">Android, iPhone and the web &middot; Free, with nothing to buy</p></div>
 <img class="phone" src="img/1-today.jpg" alt="Ninth Hour Today screen" width="300">
 </div></section>
 
@@ -158,12 +158,17 @@ home = f"""
 <div class="hours">{''.join(f'<div class="hour"><b>{a}</b><span>{b}</span></div>' for a, b in HOURS)}</div>
 </div></section>
 
+<section id="family"><div class="wrap">
+<h2>For the whole family</h2>
+<p class="sub"><b>Kids Bible stories</b>: picture books children can read and follow, with a memory verse and a question to talk about. <b>Teens</b>: short Bible lessons on honouring parents, friendships, purity, marriage, wisdom and hard work. <b>Sunday school</b>: ready-to-teach lesson plans for preschool, children, teenagers and adults.</p>
+</div></section>
+
 <section><div class="wrap"><p class="verse">“Peter and John were going up into the temple at the hour of prayer, the ninth hour.”<small>Acts 3:1 (World English Bible)</small></p></div></section>
 
 <section id="free"><div class="wrap">
 <h2>Free for everyone</h2>
 <p class="sub">Every prayer plan, the full daily readings, every prayer length, all the call sounds and the daily devotional are free. No subscription, no adverts, nothing to buy.</p>
-<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a>
+<a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a> <a class="btn" href="/app/">🌐 Use it in your browser</a>
 </div></section>
 """
 
@@ -189,5 +194,7 @@ d.mkdir(exist_ok=True)
 (d / 'index.html').write_text(page('Delete your account | Ninth Hour', 'How to delete your Ninth Hour account and data.', DELETE, 1))
 
 (ROOT / 'CNAME').write_text('ninthhour.org\n')
-(ROOT / '404.html').write_text(page('Not found | Ninth Hour', 'Page not found', '<main class="legal"><h1>Page not found</h1><p><a href="/">Back to Ninth Hour</a></p></main>'))
+# Pages inside the web app (/app/...) are opened by the app itself: GitHub Pages sends them here, so load the app.
+APP_FALLBACK = '<script>if(location.pathname.indexOf("/app/")===0){fetch("/app/index.html").then(function(r){return r.text()}).then(function(h){document.open();document.write(h);document.close();});}</script>'
+(ROOT / '404.html').write_text(page('Not found | Ninth Hour', 'Page not found', APP_FALLBACK + '<main class="legal"><h1>Page not found</h1><p><a href="/">Back to Ninth Hour</a></p></main>'))
 print('built')

@@ -67,7 +67,7 @@ footer a{color:var(--muted);margin-right:16px}
 <style>.amt{font:inherit;font-weight:800;font-size:18px;padding:12px 18px;border-radius:14px;border:1px solid rgba(245,196,81,.5);background:transparent;color:#fff;cursor:pointer}.amt.on{background:var(--gold);color:#1B1446}</style>
 <script>
 (function(){
-  var LINK = '';
+  var LINK = 'https://paypal.me/ninthhour/{amount}GBP';
   var amt = document.getElementById('amt'), go = document.getElementById('go'), msg = document.getElementById('msg');
   var q = new URLSearchParams(location.search).get('amount'); if (q) amt.value = q;
   function pick(v){ amt.value = v; update(); }

@@ -197,7 +197,7 @@ d.mkdir(exist_ok=True)
 # ---- Give: any amount, on the website (gifts inside the phone apps go through Google Play / the App Store) ----
 # GIVE_LINK is the card/PayPal payment link; "{amount}" is replaced by the amount the donor types (e.g. 12.50).
 # Leave it empty and the page says online giving opens soon.
-GIVE_LINK = ''
+GIVE_LINK = 'https://paypal.me/ninthhour/{amount}GBP'
 GIVE = f"""<main class="legal"><h1>Support Ninth Hour</h1>
 <p>Ninth Hour is free, with no adverts, for everyone. If it has blessed you, a gift helps us keep it free and keep adding Bible stories, lessons and features for families everywhere.</p>
 <div id="give" style="margin:28px 0;padding:22px;border-radius:20px;background:rgba(245,196,81,.10)">

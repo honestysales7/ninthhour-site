@@ -167,7 +167,7 @@ home = f"""
 
 <section id="free"><div class="wrap">
 <h2>Free for everyone</h2>
-<p class="sub">Every prayer plan, the full daily readings, every prayer length, all the call sounds and the daily devotional are free. No subscription, no adverts, nothing to buy.</p>
+<p class="sub">Every prayer plan, the full daily readings, every prayer length, all the call sounds and the daily devotional are free. No subscription, no adverts, nothing to buy. If it blesses you, you can <a href="/give/">support Ninth Hour</a> with a gift of any amount.</p>
 <a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a> <a class="btn" href="/app/">🌐 Use it in your browser</a>
 </div></section>
 """
@@ -192,6 +192,51 @@ DELETE = '''<main class="legal"><h1>Delete your Ninth Hour account</h1>
 d = ROOT / 'delete-account'
 d.mkdir(exist_ok=True)
 (d / 'index.html').write_text(page('Delete your account | Ninth Hour', 'How to delete your Ninth Hour account and data.', DELETE, 1))
+
+
+# ---- Give: any amount, on the website (gifts inside the phone apps go through Google Play / the App Store) ----
+# GIVE_LINK is the card/PayPal payment link; "{amount}" is replaced by the amount the donor types (e.g. 12.50).
+# Leave it empty and the page says online giving opens soon.
+GIVE_LINK = ''
+GIVE = f"""<main class="legal"><h1>Support Ninth Hour</h1>
+<p>Ninth Hour is free, with no adverts, for everyone. If it has blessed you, a gift helps us keep it free and keep adding Bible stories, lessons and features for families everywhere.</p>
+<div id="give" style="margin:28px 0;padding:22px;border-radius:20px;background:rgba(245,196,81,.10)">
+<label for="amt" style="font-weight:800;color:var(--gold)">Your gift (£)</label>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:12px 0">
+<button type="button" class="amt" data-v="5">£5</button><button type="button" class="amt" data-v="10">£10</button><button type="button" class="amt" data-v="25">£25</button><button type="button" class="amt" data-v="50">£50</button>
+</div>
+<input id="amt" type="number" inputmode="decimal" min="1" step="0.01" placeholder="Type any amount" style="width:100%;font-size:22px;padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.25);color:#fff">
+<p id="msg" class="small" style="min-height:1.4em"></p>
+<button id="go" type="button" class="btn" style="border:0;cursor:pointer">❤️ Give</button>
+</div>
+<p class="small">Honesty Sales Ltd, which makes Ninth Hour, is not a registered charity, so gifts are not tax-deductible. A gift unlocks nothing extra: everything in Ninth Hour stays free. In the phone app you can also give through Google Play or the App Store.</p>
+<p class="small">Questions? <a href="mailto:hello@ninthhour.org">hello@ninthhour.org</a></p>
+</main>
+<style>.amt{{font:inherit;font-weight:800;font-size:18px;padding:12px 18px;border-radius:14px;border:1px solid rgba(245,196,81,.5);background:transparent;color:#fff;cursor:pointer}}.amt.on{{background:var(--gold);color:#1B1446}}</style>
+<script>
+(function(){{
+  var LINK = {GIVE_LINK!r};
+  var amt = document.getElementById('amt'), go = document.getElementById('go'), msg = document.getElementById('msg');
+  var q = new URLSearchParams(location.search).get('amount'); if (q) amt.value = q;
+  function pick(v){{ amt.value = v; update(); }}
+  document.querySelectorAll('.amt').forEach(function(b){{ b.onclick = function(){{ pick(b.dataset.v); }}; }});
+  function update(){{
+    var v = parseFloat(amt.value);
+    document.querySelectorAll('.amt').forEach(function(b){{ b.classList.toggle('on', parseFloat(b.dataset.v) === v); }});
+    go.textContent = v >= 1 ? '❤️ Give £' + v.toFixed(2).replace(/[.]00$/, '') : '❤️ Give';
+  }}
+  amt.oninput = update; update();
+  go.onclick = function(){{
+    var v = parseFloat(amt.value);
+    if (!(v >= 1)) {{ msg.textContent = 'Please enter an amount of £1 or more.'; return; }}
+    if (!LINK) {{ msg.textContent = 'Online giving opens very soon. Thank you for your kindness!'; return; }}
+    location.href = LINK.replace('{{amount}}', v.toFixed(2));
+  }};
+}})();
+</script>"""
+d = ROOT / 'give'
+d.mkdir(exist_ok=True)
+(d / 'index.html').write_text(page('Support Ninth Hour | Ninth Hour', 'Give any amount to help keep Ninth Hour free for everyone.', GIVE, 1))
 
 (ROOT / 'CNAME').write_text('ninthhour.org\n')
 # Pages inside the web app (/app/...) are opened by the app itself: GitHub Pages sends them here, so load the app.

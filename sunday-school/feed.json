@@ -1,0 +1,411 @@
+{
+ "about": "Ninth Hour weekly Sunday school lessons, written for Ninth Hour. © Honesty Sales Ltd.",
+ "items": [
+  {
+   "id": "2026-12-20-preschool",
+   "group": "preschool",
+   "date": "2026-12-20",
+   "source": "bible",
+   "title": {
+    "en": "A baby called Jesus",
+    "fr": "Un bébé nommé Jésus"
+   },
+   "passage": {
+    "en": "Luke 2:1–20",
+    "fr": "Luc 2.1-20"
+   },
+   "verse": "LUK 2:11",
+   "aim": {
+    "en": "Children know that Jesus was born as a baby in Bethlehem, and that He is God's best present to us.",
+    "fr": "Les enfants savent que Jésus est né bébé à Bethléhem et qu’il est le plus beau cadeau de Dieu pour nous."
+   },
+   "prepare": {
+    "en": "Read Luke 2:1–20 slowly this week and thank God for sending Jesus. Little ones remember what they see, touch and do, so practise telling the story in your own simple words while showing the four pictures. Wrap a small box as a present before class and put a picture of baby Jesus (or the word “Jesus”) inside.",
+    "fr": "Lisez lentement Luc 2.1-20 cette semaine et remerciez Dieu d’avoir envoyé Jésus. Les petits retiennent ce qu’ils voient, touchent et font : entraînez-vous à raconter l’histoire avec vos propres mots simples en montrant les quatre images. Avant la classe, emballez une petite boîte comme un cadeau et mettez dedans une image de bébé Jésus (ou le mot « Jésus »)."
+   },
+   "bring": {
+    "en": "Ninth Hour (the four pictures), the wrapped present box, a soft blanket or doll for the “baby”, a little straw or paper strips for hay, crayons and a paper star for each child.",
+    "fr": "Ninth Hour (les quatre images), la boîte-cadeau emballée, une couverture douce ou une poupée pour le « bébé », un peu de paille ou des bandes de papier pour le foin, des crayons et une étoile en papier par enfant."
+   },
+   "plan": [
+    {
+     "mins": 5,
+     "part": "hook",
+     "en": "Welcome each child by name. Hold up the wrapped present and ask: “Who likes presents?” Let them shake it gently. Say: “Today we will find out about the best present God ever gave.” Don’t open it yet.",
+     "fr": "Accueillez chaque enfant par son prénom. Montrez le cadeau emballé et demandez : « Qui aime les cadeaux ? » Laissez-les le secouer doucement. Dites : « Aujourd’hui, nous allons découvrir le plus beau cadeau que Dieu ait fait. » Ne l’ouvrez pas encore."
+    },
+    {
+     "mins": 7,
+     "part": "book",
+     "en": "Tell the story with the pictures (tap each to show it full screen). Picture 1: Mary and Joseph walk to Bethlehem; everyone walks on the spot. Picture 2: no room; shake heads “no room!”. Picture 3: baby Jesus is born; everyone rocks a baby in their arms. Picture 4: the angels tell the shepherds; everyone says “Good news!”",
+     "fr": "Racontez l’histoire avec les images (touchez-en une pour l’afficher en plein écran). Image 1 : Marie et Joseph marchent jusqu’à Bethléhem ; tout le monde marche sur place. Image 2 : pas de place ; secouez la tête « pas de place ! ». Image 3 : bébé Jésus est né ; tout le monde berce un bébé dans ses bras. Image 4 : les anges l’annoncent aux bergers ; tout le monde dit « Bonne nouvelle ! »"
+    },
+    {
+     "mins": 5,
+     "part": "look",
+     "en": "Open the present together and show the picture of Jesus. Say: “Jesus is God’s present to you. God loves you so much that He sent Jesus.” Wrap the doll in the blanket, lay it on the hay, and let each child gently pat the “manger”.",
+     "fr": "Ouvrez le cadeau ensemble et montrez l’image de Jésus. Dites : « Jésus est le cadeau de Dieu pour toi. Dieu t’aime tellement qu’il a envoyé Jésus. » Enveloppez la poupée dans la couverture, posez-la sur le foin, et laissez chaque enfant tapoter doucement la « crèche »."
+    },
+    {
+     "mins": 8,
+     "part": "took",
+     "en": "Colour the paper stars while you say the memory verse together with actions: “A Saviour” (arms out wide), “has been born” (rock a baby), “to you” (point to a friend). Write “Jesus is God’s present to me” on each star to take home.",
+     "fr": "Coloriez les étoiles en papier en disant ensemble le verset avec des gestes : « un Sauveur » (bras grands ouverts), « vous est né » (bercer un bébé), « aujourd’hui » (montrer un ami). Écrivez « Jésus est le cadeau de Dieu pour moi » sur chaque étoile à emporter."
+    },
+    {
+     "mins": 3,
+     "part": "pray",
+     "en": "Sit in a circle. Each child says “Thank You, God, for Jesus.” Close with a short prayer.",
+     "fr": "Asseyez-vous en cercle. Chaque enfant dit : « Merci, Dieu, pour Jésus. » Terminez par une courte prière."
+    }
+   ],
+   "pictures": [
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-preschool-1.webp",
+     "caption": {
+      "en": "Mary and Joseph walked a long, long way to the little town of Bethlehem.",
+      "fr": "Marie et Joseph ont marché très, très longtemps jusqu’à la petite ville de Bethléhem."
+     }
+    },
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-preschool-2.webp",
+     "caption": {
+      "en": "There was no room for them anywhere. So they stayed where the animals slept.",
+      "fr": "Il n’y avait de place nulle part. Alors ils sont restés là où dormaient les animaux."
+     }
+    },
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-preschool-3.webp",
+     "caption": {
+      "en": "Baby Jesus was born! Mary laid Him in a manger full of soft hay.",
+      "fr": "Bébé Jésus est né ! Marie l’a couché dans une mangeoire pleine de foin tout doux."
+     }
+    },
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-preschool-4.webp",
+     "caption": {
+      "en": "An angel told the shepherds: “Good news! A Saviour is born for you!”",
+      "fr": "Un ange a dit aux bergers : « Bonne nouvelle ! Un Sauveur vous est né ! »"
+     }
+    }
+   ],
+   "questions": {
+    "en": [
+     "Where was baby Jesus born?",
+     "Who told the shepherds the good news?",
+     "Who is God’s best present?"
+    ],
+    "fr": [
+     "Où bébé Jésus est-il né ?",
+     "Qui a annoncé la bonne nouvelle aux bergers ?",
+     "Quel est le plus beau cadeau de Dieu ?"
+    ]
+   },
+   "home": {
+    "en": "Take your star home and hang it up. Each night this week, before bed, say “Thank You, God, for Jesus” with your family.",
+    "fr": "Emporte ton étoile et accroche-la. Chaque soir cette semaine, avant de dormir, dis « Merci, Dieu, pour Jésus » avec ta famille."
+   },
+   "tips": {
+    "en": "Keep moving between telling and doing; three-year-olds listen for about three minutes at a time. Let them repeat the actions as often as they like. Say “Jesus” often and smile: they learn as much from your joy as from your words.",
+    "fr": "Alternez souvent entre raconter et faire ; un enfant de trois ans écoute environ trois minutes d’affilée. Laissez-les répéter les gestes autant qu’ils veulent. Dites souvent « Jésus » en souriant : ils apprennent autant de votre joie que de vos mots."
+   }
+  },
+  {
+   "id": "2026-12-20-children",
+   "group": "children",
+   "date": "2026-12-20",
+   "source": "bible",
+   "title": {
+    "en": "Good news of great joy",
+    "fr": "Une bonne nouvelle, une grande joie"
+   },
+   "passage": {
+    "en": "Luke 2:1–20; Isaiah 9:6",
+    "fr": "Luc 2.1-20 ; Ésaïe 9.5"
+   },
+   "verse": "ISA 9:6",
+   "aim": {
+    "en": "Children understand that Jesus’ birth was promised by God long before it happened, that He came as our Saviour, and that, like the shepherds, we can tell others the good news.",
+    "fr": "Les enfants comprennent que la naissance de Jésus avait été promise par Dieu longtemps à l’avance, qu’il est venu comme notre Sauveur et que, comme les bergers, nous pouvons annoncer la bonne nouvelle."
+   },
+   "prepare": {
+    "en": "Read Isaiah 9:6–7, Micah 5:2 and Luke 2:1–20. Notice that Isaiah wrote about 700 years before Jesus was born, and Micah even named the town. Shepherds were ordinary, often looked-down-on workers, yet God sent the angels to them first. Pray that each child would know Jesus as their own Saviour this Christmas.",
+    "fr": "Lisez Ésaïe 9.5-6, Michée 5.1 et Luc 2.1-20. Remarquez qu’Ésaïe a écrit environ 700 ans avant la naissance de Jésus, et que Michée a même nommé la ville. Les bergers étaient des travailleurs ordinaires, souvent méprisés, et pourtant Dieu leur a envoyé les anges en premier. Priez pour que chaque enfant connaisse Jésus comme son propre Sauveur à ce Noël."
+   },
+   "bring": {
+    "en": "Ninth Hour (the four pictures), a Bible, a sealed envelope with “GOOD NEWS” written on it (inside: “A Saviour is born to you!”), tea towels or scarves for a short drama (Mary, Joseph, shepherds, angels), paper and pens.",
+    "fr": "Ninth Hour (les quatre images), une Bible, une enveloppe fermée marquée « BONNE NOUVELLE » (dedans : « Un Sauveur vous est né ! »), des torchons ou foulards pour une petite saynète (Marie, Joseph, bergers, anges), du papier et des stylos."
+   },
+   "plan": [
+    {
+     "mins": 5,
+     "part": "hook",
+     "en": "Ask: “What is the best news you have ever heard?” Let a few children answer. Hold up the GOOD NEWS envelope: “This is the best news ever. Somebody wrote about it 700 years before it happened. Let’s find out what it is.”",
+     "fr": "Demandez : « Quelle est la meilleure nouvelle que tu aies jamais entendue ? » Laissez quelques enfants répondre. Montrez l’enveloppe BONNE NOUVELLE : « Voici la meilleure nouvelle de tous les temps. Quelqu’un l’a écrite 700 ans avant qu’elle arrive. Découvrons ce que c’est. »"
+    },
+    {
+     "mins": 10,
+     "part": "book",
+     "en": "Ask a good reader to read Isaiah 9:6. Explain: God promised a child who would be called Mighty God and Prince of Peace. Then tell Luke 2 with the four pictures: the journey (1), no room (2), Jesus in the manger (3), the angels and shepherds (4). Stop on picture 4 and open the envelope: read out “A Saviour is born to you!”",
+     "fr": "Demandez à un bon lecteur de lire Ésaïe 9.5. Expliquez : Dieu a promis un enfant qu’on appellerait Dieu puissant et Prince de la paix. Puis racontez Luc 2 avec les quatre images : le voyage (1), pas de place (2), Jésus dans la mangeoire (3), les anges et les bergers (4). Arrêtez-vous sur l’image 4 et ouvrez l’enveloppe : lisez « Un Sauveur vous est né ! »"
+    },
+    {
+     "mins": 10,
+     "part": "book",
+     "en": "Act it out. Give out the tea towels and let the children play Mary, Joseph, shepherds and angels while you read Luke 2:8–20 slowly. Everyone else is the crowd who hears the shepherds’ news and is amazed (verse 18).",
+     "fr": "Jouez la scène. Distribuez les torchons et laissez les enfants jouer Marie, Joseph, les bergers et les anges pendant que vous lisez lentement Luc 2.8-20. Tous les autres sont la foule qui entend la nouvelle des bergers et s’étonne (verset 18)."
+    },
+    {
+     "mins": 8,
+     "part": "look",
+     "en": "Ask: “Why did God send the angels to shepherds, not to kings?” (God loves ordinary people; the good news is for everyone.) “Why do we need a Saviour?” (We have all done wrong; Jesus came to save us from our sins, Matthew 1:21.) “What did the shepherds do after they saw Jesus?” (They told everyone, verse 17.)",
+     "fr": "Demandez : « Pourquoi Dieu a-t-il envoyé les anges aux bergers et pas aux rois ? » (Dieu aime les gens ordinaires ; la bonne nouvelle est pour tous.) « Pourquoi avons-nous besoin d’un Sauveur ? » (Nous avons tous fait le mal ; Jésus est venu nous sauver de nos péchés, Matthieu 1.21.) « Qu’ont fait les bergers après avoir vu Jésus ? » (Ils l’ont dit à tout le monde, verset 17.)"
+    },
+    {
+     "mins": 8,
+     "part": "took",
+     "en": "Each child makes a “Good News” card for someone who does not go to church (a neighbour, a friend, a relative): draw the manger and write “A Saviour is born to you!” Practise the memory verse in two teams, each team saying a line, then swap.",
+     "fr": "Chaque enfant fabrique une carte « Bonne nouvelle » pour quelqu’un qui ne va pas à l’église (un voisin, un ami, un parent) : dessine la mangeoire et écris « Un Sauveur vous est né ! » Répétez le verset en deux équipes, chacune disant une ligne, puis changez."
+    },
+    {
+     "mins": 4,
+     "part": "pray",
+     "en": "Pray for the people the children are giving their cards to, by name if they want to say them.",
+     "fr": "Priez pour les personnes à qui les enfants vont donner leur carte, par leur prénom s’ils veulent les dire."
+    }
+   ],
+   "pictures": [
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-children-1.webp",
+     "caption": {
+      "en": "Mary and Joseph walked a long, long way to the little town of Bethlehem.",
+      "fr": "Marie et Joseph ont marché très, très longtemps jusqu’à la petite ville de Bethléhem."
+     }
+    },
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-children-2.webp",
+     "caption": {
+      "en": "Bethlehem was full. Mary and Joseph could only find a place where the animals were kept.",
+      "fr": "Bethléhem était pleine. Marie et Joseph n’ont trouvé de la place que là où on gardait les animaux."
+     }
+    },
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-children-3.webp",
+     "caption": {
+      "en": "Jesus, the promised Saviour, was born, just as God said through Isaiah and Micah long before.",
+      "fr": "Jésus, le Sauveur promis, est né, comme Dieu l’avait dit longtemps avant par Ésaïe et Michée."
+     }
+    },
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-children-4.webp",
+     "caption": {
+      "en": "The angel said: “I bring you good news of great joy that will be for all the people.”",
+      "fr": "L’ange a dit : « Je vous annonce une bonne nouvelle qui sera une grande joie pour tout le peuple. »"
+     }
+    }
+   ],
+   "questions": {
+    "en": [
+     "How long before Jesus was born did Isaiah write about Him?",
+     "Why did the angels go to the shepherds?",
+     "What did the shepherds do after they saw Jesus?",
+     "Who will you tell the good news to this week?"
+    ],
+    "fr": [
+     "Combien de temps avant la naissance de Jésus Ésaïe a-t-il écrit à son sujet ?",
+     "Pourquoi les anges sont-ils allés vers les bergers ?",
+     "Qu’ont fait les bergers après avoir vu Jésus ?",
+     "À qui vas-tu annoncer la bonne nouvelle cette semaine ?"
+    ]
+   },
+   "home": {
+    "en": "Give your Good News card to the person you made it for. At home, read Luke 2:8–20 with your family and ask each person: “What part of the Christmas story do you like best, and why?”",
+    "fr": "Donne ta carte Bonne nouvelle à la personne pour qui tu l’as faite. À la maison, lisez Luc 2.8-20 en famille et demande à chacun : « Quel moment de l’histoire de Noël préfères-tu, et pourquoi ? »"
+   },
+   "tips": {
+    "en": "Give every child a part in the drama, even if there are many angels and shepherds. Older children can read the verses aloud; a new voice keeps everyone listening. If some children already know the story well, ask them to spot the details others miss (the sign in verse 12, the shepherds hurrying in verse 16).",
+    "fr": "Donnez un rôle à chaque enfant dans la saynète, même s’il y a beaucoup d’anges et de bergers. Les plus grands peuvent lire les versets à voix haute ; une nouvelle voix garde l’attention de tous. Si certains connaissent déjà bien l’histoire, demandez-leur de repérer les détails que les autres manquent (le signe au verset 12, les bergers qui se hâtent au verset 16)."
+   }
+  },
+  {
+   "id": "2026-12-20-teens",
+   "group": "teens",
+   "date": "2026-12-20",
+   "source": "bible",
+   "title": {
+    "en": "Joseph: faithful when no one is watching",
+    "fr": "Joseph : fidèle même quand personne ne regarde"
+   },
+   "passage": {
+    "en": "Genesis 39",
+    "fr": "Genèse 39"
+   },
+   "verse": "GEN 39:9",
+   "aim": {
+    "en": "Teens see that real integrity is who you are when no one is watching, that God was with Joseph in every place, and they decide ahead of time how they will answer temptation.",
+    "fr": "Les ados voient que la vraie intégrité, c’est qui l’on est quand personne ne regarde, que Dieu était avec Joseph partout, et ils décident d’avance comment répondre à la tentation."
+   },
+   "prepare": {
+    "en": "Read Genesis 37 and 39 so you know the story: Joseph was about 17, sold by his brothers, far from home, a slave in Egypt. Notice the refrain “the LORD was with Joseph” (39:2, 3, 21, 23), and that he ran (39:12). Think honestly about where you have had to choose integrity when no one would know; a short, true example from your life will matter more than any illustration. Pray for the particular pressures your teens face.",
+    "fr": "Lisez Genèse 37 et 39 pour bien connaître l’histoire : Joseph avait environ 17 ans, vendu par ses frères, loin de chez lui, esclave en Égypte. Remarquez le refrain « l’Éternel fut avec Joseph » (39.2, 3, 21, 23) et qu’il s’est enfui (39.12). Réfléchissez honnêtement à un moment où vous avez dû choisir l’intégrité alors que personne n’en aurait rien su ; un court exemple vrai de votre vie comptera plus que toute illustration. Priez pour les pressions particulières que vivent vos ados."
+   },
+   "bring": {
+    "en": "Bibles for everyone, Ninth Hour (the picture), a phone with the screen off (as a prop), paper and pens, three short scenario cards written out beforehand (see the Look step).",
+    "fr": "Des Bibles pour tous, Ninth Hour (l’image), un téléphone écran éteint (comme accessoire), du papier et des stylos, trois cartes de situations écrites à l’avance (voir l’étape Le sens)."
+   },
+   "plan": [
+    {
+     "mins": 7,
+     "part": "hook",
+     "en": "Put the phone on the table. Ask: “If you knew for certain that nobody, not parents, not friends, not anyone, would ever find out, what would you do differently?” Let them think silently, then ask for general answers (not confessions). Say: “Today we meet a teenager who was in exactly that situation.”",
+     "fr": "Posez le téléphone sur la table. Demandez : « Si tu savais avec certitude que personne, ni parents, ni amis, ni qui que ce soit, ne le saurait jamais, que ferais-tu de différent ? » Laissez-les réfléchir en silence, puis demandez des réponses générales (pas des confessions). Dites : « Aujourd’hui, nous rencontrons un ado qui était exactement dans cette situation. »"
+    },
+    {
+     "mins": 15,
+     "part": "book",
+     "en": "Briefly retell Genesis 37 (sold by his brothers at 17). Then read Genesis 39 aloud together, a few verses each. Show the picture during verses 11–12. Ask them to find: how many times “the LORD was with Joseph” appears; what Joseph said (v. 9); what he did when talking was not enough (v. 12); what it cost him (v. 20).",
+     "fr": "Racontez brièvement Genèse 37 (vendu par ses frères à 17 ans). Puis lisez Genèse 39 ensemble à voix haute, quelques versets chacun. Montrez l’image pendant les versets 11-12. Demandez-leur de trouver : combien de fois « l’Éternel fut avec Joseph » apparaît ; ce que Joseph a dit (v. 9) ; ce qu’il a fait quand parler ne suffisait plus (v. 12) ; ce que cela lui a coûté (v. 20)."
+    },
+    {
+     "mins": 15,
+     "part": "look",
+     "en": "Discuss: Joseph had every excuse (far from home, nobody would know, he was a slave, she kept asking). Why did he still say no? (v. 9: “against God”: he lived before God, not before people.) Then read out the three scenario cards and discuss each in pairs: 1) A friend sends a link you know you shouldn’t open, late at night. 2) Your group is mocking someone in a chat and waiting for you to join in. 3) You can copy the answers and the teacher will never know. For each: what would “running” look like?",
+     "fr": "Discutez : Joseph avait toutes les excuses (loin de chez lui, personne ne saurait, il était esclave, elle insistait). Pourquoi a-t-il quand même dit non ? (v. 9 : « contre Dieu » : il vivait devant Dieu, pas devant les gens.) Puis lisez les trois cartes et discutez-en deux par deux : 1) Un ami t’envoie tard le soir un lien que tu sais que tu ne devrais pas ouvrir. 2) Ton groupe se moque de quelqu’un dans une discussion et attend que tu participes. 3) Tu peux copier les réponses et le professeur ne le saura jamais. Pour chacune : à quoi ressemblerait « s’enfuir » ?"
+    },
+    {
+     "mins": 10,
+     "part": "took",
+     "en": "Each teen privately writes down one place where they are most tempted and one practical “run” plan (phone out of the bedroom at night, leave the chat, sit somewhere else). Fold it and keep it. Learn Genesis 39:9b together: “So how could I do such a great evil and sin against God?” Remind them that verse 21 says God was with Joseph in prison too: faithfulness is never wasted.",
+     "fr": "Chaque ado note en privé un endroit où il est le plus tenté et un plan concret pour « s’enfuir » (téléphone hors de la chambre la nuit, quitter la discussion, s’asseoir ailleurs). Pliez la feuille et gardez-la. Apprenez ensemble Genèse 39.9b : « Comment ferais-je un aussi grand mal et pécherais-je contre Dieu ? » Rappelez-leur que le verset 21 dit que Dieu était avec Joseph en prison aussi : la fidélité n’est jamais perdue."
+    },
+    {
+     "mins": 5,
+     "part": "pray",
+     "en": "Pray together for strength to be the same person in private as in public. Offer to pray one-to-one with anyone afterwards.",
+     "fr": "Priez ensemble pour avoir la force d’être la même personne en privé qu’en public. Proposez de prier seul à seul avec qui le souhaite après la classe."
+    }
+   ],
+   "pictures": [
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-teens-1.webp",
+     "caption": {
+      "en": "Joseph ran out of the house. He would rather lose his place than sin against God (Genesis 39:12).",
+      "fr": "Joseph s’est enfui de la maison. Il préférait perdre sa place plutôt que de pécher contre Dieu (Genèse 39.12)."
+     }
+    }
+   ],
+   "questions": {
+    "en": [
+     "What phrase keeps coming back in Genesis 39, and why does it matter?",
+     "Joseph spoke first and ran second. When is talking not enough?",
+     "What did faithfulness cost Joseph, and what did God do with it (Genesis 39:21; 50:20)?",
+     "Who are you when no one is watching?"
+    ],
+    "fr": [
+     "Quelle phrase revient sans cesse en Genèse 39, et pourquoi est-ce important ?",
+     "Joseph a d’abord parlé, puis il s’est enfui. Quand est-ce que parler ne suffit plus ?",
+     "Qu’est-ce que la fidélité a coûté à Joseph, et qu’en a fait Dieu (Genèse 39.21 ; 50.20) ?",
+     "Qui es-tu quand personne ne regarde ?"
+    ]
+   },
+   "home": {
+    "en": "Put your “run” plan into practice this week. Read Genesis 40–41 to see how God brought Joseph out of prison. Tell one trusted adult or friend about your plan so someone can ask you how it’s going.",
+    "fr": "Mets ton plan pour « t’enfuir » en pratique cette semaine. Lis Genèse 40-41 pour voir comment Dieu a sorti Joseph de prison. Parle de ton plan à un adulte ou un ami de confiance, pour que quelqu’un te demande comment ça se passe."
+   },
+   "tips": {
+    "en": "Keep it honest and safe: ask for general answers, never public confessions. Teens respect a teacher who listens more than they talk; let silences happen. Handle the subject of Potiphar’s wife with maturity and modesty. If anyone shares something serious, follow your church’s safeguarding procedure.",
+    "fr": "Restez honnête et bienveillant : demandez des réponses générales, jamais de confessions publiques. Les ados respectent un enseignant qui écoute plus qu’il ne parle ; laissez place aux silences. Abordez le sujet de la femme de Potiphar avec maturité et pudeur. Si quelqu’un partage quelque chose de grave, suivez la procédure de protection de votre église."
+   }
+  },
+  {
+   "id": "2026-12-20-adults",
+   "group": "adults",
+   "date": "2026-12-20",
+   "source": "message",
+   "title": {
+    "en": "Faith is the substance",
+    "fr": "La foi est une ferme assurance"
+   },
+   "passage": {
+    "en": "Hebrews 11:1–6; Mark 11:22–24; Romans 10:17",
+    "fr": "Hébreux 11.1-6 ; Marc 11.22-24 ; Romains 10.17"
+   },
+   "verse": "HEB 11:1",
+   "aim": {
+    "en": "The class understands what Bible faith is (not wishing, but assurance grounded on God’s Word), where it comes from, and leaves with one promise of God they will stand on this week.",
+    "fr": "La classe comprend ce qu’est la foi biblique (non pas un souhait, mais une assurance fondée sur la Parole de Dieu), d’où elle vient, et repart avec une promesse de Dieu sur laquelle s’appuyer cette semaine."
+   },
+   "prepare": {
+    "en": "Study Hebrews 11:1–6 slowly. “Substance” (KJV; BSB “assurance”) translates hypostasis: a foundation that stands under something, a title deed. “Evidence” (BSB “certainty”) is elenchos: proof that convinces. Faith is not a feeling; it treats what God has said as already settled. Read Romans 4:17–21 (Abraham), Romans 10:17 and Mark 11:22–24. Bring one promise God has proved true in your own life to share briefly.",
+    "fr": "Étudiez lentement Hébreux 11.1-6. « Ferme assurance » traduit hypostasis : un fondement qui se tient sous quelque chose, un titre de propriété. « Démonstration » traduit elenchos : une preuve qui convainc. La foi n’est pas un sentiment ; elle tient pour acquis ce que Dieu a dit. Lisez Romains 4.17-21 (Abraham), Romains 10.17 et Marc 11.22-24. Préparez une promesse que Dieu a tenue dans votre propre vie, à partager brièvement."
+   },
+   "bring": {
+    "en": "Bibles for everyone, Ninth Hour (the picture), a house key or a printed receipt (as an object), paper and pens, and a few index cards for promises.",
+    "fr": "Des Bibles pour tous, Ninth Hour (l’image), une clé de maison ou un reçu imprimé (comme objet), du papier et des stylos, et quelques fiches pour les promesses."
+   },
+   "plan": [
+    {
+     "mins": 8,
+     "part": "hook",
+     "en": "Hold up the key or receipt. Ask: “If you have paid for something and hold the receipt, but the parcel has not arrived yet, do you own it?” Let people answer. Say: “The Bible calls faith exactly that: the title deed of what we hope for, before we see it.”",
+     "fr": "Montrez la clé ou le reçu. Demandez : « Si vous avez payé quelque chose et que vous avez le reçu, mais que le colis n’est pas encore arrivé, est-ce à vous ? » Laissez répondre. Dites : « La Bible appelle la foi exactement ainsi : le titre de propriété de ce que nous espérons, avant de le voir. »"
+    },
+    {
+     "mins": 20,
+     "part": "book",
+     "en": "Read Hebrews 11:1–6 together. Explain the two Greek words (see Before the class). Then read three passages in small groups and report back: Romans 10:17 (where faith comes from: hearing the word of Christ); Romans 4:17–21 (Abraham: he faced the facts, his body worn out at about a hundred years old, yet was fully persuaded God could do what He promised); Mark 11:22–24 (faith speaks and receives). Show the picture of Abraham under the stars during Romans 4.",
+     "fr": "Lisez ensemble Hébreux 11.1-6. Expliquez les deux mots grecs (voir Avant la classe). Puis lisez trois passages en petits groupes et faites un retour : Romains 10.17 (d’où vient la foi : entendre la parole du Christ) ; Romains 4.17-21 (Abraham : il a regardé la réalité en face, « son corps déjà usé », et pourtant il était pleinement persuadé que Dieu pouvait accomplir ce qu’il avait promis) ; Marc 11.22-24 (la foi parle et reçoit). Montrez l’image d’Abraham sous les étoiles pendant Romains 4."
+    },
+    {
+     "mins": 15,
+     "part": "look",
+     "en": "Discuss: What is the difference between faith and hope? Between faith and positive thinking? (Faith rests on what God has actually said; without a word from God it is only wishing.) Verse 6 says without faith it is impossible to please God: why? Where in your life right now do you need to stop waiting to see before you believe? Invite one or two short testimonies, beginning with yours.",
+     "fr": "Discutez : quelle est la différence entre la foi et l’espérance ? Entre la foi et la pensée positive ? (La foi s’appuie sur ce que Dieu a réellement dit ; sans parole de Dieu, ce n’est qu’un souhait.) Le verset 6 dit que sans la foi il est impossible de plaire à Dieu : pourquoi ? Dans quel domaine de votre vie devez-vous cesser d’attendre de voir pour croire ? Invitez un ou deux courts témoignages, en commençant par le vôtre."
+    },
+    {
+     "mins": 10,
+     "part": "took",
+     "en": "Each person writes on an index card one situation they are facing and one promise of God that speaks to it (help them find one if needed: Philippians 4:19, Isaiah 41:10, James 5:15, Psalm 37:5). They keep the card where they will see it daily and thank God for the answer before it comes.",
+     "fr": "Chacun écrit sur une fiche une situation qu’il traverse et une promesse de Dieu qui y répond (aidez à en trouver une si besoin : Philippiens 4.19, Ésaïe 41.10, Jacques 5.15, Psaume 37.5). Chacun garde la fiche là où il la verra chaque jour et remercie Dieu pour la réponse avant qu’elle arrive."
+    },
+    {
+     "mins": 5,
+     "part": "pray",
+     "en": "Pray in pairs over each other’s cards, thanking God for His word.",
+     "fr": "Priez deux par deux sur les fiches l’un de l’autre, en remerciant Dieu pour sa parole."
+    }
+   ],
+   "pictures": [
+    {
+     "image": "https://ninthhour.org/sunday-school/img/2026-12-20-adults-1.webp",
+     "caption": {
+      "en": "“Now look to the heavens and count the stars, if you are able… So shall your offspring be.” Abram believed the LORD (Genesis 15:5–6).",
+      "fr": "« Regarde vers le ciel et compte les étoiles, si tu peux… Telle sera ta postérité. » Abram eut confiance en l’Éternel (Genèse 15.5-6)."
+     }
+    }
+   ],
+   "questions": {
+    "en": [
+     "How would you explain “faith is the assurance of what we hope for” to someone new to the Bible?",
+     "Where does faith come from (Romans 10:17), and what does that mean for how we spend our time?",
+     "Abraham faced the facts and still believed. How is that different from denying reality?",
+     "Which promise are you standing on this week?"
+    ],
+    "fr": [
+     "Comment expliqueriez-vous « la foi est une ferme assurance des choses qu’on espère » à quelqu’un qui découvre la Bible ?",
+     "D’où vient la foi (Romains 10.17), et qu’est-ce que cela change à l’usage de notre temps ?",
+     "Abraham a regardé la réalité en face et a quand même cru. En quoi est-ce différent de nier la réalité ?",
+     "Sur quelle promesse vous appuyez-vous cette semaine ?"
+    ]
+   },
+   "home": {
+    "en": "Read Hebrews 11 through once a day this week, a different translation each day if you can. Each evening, write down one way you saw God keep His word.",
+    "fr": "Lisez Hébreux 11 en entier une fois par jour cette semaine, si possible dans une traduction différente chaque jour. Chaque soir, notez une façon dont vous avez vu Dieu tenir sa parole."
+   },
+   "tips": {
+    "en": "Keep the Greek light: one or two words explained simply is enough. Guard against faith being turned into a formula for getting things; keep it anchored on God and His word. Let the quieter members report back from the small groups. Some may be facing illness or loss: be gentle, and offer to pray with them after class.",
+    "fr": "Restez léger sur le grec : un ou deux mots bien expliqués suffisent. Veillez à ce que la foi ne devienne pas une formule pour obtenir des choses ; gardez-la ancrée en Dieu et en sa parole. Laissez les plus discrets faire le retour des petits groupes. Certains traversent peut-être la maladie ou un deuil : soyez doux et proposez de prier avec eux après la classe."
+   }
+  }
+ ]
+}

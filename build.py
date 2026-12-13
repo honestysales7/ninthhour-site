@@ -90,6 +90,7 @@ FEATURES = [
 ]
 
 # Newest first. Add a line here with every app update.
+# Only the newest (first) entry is shown on the site; older ones are kept here as a record.
 RELEASES = [
     ('0.10.16', 'December 2026', 'New for families: 12 picture-book Bible stories for children, with a memory verse and a question to talk about; Bible lessons for teenagers; and 16 ready-to-teach Sunday school guides for preschool, children, teenagers and adults. You can now give a one-off gift in the app to help keep Ninth Hour free for everyone (it unlocks nothing extra), or give any amount on our <a href="/give/">giving page</a>. Ninth Hour now also works in your web browser at <a href="/app/">ninthhour.org/app</a>. And Bible readings no longer go quiet part-way through a chapter.'),
     ('0.10.15', 'December 2026', 'Every prayer time now has its own call sound: the cockerel before dawn, birdsong in the early morning, the shofar at the morning sacrifice, the church bell at the third hour, silver trumpets at noon, the long shofar at the ninth hour, the harp at the evening sacrifice, the hand bell for the family altar, a new shepherd’s pipe at bedtime and the semantron at midnight. You can still choose your own sound for any hour in Settings.'),
@@ -145,8 +146,8 @@ home = f"""
 
 <section id="new"><div class="wrap">
 <h2>What&rsquo;s new</h2>
-<p class="sub">Ninth Hour keeps growing. Update the app from Google Play to get the latest.</p>
-<div class="news">{''.join(f'<div class="card"><h3>Version {v} <span class="when">{d}</span></h3><p>{t}</p></div>' for v, d, t in RELEASES)}</div>
+<p class="sub">The latest update. Update the app from Google Play or the App Store to get it.</p>
+<div class="news">{''.join(f'<div class="card"><h3>Version {v} <span class="when">{d}</span></h3><p>{t}</p></div>' for v, d, t in RELEASES[:1])}</div>
 </div></section>
 
 <section><div class="wrap"><div class="shots">

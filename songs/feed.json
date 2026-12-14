@@ -1,0 +1,179 @@
+{
+ "about": "Ninth Hour Songs of the Hours. © Honesty Sales Ltd.",
+ "items": [
+  {
+   "id": "psalm-121",
+   "kind": "psalm",
+   "title": {
+    "en": "Our Help Is in the Lord",
+    "fr": "Notre secours vient du Seigneur"
+   },
+   "ref": "PSA 121",
+   "about": {
+    "en": "Psalm 121, a song for the hour of prayer, sung the way the early church sang the psalms: a leader sings and everyone answers. Words based on Psalm 121.",
+    "fr": "Le Psaume 121, un chant pour l’heure de la prière, chanté comme l’Église primitive chantait les psaumes : un meneur chante et tous répondent. Paroles inspirées du Psaume 121 (en anglais)."
+   },
+   "audio": "https://ninthhour.org/songs/psalm-121.mp3",
+   "image": "https://ninthhour.org/songs/psalm-121.webp",
+   "duration": 178.3,
+   "released": "2026-12-17",
+   "lines": [
+    {
+     "t": 12.9,
+     "e": 18.3,
+     "text": "I look up to the mountains high"
+    },
+    {
+     "t": 18.4,
+     "e": 25.5,
+     "text": "I look up, I look up",
+     "answer": true
+    },
+    {
+     "t": 25.6,
+     "e": 31.4,
+     "text": "Where will my help come from?"
+    },
+    {
+     "t": 31.5,
+     "e": 38.3,
+     "text": "Our help is in the Lord,",
+     "answer": true
+    },
+    {
+     "t": 31.51,
+     "e": 38.3,
+     "text": "who made the earth and sky",
+     "answer": true
+    },
+    {
+     "t": 38.4,
+     "e": 45.1,
+     "text": "He keeps my feet from falling down"
+    },
+    {
+     "t": 45.2,
+     "e": 51.1,
+     "text": "He holds me, He holds me",
+     "answer": true
+    },
+    {
+     "t": 51.2,
+     "e": 56.9,
+     "text": "The One who guards me never sleeps"
+    },
+    {
+     "t": 57.0,
+     "e": 63.3,
+     "text": "He watches day and night",
+     "answer": true
+    },
+    {
+     "t": 63.4,
+     "e": 76.7,
+     "text": "Our help is in the Lord"
+    },
+    {
+     "t": 63.41,
+     "e": 76.7,
+     "text": "Our help is in the Lord",
+     "answer": true
+    },
+    {
+     "t": 76.8,
+     "e": 89.5,
+     "text": "Who made the heavens and the earth"
+    },
+    {
+     "t": 76.81,
+     "e": 89.5,
+     "text": "Who made the heavens and the earth",
+     "answer": true
+    },
+    {
+     "t": 89.6,
+     "e": 98.7,
+     "text": "The Lord is the keeper of my soul"
+    },
+    {
+     "t": 89.61,
+     "e": 98.7,
+     "text": "He keeps me",
+     "answer": true
+    },
+    {
+     "t": 98.8,
+     "e": 108.7,
+     "text": "He is my shade at my right hand"
+    },
+    {
+     "t": 108.8,
+     "e": 115.1,
+     "text": "No sun by day, no moon by night",
+     "answer": true
+    },
+    {
+     "t": 108.81,
+     "e": 115.1,
+     "text": "shall harm me",
+     "answer": true
+    },
+    {
+     "t": 115.2,
+     "e": 121.9,
+     "text": "He guards my going out and coming in"
+    },
+    {
+     "t": 122.0,
+     "e": 127.8,
+     "text": "He guards me, He guards me",
+     "answer": true
+    },
+    {
+     "t": 127.9,
+     "e": 140.7,
+     "text": "From this day on and evermore"
+    },
+    {
+     "t": 127.91,
+     "e": 140.7,
+     "text": "Forevermore, forevermore",
+     "answer": true
+    },
+    {
+     "t": 140.8,
+     "e": 153.5,
+     "text": "Our help is in the Lord"
+    },
+    {
+     "t": 140.81,
+     "e": 153.5,
+     "text": "Our help is in the Lord",
+     "answer": true
+    },
+    {
+     "t": 153.6,
+     "e": 166.3,
+     "text": "Who made the heavens and the earth"
+    },
+    {
+     "t": 153.61,
+     "e": 166.3,
+     "text": "Who made the heavens and the earth",
+     "answer": true
+    },
+    {
+     "t": 166.4,
+     "e": 175.5,
+     "text": "At the hour of prayer we lift our eyes"
+    },
+    {
+     "t": 166.41,
+     "e": 175.5,
+     "text": "Amen, amen",
+     "answer": true
+    }
+   ]
+  }
+ ]
+}

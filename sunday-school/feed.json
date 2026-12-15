@@ -108,7 +108,11 @@
    "tips": {
     "en": "Keep moving between telling and doing; three-year-olds listen for about three minutes at a time. Let them repeat the actions as often as they like. Say “Jesus” often and smile: they learn as much from your joy as from your words.",
     "fr": "Alternez souvent entre raconter et faire ; un enfant de trois ans écoute environ trois minutes d’affilée. Laissez-les répéter les gestes autant qu’ils veulent. Dites souvent « Jésus » en souriant : ils apprennent autant de votre joie que de vos mots."
-   }
+   },
+   "topics": [
+    "christmas",
+    "joy"
+   ]
   },
   {
    "id": "2026-12-20-children",
@@ -225,7 +229,11 @@
    "tips": {
     "en": "Give every child a part in the drama, even if there are many angels and shepherds. Older children can read the verses aloud; a new voice keeps everyone listening. If some children already know the story well, ask them to spot the details others miss (the sign in verse 12, the shepherds hurrying in verse 16).",
     "fr": "Donnez un rôle à chaque enfant dans la saynète, même s’il y a beaucoup d’anges et de bergers. Les plus grands peuvent lire les versets à voix haute ; une nouvelle voix garde l’attention de tous. Si certains connaissent déjà bien l’histoire, demandez-leur de repérer les détails que les autres manquent (le signe au verset 12, les bergers qui se hâtent au verset 16)."
-   }
+   },
+   "topics": [
+    "christmas",
+    "joy"
+   ]
   },
   {
    "id": "2026-12-20-teens",
@@ -315,7 +323,12 @@
    "tips": {
     "en": "Keep it honest and safe: ask for general answers, never public confessions. Teens respect a teacher who listens more than they talk; let silences happen. Handle the subject of Potiphar’s wife with maturity and modesty. If anyone shares something serious, follow your church’s safeguarding procedure.",
     "fr": "Restez honnête et bienveillant : demandez des réponses générales, jamais de confessions publiques. Les ados respectent un enseignant qui écoute plus qu’il ne parle ; laissez place aux silences. Abordez le sujet de la femme de Potiphar avec maturité et pudeur. Si quelqu’un partage quelque chose de grave, suivez la procédure de protection de votre église."
-   }
+   },
+   "topics": [
+    "faith",
+    "trust",
+    "courage"
+   ]
   },
   {
    "id": "2026-12-20-adults",
@@ -405,7 +418,12 @@
    "tips": {
     "en": "Keep the Greek light: one or two words explained simply is enough. Guard against faith being turned into a formula for getting things; keep it anchored on God and His word. Let the quieter members report back from the small groups. Some may be facing illness or loss: be gentle, and offer to pray with them after class.",
     "fr": "Restez léger sur le grec : un ou deux mots bien expliqués suffisent. Veillez à ce que la foi ne devienne pas une formule pour obtenir des choses ; gardez-la ancrée en Dieu et en sa parole. Laissez les plus discrets faire le retour des petits groupes. Certains traversent peut-être la maladie ou un deuil : soyez doux et proposez de prier avec eux après la classe."
-   }
+   },
+   "topics": [
+    "faith",
+    "trust",
+    "hope"
+   ]
   }
  ]
 }

@@ -36,12 +36,12 @@
     },
     {
      "t": 31.5,
-     "e": 38.3,
+     "e": 34.85,
      "text": "Our help is in the Lord,",
      "answer": true
     },
     {
-     "t": 31.51,
+     "t": 34.9,
      "e": 38.3,
      "text": "who made the earth and sky",
      "answer": true
@@ -70,33 +70,33 @@
     },
     {
      "t": 63.4,
-     "e": 76.7,
+     "e": 70.0,
      "text": "Our help is in the Lord"
     },
     {
-     "t": 63.41,
+     "t": 70.05,
      "e": 76.7,
      "text": "Our help is in the Lord",
      "answer": true
     },
     {
      "t": 76.8,
-     "e": 89.5,
+     "e": 83.1,
      "text": "Who made the heavens and the earth"
     },
     {
-     "t": 76.81,
+     "t": 83.15,
      "e": 89.5,
      "text": "Who made the heavens and the earth",
      "answer": true
     },
     {
      "t": 89.6,
-     "e": 98.7,
+     "e": 94.1,
      "text": "The Lord is the keeper of my soul"
     },
     {
-     "t": 89.61,
+     "t": 94.15,
      "e": 98.7,
      "text": "He keeps me",
      "answer": true
@@ -108,12 +108,12 @@
     },
     {
      "t": 108.8,
-     "e": 115.1,
+     "e": 111.9,
      "text": "No sun by day, no moon by night",
      "answer": true
     },
     {
-     "t": 108.81,
+     "t": 111.95,
      "e": 115.1,
      "text": "shall harm me",
      "answer": true
@@ -131,49 +131,71 @@
     },
     {
      "t": 127.9,
-     "e": 140.7,
+     "e": 134.25,
      "text": "From this day on and evermore"
     },
     {
-     "t": 127.91,
+     "t": 134.3,
      "e": 140.7,
      "text": "Forevermore, forevermore",
      "answer": true
     },
     {
      "t": 140.8,
-     "e": 153.5,
+     "e": 147.1,
      "text": "Our help is in the Lord"
     },
     {
-     "t": 140.81,
+     "t": 147.15,
      "e": 153.5,
      "text": "Our help is in the Lord",
      "answer": true
     },
     {
      "t": 153.6,
-     "e": 166.3,
+     "e": 159.9,
      "text": "Who made the heavens and the earth"
     },
     {
-     "t": 153.61,
+     "t": 159.95,
      "e": 166.3,
      "text": "Who made the heavens and the earth",
      "answer": true
     },
     {
      "t": 166.4,
-     "e": 175.5,
+     "e": 170.9,
      "text": "At the hour of prayer we lift our eyes"
     },
     {
-     "t": 166.41,
+     "t": 170.95,
      "e": 175.5,
      "text": "Amen, amen",
      "answer": true
     }
-   ]
+   ],
+   "refs": [
+    "PSA 121"
+   ],
+   "topics": [
+    "help",
+    "trust",
+    "protection"
+   ],
+   "hours": [
+    "bedtime",
+    "sunrise"
+   ],
+   "playalong": "https://ninthhour.org/songs/psalm-121-440.mp3",
+   "sheet": {
+    "pages": [
+     "https://ninthhour.org/songs/psalm-121-page-1.png"
+    ],
+    "pdf": "https://ninthhour.org/songs/psalm-121-sheet.pdf",
+    "key": "D major",
+    "tempo": 76,
+    "time": "4/4"
+   }
   }
  ]
 }

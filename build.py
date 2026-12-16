@@ -65,7 +65,7 @@ def page(title, desc, body, depth=0):
 <link rel="icon" href="{up}favicon.png">
 <style>{CSS}</style></head><body>
 <header class="nav"><div class="wrap"><a class="brand" href="{up or './'}"><img src="{up}img/icon.png" alt="">Ninth Hour</a>
-<nav><a class="link" href="{up}#features">Features</a><a class="link" href="{up}#new">What&rsquo;s new</a><a class="link" href="{up}#free">Free</a><a class="link" href="mailto:hello@ninthhour.org">Contact</a></nav></div></header>
+<nav><a class="link" href="{up}#features">Features</a><a class="link" href="{up}messages/">Messages</a><a class="link" href="{up}#new">What&rsquo;s new</a><a class="link" href="{up}#free">Free</a><a class="link" href="mailto:hello@ninthhour.org">Contact</a></nav></div></header>
 {body}
 <footer><div class="wrap"><a href="{up}privacy/">Privacy</a><a href="{up}terms/">Terms</a><a href="mailto:hello@ninthhour.org">hello@ninthhour.org</a>
 <p>&copy; 2026 Honesty Sales Ltd &middot; Company no. 15075596 &middot; PA103 Technology Centre, Glaisher Drive, Wolverhampton WV10 9RU, UK</p></div></footer>

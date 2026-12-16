@@ -1,0 +1,23 @@
+{
+ "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
+ "items": [
+  {
+   "id": "growing-up-into-christ",
+   "date": "2026-12-16",
+   "cats": [
+    "perfection",
+    "love"
+   ],
+   "title": {
+    "en": "Growing Up Into Christ",
+    "fr": "Grandir en Christ"
+   },
+   "summary": {
+    "en": "God does not want His children to stay babies. He has given us a pattern, Christ Himself, and shown us how to grow towards Him, stone by stone, until love holds everything together.",
+    "fr": "Dieu ne veut pas que ses enfants restent des bébés. Il nous a donné un modèle, Christ lui-même, et nous montre comment grandir vers lui, pierre après pierre, jusqu'à ce que l'amour tienne tout ensemble."
+   },
+   "cover": "https://ninthhour.org/messages/img/growing-up-into-christ-cover.webp",
+   "minutes": 5
+  }
+ ]
+}

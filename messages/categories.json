@@ -1,0 +1,19 @@
+[
+  { "id": "perfection", "emoji": "🌱", "en": "Perfection & growing in Christ", "fr": "Perfection et croissance en Christ" },
+  { "id": "faith", "emoji": "🛡️", "en": "Faith", "fr": "La foi" },
+  { "id": "prayer", "emoji": "🙏", "en": "Prayer", "fr": "La prière" },
+  { "id": "word", "emoji": "📖", "en": "The Word of God", "fr": "La Parole de Dieu" },
+  { "id": "holy-spirit", "emoji": "🕊️", "en": "The Holy Spirit", "fr": "Le Saint-Esprit" },
+  { "id": "deity", "emoji": "👑", "en": "Who God is", "fr": "Qui est Dieu" },
+  { "id": "salvation", "emoji": "✝️", "en": "Salvation & new birth", "fr": "Le salut et la nouvelle naissance" },
+  { "id": "grace", "emoji": "🎁", "en": "Grace & forgiveness", "fr": "La grâce et le pardon" },
+  { "id": "love", "emoji": "🤝", "en": "Love & brotherly kindness", "fr": "L'amour et l'amour fraternel" },
+  { "id": "marriage", "emoji": "💍", "en": "Marriage & the home", "fr": "Le mariage et le foyer" },
+  { "id": "holiness", "emoji": "🤍", "en": "Holiness & godly living", "fr": "La sainteté et la vie pieuse" },
+  { "id": "healing", "emoji": "🩹", "en": "Divine healing", "fr": "La guérison divine" },
+  { "id": "worship", "emoji": "🎶", "en": "Worship & praise", "fr": "L'adoration et la louange" },
+  { "id": "trials", "emoji": "⛰️", "en": "Trials & overcoming", "fr": "Les épreuves et la victoire" },
+  { "id": "church", "emoji": "⛪", "en": "The Church & the Bride", "fr": "L'Église et l'Épouse" },
+  { "id": "coming", "emoji": "🌅", "en": "The coming of the Lord", "fr": "Le retour du Seigneur" },
+  { "id": "bible-lives", "emoji": "👣", "en": "Lessons from Bible lives", "fr": "Leçons de vies bibliques" }
+]

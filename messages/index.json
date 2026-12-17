@@ -2,6 +2,25 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "the-trumpet-of-liberty",
+   "date": "2026-12-17",
+   "cats": [
+    "grace",
+    "salvation",
+    "coming"
+   ],
+   "title": {
+    "en": "The Trumpet of Liberty",
+    "fr": "La trompette de la liberté"
+   },
+   "summary": {
+    "en": "Every fiftieth year in Israel a trumpet sounded, debts were released and families walked home to the land they had lost. That year of Jubilee was a picture of what Jesus came to do, and of the great homecoming still to come.",
+    "fr": "Chaque cinquantième année, en Israël, une trompette retentissait, les dettes étaient remises et les familles rentraient sur la terre qu'elles avaient perdue. Cette année du jubilé annonçait ce que Jésus est venu faire, et le grand retour à la maison qui nous attend encore."
+   },
+   "cover": "https://ninthhour.org/messages/img/the-trumpet-of-liberty-cover.webp",
+   "minutes": 6
+  },
+  {
    "id": "growing-up-into-christ",
    "date": "2026-12-16",
    "cats": [

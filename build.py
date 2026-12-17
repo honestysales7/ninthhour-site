@@ -65,9 +65,9 @@ def page(title, desc, body, depth=0):
 <link rel="icon" href="{up}favicon.png">
 <style>{CSS}</style></head><body>
 <header class="nav"><div class="wrap"><a class="brand" href="{up or './'}"><img src="{up}img/icon.png" alt="">Ninth Hour</a>
-<nav><a class="link" href="{up}#features">Features</a><a class="link" href="{up}messages/">Messages</a><a class="link" href="{up}#new">What&rsquo;s new</a><a class="link" href="{up}#free">Free</a><a class="link" href="mailto:hello@ninthhour.org">Contact</a></nav></div></header>
+<nav><a class="link" href="{up}#features">Features</a><a class="link" href="{up}messages/">Messages</a><a class="link" href="{up}#new">What&rsquo;s new</a><a class="link" href="{up}#free">Free</a><a class="link" href="{up}#watch">Watch</a><a class="link" href="mailto:hello@ninthhour.org">Contact</a></nav></div></header>
 {body}
-<footer><div class="wrap"><a href="{up}privacy/">Privacy</a><a href="{up}terms/">Terms</a><a href="mailto:hello@ninthhour.org">hello@ninthhour.org</a>
+<footer><div class="wrap"><a href="https://www.youtube.com/@ninthhourapp">▶ YouTube</a><a href="https://www.tiktok.com/@ninthhourapp">♪ TikTok</a><a href="{up}privacy/">Privacy</a><a href="{up}terms/">Terms</a><a href="mailto:hello@ninthhour.org">hello@ninthhour.org</a>
 <p>&copy; 2026 Honesty Sales Ltd &middot; Company no. 15075596 &middot; PA103 Technology Centre, Glaisher Drive, Wolverhampton WV10 9RU, UK</p></div></footer>
 {trumpet}</body></html>"""
 
@@ -137,7 +137,7 @@ home = f"""
 <div><h1>Ninth Hour</h1><p class="tag">Prayer &amp; Devotion</p>
 <p class="lead">Pray at the hours God's people have kept since Bible times, and read His Word every day. A calm, beautiful companion for your walk with God.</p>
 <a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a> <a class="btn" href="/app/">🌐 Use it in your browser</a>
-<p class="small">Android, iPhone and the web &middot; Free, with nothing to buy</p></div>
+<p class="small">On your phone, tablet and computer (iPhone, iPad, Android and any web browser) &middot; Free, with nothing to buy</p></div>
 <img class="phone" src="img/1-today.jpg" alt="Ninth Hour Today screen" width="300">
 </div></section>
 
@@ -170,9 +170,15 @@ home = f"""
 
 <section><div class="wrap"><p class="verse">“Peter and John were going up into the temple at the hour of prayer, the ninth hour.”<small>Acts 3:1 (World English Bible)</small></p></div></section>
 
+<section id="watch"><div class="wrap">
+<h2>Watch and pray with us</h2>
+<p class="sub">Three new videos every day: a verse of the day each morning, a Bible cartoon for the family at lunchtime, and every evening the Bible story from Genesis to Revelation, church history, songs to sing along with, guided prayers and teaching.</p>
+<a class="btn" href="https://www.youtube.com/@ninthhourapp">▶ Ninth Hour on YouTube</a> <a class="btn" href="https://www.tiktok.com/@ninthhourapp">♪ Ninth Hour on TikTok</a>
+</div></section>
+
 <section id="free"><div class="wrap">
 <h2>Free for everyone</h2>
-<p class="sub">Every prayer plan, the full daily readings, every prayer length, all the call sounds and the daily devotional are free. No subscription, no adverts, nothing to buy. If it blesses you, you can <a href="/give/">support Ninth Hour</a> with a gift of any amount.</p>
+<p class="sub">Every prayer plan, the full daily readings, every prayer length, all the call sounds and the daily devotional are free. No subscription, no adverts, nothing to buy. Use it on your phone, your tablet or your computer: everything works the same everywhere. If it blesses you, you can <a href="/give/">support Ninth Hour</a> with a gift of any amount.</p>
 <a class="btn" href="{PLAY}">▶ Get it on Google Play</a> <a class="btn" href="{APPSTORE}"> Download on the App Store</a> <a class="btn" href="/app/">🌐 Use it in your browser</a>
 </div></section>
 """

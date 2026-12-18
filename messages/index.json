@@ -2,6 +2,25 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "the-name-we-carry",
+   "date": "2026-12-18",
+   "cats": [
+    "holiness",
+    "deity",
+    "worship"
+   ],
+   "title": {
+    "en": "The Name We Carry",
+    "fr": "Le nom que nous portons"
+   },
+   "summary": {
+    "en": "From Babel to Revelation, the Bible sets proud names that rob God of His glory beside the one name He has exalted above all others. Discover what it means to hallow God's name and to carry the name of Christ well in everyday life.",
+    "fr": "De Babel à l'Apocalypse, la Bible place les noms orgueilleux qui dérobent la gloire de Dieu en face du seul nom qu'il a élevé au-dessus de tous les autres. Découvrez ce que veut dire sanctifier le nom de Dieu et bien porter le nom du Christ dans la vie de tous les jours."
+   },
+   "cover": "https://ninthhour.org/messages/img/the-name-we-carry-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "the-trumpet-of-liberty",
    "date": "2026-12-17",
    "cats": [

@@ -2,6 +2,25 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "the-god-who-goes-before-us",
+   "date": "2026-12-19",
+   "cats": [
+    "faith",
+    "holy-spirit",
+    "word"
+   ],
+   "title": {
+    "en": "The God Who Goes Before Us",
+    "fr": "Le Dieu qui marche devant nous"
+   },
+   "summary": {
+    "en": "From the pillar of cloud in the wilderness to the Shepherd who calls His sheep by name, the Bible shows a God who does not leave His people to find their own way. Discover how He guides us today through His Spirit and His Word, one faithful step at a time.",
+    "fr": "De la colonne de nuée au désert jusqu'au Berger qui appelle ses brebis par leur nom, la Bible montre un Dieu qui ne laisse pas son peuple chercher seul son chemin. Découvrez comment il nous guide aujourd'hui par son Esprit et par sa Parole, un pas fidèle après l'autre."
+   },
+   "cover": "https://ninthhour.org/messages/img/the-god-who-goes-before-us-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "the-name-we-carry",
    "date": "2026-12-18",
    "cats": [

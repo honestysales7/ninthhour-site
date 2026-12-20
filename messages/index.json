@@ -2,6 +2,25 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "pressing-on-towards-the-goal",
+   "date": "2026-12-20",
+   "cats": [
+    "perfection",
+    "faith",
+    "word"
+   ],
+   "title": {
+    "en": "Pressing On Towards the Goal",
+    "fr": "Courir vers le but"
+   },
+   "summary": {
+    "en": "Even the apostle Paul said he had not yet arrived, yet he kept running with all his strength. Discover what the Bible means by Christian maturity, why God's goal for us is the likeness of His Son, and how to keep pressing on when the road is long.",
+    "fr": "Même l'apôtre Paul disait qu'il n'était pas encore arrivé, et pourtant il courait de toutes ses forces. Découvrez ce que la Bible appelle la maturité chrétienne, pourquoi le but de Dieu pour nous est la ressemblance de son Fils, et comment continuer à courir quand le chemin est long."
+   },
+   "cover": "https://ninthhour.org/messages/img/pressing-on-towards-the-goal-cover.webp",
+   "minutes": 6
+  },
+  {
    "id": "the-god-who-goes-before-us",
    "date": "2026-12-19",
    "cats": [

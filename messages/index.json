@@ -2,6 +2,25 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "the-lives-we-touch",
+   "date": "2026-12-21",
+   "cats": [
+    "love",
+    "bible-lives",
+    "holiness"
+   ],
+   "title": {
+    "en": "The Lives We Touch",
+    "fr": "Les vies que nous touchons"
+   },
+   "summary": {
+    "en": "No one lives to himself: every day our words and ways are quietly shaping someone else. Walk with Andrew, Ruth, Barnabas and a faithful grandmother, and discover how God uses one ordinary life to bring others to Him.",
+    "fr": "Personne ne vit pour soi-même : chaque jour, nos paroles et notre conduite façonnent discrètement quelqu'un d'autre. Marchez avec André, Ruth, Barnabas et une grand-mère fidèle, et découvrez comment Dieu se sert d'une vie ordinaire pour en conduire d'autres à lui."
+   },
+   "cover": "https://ninthhour.org/messages/img/the-lives-we-touch-cover.webp",
+   "minutes": 6
+  },
+  {
    "id": "pressing-on-towards-the-goal",
    "date": "2026-12-20",
    "cats": [

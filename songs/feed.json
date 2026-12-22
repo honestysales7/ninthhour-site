@@ -196,6 +196,191 @@
     "tempo": 76,
     "time": "4/4"
    }
+  },
+  {
+   "id": "glory-in-the-highest",
+   "kind": "hymn",
+   "title": {
+    "en": "Glory in the Highest",
+    "fr": "Gloire au plus haut des cieux"
+   },
+   "ref": "LUK 2",
+   "about": {
+    "en": "A Christmas song from Luke 2, sung the way the early church sang: a leader sings each line and everyone answers \"Glory, glory\". The shepherds, the angel's news and the song of heaven's army. Words based on Luke 2:8-20.",
+    "fr": "Un chant de Noël tiré de Luc 2, chanté comme l'Église primitive chantait : un meneur chante chaque ligne et tous répondent « Gloire, gloire ». Les bergers, la nouvelle de l'ange et le chant de l'armée céleste. Paroles inspirées de Luc 2:8-20 (en anglais)."
+   },
+   "audio": "https://ninthhour.org/songs/glory-in-the-highest.mp3",
+   "image": "https://ninthhour.org/songs/glory-in-the-highest.webp",
+   "duration": 151.5,
+   "released": "2026-12-24",
+   "lines": [
+    {
+     "t": 11.3,
+     "e": 16.7,
+     "text": "Shepherds watching through the night"
+    },
+    {
+     "t": 16.8,
+     "e": 22.4,
+     "text": "Glory, glory",
+     "answer": true
+    },
+    {
+     "t": 22.5,
+     "e": 27.5,
+     "text": "Suddenly a shining light"
+    },
+    {
+     "t": 27.6,
+     "e": 33.0,
+     "text": "Glory, glory",
+     "answer": true
+    },
+    {
+     "t": 33.1,
+     "e": 37.2,
+     "text": "\"Do not fear,\" the angel said"
+    },
+    {
+     "t": 37.4,
+     "e": 38.95,
+     "text": "Glory, glory",
+     "answer": true
+    },
+    {
+     "t": 39.0,
+     "e": 42.5,
+     "text": "\"Christ is born in Bethlehem\""
+    },
+    {
+     "t": 42.56,
+     "e": 45.3,
+     "text": "Glory, glory",
+     "answer": true
+    },
+    {
+     "t": 45.4,
+     "e": 50.8,
+     "text": "Glory to God in the highest"
+    },
+    {
+     "t": 50.88,
+     "e": 56.3,
+     "text": "Glory to God",
+     "answer": true
+    },
+    {
+     "t": 56.4,
+     "e": 61.8,
+     "text": "Peace on earth to all He loves"
+    },
+    {
+     "t": 61.9,
+     "e": 66.5,
+     "text": "Peace on earth",
+     "answer": true
+    },
+    {
+     "t": 67.7,
+     "e": 73.1,
+     "text": "Wrapped in cloths and laid in hay"
+    },
+    {
+     "t": 73.2,
+     "e": 78.6,
+     "text": "Glory, glory",
+     "answer": true
+    },
+    {
+     "t": 78.7,
+     "e": 84.2,
+     "text": "Christ the Saviour born today"
+    },
+    {
+     "t": 84.3,
+     "e": 89.5,
+     "text": "Glory, glory",
+     "answer": true
+    },
+    {
+     "t": 89.6,
+     "e": 93.8,
+     "text": "Heaven's army fills the sky"
+    },
+    {
+     "t": 93.9,
+     "e": 99.4,
+     "text": "Singing praise to God on high"
+    },
+    {
+     "t": 99.6,
+     "e": 106.5,
+     "text": "Glory to God in the highest"
+    },
+    {
+     "t": 106.6,
+     "e": 112.2,
+     "text": "Glory to God",
+     "answer": true
+    },
+    {
+     "t": 112.3,
+     "e": 118.0,
+     "text": "Peace on earth to all He loves"
+    },
+    {
+     "t": 118.1,
+     "e": 123.0,
+     "text": "Peace on earth",
+     "answer": true
+    },
+    {
+     "t": 124.2,
+     "e": 129.4,
+     "text": "Shepherds ran to see the King"
+    },
+    {
+     "t": 129.5,
+     "e": 134.6,
+     "text": "Glory, glory",
+     "answer": true
+    },
+    {
+     "t": 134.7,
+     "e": 138.8,
+     "text": "Now with them our hearts will sing"
+    },
+    {
+     "t": 138.9,
+     "e": 140.7,
+     "text": "Glory, glory",
+     "answer": true
+    },
+    {
+     "t": 140.8,
+     "e": 146.2,
+     "text": "Glory to God in the highest"
+    },
+    {
+     "t": 146.3,
+     "e": 151.0,
+     "text": "Glory to God, peace on earth",
+     "answer": true
+    }
+   ],
+   "refs": [
+    "LUK 2"
+   ],
+   "topics": [
+    "christmas",
+    "joy",
+    "worship",
+    "praise"
+   ],
+   "hours": [
+    "night",
+    "sunset"
+   ]
   }
  ]
 }

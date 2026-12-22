@@ -2,6 +2,25 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "the-one-who-holds-the-key",
+   "date": "2026-12-22",
+   "cats": [
+    "salvation",
+    "faith",
+    "prayer"
+   ],
+   "title": {
+    "en": "The One Who Holds the Key",
+    "fr": "Celui qui tient la clé"
+   },
+   "summary": {
+    "en": "We all know what it is to stand outside a door we cannot open. From the door of Noah's ark to the Lord who knocks at our own, discover the One who holds the key, and how to walk through the door He opens.",
+    "fr": "Nous savons tous ce que c'est que de rester devant une porte que nous ne pouvons pas ouvrir. De la porte de l'arche de Noé au Seigneur qui frappe à la nôtre, découvrez celui qui tient la clé, et comment franchir la porte qu'il ouvre."
+   },
+   "cover": "https://ninthhour.org/messages/img/the-one-who-holds-the-key-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "the-lives-we-touch",
    "date": "2026-12-21",
    "cats": [

@@ -2,6 +2,25 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "the-nearness-of-god",
+   "date": "2026-12-23",
+   "cats": [
+    "worship",
+    "prayer",
+    "faith"
+   ],
+   "title": {
+    "en": "The Nearness of God",
+    "fr": "La proximité de Dieu"
+   },
+   "summary": {
+    "en": "Moses would rather stay in the desert with God than enter the promised land without Him. From the garden to the torn veil, from Mary at Jesus' feet to the fourth man in the fire, discover how near God has come and how you can live in His presence today.",
+    "fr": "Moïse préférait rester dans le désert avec Dieu plutôt que d'entrer sans lui dans la terre promise. Du jardin d'Éden au voile déchiré, de Marie aux pieds de Jésus au quatrième homme dans le feu, découvrez combien Dieu s'est approché, et comment vivre aujourd'hui en sa présence."
+   },
+   "cover": "https://ninthhour.org/messages/img/the-nearness-of-god-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "the-one-who-holds-the-key",
    "date": "2026-12-22",
    "cats": [

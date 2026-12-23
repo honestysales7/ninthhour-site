@@ -6,12 +6,24 @@
    "kind": "psalm",
    "title": {
     "en": "Our Help Is in the Lord",
-    "fr": "Notre secours vient du Seigneur"
+    "fr": "Notre secours vient du Seigneur",
+    "tw": "Yɛn Mmoa Wɔ Awurade Mu",
+    "de": "Unsere Hilfe ist beim Herrn",
+    "pt": "O nosso socorro está no Senhor",
+    "ar": "عوننا في الرب",
+    "sw": "Msaada Wetu U Katika Bwana",
+    "he": "עזרתנו באדון"
    },
    "ref": "PSA 121",
    "about": {
     "en": "Psalm 121, a song for the hour of prayer, sung the way the early church sang the psalms: a leader sings and everyone answers. Words based on Psalm 121.",
-    "fr": "Le Psaume 121, un chant pour l’heure de la prière, chanté comme l’Église primitive chantait les psaumes : un meneur chante et tous répondent. Paroles inspirées du Psaume 121 (en anglais)."
+    "fr": "Le Psaume 121, un chant pour l’heure de la prière, chanté comme l’Église primitive chantait les psaumes : un meneur chante et tous répondent. Paroles inspirées du Psaume 121 (en anglais).",
+    "tw": "Dwom 121, dwom a ɛfa mpaeɛbɔ berɛ ho, a wɔto no sɛdeɛ kane asɔre no too nnwom no: ɔkannifoɔ to na obiara gye so. Nsɛm no gyina Dwom 121 so (Borɔfo kasa mu).",
+    "de": "Psalm 121, ein Lied für die Stunde des Gebets, gesungen wie die frühe Kirche die Psalmen sang: Einer singt vor, und alle antworten. Text nach Psalm 121 (auf Englisch).",
+    "pt": "Salmo 121, um cântico para a hora da oração, cantado como a igreja primitiva cantava os salmos: um líder canta e todos respondem. Letra baseada no Salmo 121 (em inglês).",
+    "ar": "المزمور 121، ترنيمة لساعة الصلاة، تُرنَّم كما كانت الكنيسة الأولى ترنم المزامير: قائد يرنم والجميع يجيبون. الكلمات مبنية على المزمور 121 (بالإنجليزية).",
+    "sw": "Zaburi 121, wimbo wa saa ya maombi, unaoimbwa kama kanisa la kwanza lilivyoimba zaburi: kiongozi huimba na wote huitikia. Maneno yametokana na Zaburi 121 (kwa Kiingereza).",
+    "he": "תהילים 121, שיר לשעת התפילה, מושר כמו שהקהילה הראשונה שרה את המזמורים: המוביל שר וכולם עונים. המילים על פי תהילים 121 (באנגלית)."
    },
    "audio": "https://ninthhour.org/songs/psalm-121.mp3",
    "image": "https://ninthhour.org/songs/psalm-121.webp",
@@ -202,12 +214,24 @@
    "kind": "hymn",
    "title": {
     "en": "Glory in the Highest",
-    "fr": "Gloire au plus haut des cieux"
+    "fr": "Gloire au plus haut des cieux",
+    "tw": "Animuonyam Nka Onyankopɔn wɔ Ɔsoro",
+    "de": "Ehre sei Gott in der Höhe",
+    "pt": "Glória nas alturas",
+    "ar": "المجد لله في الأعالي",
+    "sw": "Utukufu Juu Mbinguni",
+    "he": "כבוד במרומים"
    },
    "ref": "LUK 2",
    "about": {
     "en": "A Christmas song from Luke 2, sung the way the early church sang: a leader sings each line and everyone answers \"Glory, glory\". The shepherds, the angel's news and the song of heaven's army. Words based on Luke 2:8-20.",
-    "fr": "Un chant de Noël tiré de Luc 2, chanté comme l'Église primitive chantait : un meneur chante chaque ligne et tous répondent « Gloire, gloire ». Les bergers, la nouvelle de l'ange et le chant de l'armée céleste. Paroles inspirées de Luc 2:8-20 (en anglais)."
+    "fr": "Un chant de Noël tiré de Luc 2, chanté comme l'Église primitive chantait : un meneur chante chaque ligne et tous répondent « Gloire, gloire ». Les bergers, la nouvelle de l'ange et le chant de l'armée céleste. Paroles inspirées de Luc 2:8-20 (en anglais).",
+    "tw": "Buronya dwom a ɛfiri Luka 2, a wɔto no sɛdeɛ kane asɔre no toeɛ: ɔkannifoɔ to nkyekyɛmu biara na obiara gye so “Glory, glory”. Nnwanhwɛfoɔ no, ɔbɔfoɔ no asɛm ne ɔsoro asafo no dwom. Nsɛm no gyina Luka 2:8-20 so (Borɔfo kasa mu).",
+    "de": "Ein Weihnachtslied nach Lukas 2, gesungen wie in der frühen Kirche: Einer singt jede Zeile vor, und alle antworten „Glory, glory“. Die Hirten, die Botschaft des Engels und das Lied der himmlischen Heerscharen. Text nach Lukas 2:8-20 (auf Englisch).",
+    "pt": "Um cântico de Natal de Lucas 2, cantado como a igreja primitiva cantava: um líder canta cada linha e todos respondem “Glory, glory”. Os pastores, a notícia do anjo e o cântico do exército do céu. Letra baseada em Lucas 2:8-20 (em inglês).",
+    "ar": "ترنيمة ميلاد من لوقا 2، تُرنَّم كما كانت الكنيسة الأولى ترنم: قائد يرنم كل سطر والجميع يجيبون «Glory, glory». الرعاة، وخبر الملاك، وترنيمة جند السماء. الكلمات مبنية على لوقا 2:8-20 (بالإنجليزية).",
+    "sw": "Wimbo wa Krismasi kutoka Luka 2, unaoimbwa kama kanisa la kwanza lilivyoimba: kiongozi huimba kila mstari na wote huitikia “Glory, glory”. Wachungaji, habari ya malaika na wimbo wa jeshi la mbinguni. Maneno yametokana na Luka 2:8-20 (kwa Kiingereza).",
+    "he": "שיר לחג המולד מלוקס 2, מושר כמו שהקהילה הראשונה שרה: המוביל שר כל שורה וכולם עונים “Glory, glory”. הרועים, בשורת המלאך ושיר צבא השמיים. המילים על פי לוקס 2:8-20 (באנגלית)."
    },
    "audio": "https://ninthhour.org/songs/glory-in-the-highest.mp3",
    "image": "https://ninthhour.org/songs/glory-in-the-highest.webp",

@@ -7,18 +7,36 @@
  ],
  "title": {
   "en": "Growing Up Into Christ",
-  "fr": "Grandir en Christ"
+  "fr": "Grandir en Christ",
+  "tw": "Yɛrenyini Akɔ Kristo Mu",
+  "de": "Zu Christus hin wachsen",
+  "pt": "Crescendo até Cristo",
+  "ar": "ننمو إلى المسيح",
+  "sw": "Kukua Kumfikia Kristo",
+  "he": "לגדול אל המשיח"
  },
  "summary": {
   "en": "God does not want His children to stay babies. He has given us a pattern, Christ Himself, and shown us how to grow towards Him, stone by stone, until love holds everything together.",
-  "fr": "Dieu ne veut pas que ses enfants restent des bébés. Il nous a donné un modèle, Christ lui-même, et nous montre comment grandir vers lui, pierre après pierre, jusqu'à ce que l'amour tienne tout ensemble."
+  "fr": "Dieu ne veut pas que ses enfants restent des bébés. Il nous a donné un modèle, Christ lui-même, et nous montre comment grandir vers lui, pierre après pierre, jusqu'à ce que l'amour tienne tout ensemble.",
+  "tw": "Onyankopɔn mpɛ sɛ ne mma bɛkɔ so ayɛ mmofra nkokoaa. Wama yɛn nhwɛsoɔ, Kristo no ankasa, na wakyerɛ yɛn sɛdeɛ yɛbɛnyini akɔ ne nkyɛn, ɛboɔ so ɛboɔ, kɔsi sɛ ɔdɔ bɛka biribiara abɔ mu.",
+  "de": "Gott will nicht, dass seine Kinder klein bleiben. Er hat uns ein Vorbild gegeben, Christus selbst, und uns gezeigt, wie wir auf ihn hin wachsen, Stein für Stein, bis die Liebe alles zusammenhält.",
+  "pt": "Deus não quer que seus filhos continuem bebês. Ele nos deu um modelo, o próprio Cristo, e nos mostrou como crescer em direção a ele, pedra por pedra, até que o amor mantenha tudo unido.",
+  "ar": "لا يريد الله أن يبقى أولاده أطفالًا. لقد أعطانا مثالًا هو المسيح نفسه، وأرانا كيف ننمو نحوه حجرًا فوق حجر، حتى تجمع المحبة كل شيء معًا.",
+  "sw": "Mungu hataki watoto wake wabaki wachanga. Ametupa kielelezo, Kristo mwenyewe, na ametuonyesha jinsi ya kukua kumwelekea, jiwe kwa jiwe, hadi upendo uunganishe kila kitu pamoja.",
+  "he": "אלוהים אינו רוצה שילדיו יישארו תינוקות. הוא נתן לנו דוגמה, המשיח עצמו, והראה לנו איך לגדול לקראתו, אבן על אבן, עד שהאהבה מחזיקה את הכול יחד."
  },
  "cover": "https://ninthhour.org/messages/img/growing-up-into-christ-cover.webp",
  "sections": [
   {
    "h": {
     "en": "Born to grow",
-    "fr": "Nés pour grandir"
+    "fr": "Nés pour grandir",
+    "tw": "Wɔwoo yɛn sɛ yɛnnyini",
+    "de": "Geboren, um zu wachsen",
+    "pt": "Nascidos para crescer",
+    "ar": "مولودون لننمو",
+    "sw": "Tumezaliwa ili tukue",
+    "he": "נולדנו כדי לגדול"
    },
    "p": {
     "en": [
@@ -28,23 +46,65 @@
     "fr": [
      "Le jour où un bébé naît, il est entièrement l'enfant de ses parents. Il porte leur vie et leur ressemblance, et rien ne peut changer à qui il appartient. Mais aucune mère ne veut que son bébé reste un bébé pour toujours. Toute la maison guette le premier sourire, le premier mot, les premiers pas. Une vie en bonne santé grandit.",
      "Il en est de même lorsque nous naissons de nouveau. Dès que nous croyons en Jésus-Christ, nous devenons enfants de Dieu. C'est un don accompli. Pourtant, la Bible ne présente jamais la nouvelle naissance comme la fin du chemin, mais comme le commencement. Pierre écrit aux croyants comme à des enfants nouveau-nés et leur dit de désirer le lait pur de la Parole de Dieu, afin de grandir."
+    ],
+    "tw": [
+     "Ɛda a wɔwo akokoaa no, ɔyɛ nʼawofoɔ ba pɛpɛɛpɛ. Ɔwɔ wɔn nkwa ne wɔn sɛso, na biribiara rentumi nsesa onipa a ɔyɛ ne dea. Nanso ɛna biara mpɛ sɛ ne ba bɛyɛ akokoaa daa. Obiara a ɔwɔ efie hɔ de anigyeɛ twɛn ne sereɛ a ɛdi kan, nʼasɛmfua a ɛdi kan, nʼanammɔn a ɛdi kan. Nkwa a ahoɔden wɔ mu nyini.",
+     "Saa ara na ɛteɛ sɛ wɔsan wo yɛn foforɔ a. Berɛ a yɛgye Yesu Kristo di ara pɛ, yɛbɛyɛ Onyankopɔn mma. Ɛno yɛ akyɛdeɛ a awie pɛyɛ. Nanso Bible nkyerɛ da sɛ awoɔ foforɔ no yɛ akwantuo no awieeɛ. Ɛyɛ ahyɛaseɛ. Petro twerɛ gyidifoɔ sɛ mmofra nkokoaa a wɔawo wɔn foforɔ, na ɔka kyerɛ wɔn sɛ Onyankopɔn Asɛm nufosuo pa ho kɔm nne wɔn, na wɔanyini."
+    ],
+    "de": [
+     "Am Tag seiner Geburt ist ein Baby ganz und gar das Kind seiner Eltern. Es trägt ihr Leben und ihre Züge in sich, und nichts kann ändern, zu wem es gehört. Aber keine Mutter möchte, dass ihr Baby für immer ein Baby bleibt. Alle im Haus warten gespannt auf das erste Lächeln, das erste Wort, die ersten Schritte. Gesundes Leben wächst.",
+     "So ist es auch, wenn wir von Neuem geboren werden. In dem Augenblick, in dem wir an Jesus Christus glauben, werden wir Kinder Gottes. Das ist ein fertiges Geschenk. Doch die Bibel beschreibt die neue Geburt nie als das Ende der Reise. Sie ist der Anfang. Petrus schreibt den Gläubigen wie neugeborenen Kindern und sagt ihnen, sie sollen nach der reinen Milch des Wortes Gottes hungern, damit sie wachsen."
+    ],
+    "pt": [
+     "No dia em que nasce, um bebê é completamente filho dos seus pais. Traz a vida e a semelhança deles, e nada pode mudar a quem pertence. Mas nenhuma mãe quer que o seu bebê seja bebê para sempre. Todos em casa esperam com atenção o primeiro sorriso, a primeira palavra, os primeiros passos. Vida saudável cresce.",
+     "É o mesmo quando nascemos de novo. No momento em que cremos em Jesus Cristo, nos tornamos filhos de Deus. É um presente completo. Mas a Bíblia nunca mostra o novo nascimento como o fim da jornada. É o começo. Pedro escreve aos cristãos como a bebês recém-nascidos e lhes diz que tenham fome do leite puro da Palavra de Deus, para que cresçam."
+    ],
+    "ar": [
+     "في يوم ولادته يكون الطفل ابنًا لوالديه بالكامل. يحمل حياتهما وشبههما، ولا شيء يغير لمن ينتمي. لكن لا أم تريد أن يبقى طفلها رضيعًا إلى الأبد. كل من في البيت ينتظر أول ابتسامة وأول كلمة وأولى الخطوات. الحياة السليمة تنمو.",
+     "هكذا يكون الأمر حين نولد من جديد. في اللحظة التي نؤمن فيها بيسوع المسيح نصير أولاد الله. هذه عطية كاملة. لكن الكتاب المقدس لا يصور الولادة الجديدة أبدًا كنهاية الرحلة. إنها البداية. يكتب بطرس إلى المؤمنين كأطفال مولودين الآن، ويقول لهم أن يشتهوا لبن كلمة الله النقي لكي ينموا."
+    ],
+    "sw": [
+     "Siku mtoto anapozaliwa, ni mtoto kamili wa wazazi wake. Amebeba uhai wao na sura yao, na hakuna kinachoweza kubadilisha yeye ni wa nani. Lakini hakuna mama anayetaka mtoto wake abaki mchanga milele. Kila mtu nyumbani anangoja tabasamu la kwanza, neno la kwanza, hatua za kwanza. Uhai wenye afya hukua.",
+     "Ndivyo ilivyo tunapozaliwa mara ya pili. Wakati ule ule tunapomwamini Yesu Kristo, tunakuwa watoto wa Mungu. Hiyo ni zawadi iliyokamilika. Lakini Biblia kamwe haionyeshi kuzaliwa upya kuwa mwisho wa safari. Ni mwanzo. Petro anawaandikia waumini kama watoto wachanga na kuwaambia wawe na njaa ya maziwa safi ya Neno la Mungu, ili wakue."
+    ],
+    "he": [
+     "ביום שבו תינוק נולד, הוא לגמרי ילד של הוריו. הוא נושא את חייהם ואת דמותם, ושום דבר לא יכול לשנות למי הוא שייך. אבל אף אם לא רוצה שהתינוק שלה יישאר תינוק לתמיד. כולם בבית מחכים לחיוך הראשון, למילה הראשונה, לצעדים הראשונים. חיים בריאים גדלים.",
+     "כך גם כשאנחנו נולדים מחדש. ברגע שאנחנו מאמינים בישוע המשיח אנחנו נעשים ילדי אלוהים. זו מתנה שלמה. ובכל זאת הכתובים אף פעם אינם מתארים את הלידה החדשה כסוף הדרך. היא ההתחלה. פטרוס כותב למאמינים כאל תינוקות שזה עתה נולדו, ואומר להם להשתוקק לחלב הזך של דבר אלוהים כדי שיגדלו."
     ]
    },
    "verse": {
     "ref": "1PE 2:2",
     "en": "Like newborn babies, crave pure spiritual milk, so that by it you may grow up in your salvation…",
-    "fr": "désirez, comme des enfants nouveau-nés, le lait spirituel et pur, afin que par lui vous croissiez pour le salut…"
+    "fr": "désirez, comme des enfants nouveau-nés, le lait spirituel et pur, afin que par lui vous croissiez pour le salut…",
+    "tw": "Monyɛ sɛ nkɔkoaa a ɛberɛ biara sukɔm de mo, sɛ mobɛnya honhom mu nufosuo kronn anom, na sɛ monom a moanyini na wɔagye mo nkwa.",
+    "de": "und seid begierig nach der vernünftigen, lautern Milch als die jetzt geborenen Kindlein, auf daß ihr durch dieselbe zunehmet,",
+    "pt": "e desejai ansiosamente, como bebês recém-nascidos, o leite da Palavra, não falsificado, para que por meio dele estejais crescendo;",
+    "ar": "وَكَأَطْفَالٍ مَوْلُودِينَ ٱلْآنَ، ٱشْتَهُوا ٱللَّبَنَ ٱلْعَقْلِيَّ ٱلْعَدِيمَ ٱلْغِشِّ لِكَيْ تَنْمُوا بِهِ،",
+    "sw": "Kama watoto wachanga, waliozaliwa sasa, yatamanini maziwa ya kiroho yasiyochanganywa na kitu kingine chochote, ili kwa hayo mpate kukua katika wokovu,",
+    "he": "וכעללים אשר מקרוב נולדו התאוו לחלב השכלי והזך למען תגדלו בו."
    },
    "pic": "https://ninthhour.org/messages/img/growing-up-into-christ-1.webp",
    "cap": {
     "en": "A child truly belongs to the family from the first day, but everyone longs to see it grow.",
-    "fr": "Un enfant appartient vraiment à la famille dès le premier jour, mais tous désirent le voir grandir."
+    "fr": "Un enfant appartient vraiment à la famille dès le premier jour, mais tous désirent le voir grandir.",
+    "tw": "Abɔfra yɛ abusua no ba ampa firi ɛda a ɛdi kan no, nanso obiara ani gyina sɛ ɔbɛhunu sɛ ɔrenyini.",
+    "de": "Ein Kind gehört vom ersten Tag an wirklich zur Familie, aber alle sehnen sich danach, es wachsen zu sehen.",
+    "pt": "A criança pertence de verdade à família desde o primeiro dia, mas todos anseiam vê-la crescer.",
+    "ar": "ينتمي الطفل إلى العائلة حقًا من اليوم الأول، لكن الجميع يشتاقون أن يروه ينمو.",
+    "sw": "Mtoto ni wa familia kweli tangu siku ya kwanza, lakini kila mtu anatamani kumwona akikua.",
+    "he": "ילד שייך באמת למשפחה מהיום הראשון, אבל כולם משתוקקים לראות אותו גדל."
    }
   },
   {
    "h": {
     "en": "The measure we are growing towards",
-    "fr": "La mesure vers laquelle nous grandissons"
+    "fr": "La mesure vers laquelle nous grandissons",
+    "tw": "Susudua a yɛrenyini akɔ ho",
+    "de": "Das Maß, auf das wir zuwachsen",
+    "pt": "A medida para a qual crescemos",
+    "ar": "القياس الذي ننمو نحوه",
+    "sw": "Kipimo tunachokikulia",
+    "he": "המידה שלקראתה אנחנו גדלים"
    },
    "p": {
     "en": [
@@ -54,18 +114,54 @@
     "fr": [
      "Quand un enfant grandit, il grandit vers quelque chose : la ressemblance d'un homme ou d'une femme adulte. Paul nous dit vers quoi le croyant grandit. Ce n'est pas une liste de règles, ni une autre personne de l'Église. C'est Christ lui-même. Dieu a donné à son peuple des apôtres, des prophètes, des évangélistes, des pasteurs et des docteurs dans un seul but : l'édifier jusqu'à ce qu'il parvienne à la mesure de la stature parfaite de Christ.",
      "C'est le plan de Dieu depuis le commencement. Romains 8:29 dit qu'il a choisi son peuple pour qu'il soit semblable à l'image de son Fils. Dans la Bible, la perfection ne signifie pas quelqu'un qui ne fait jamais d'erreur. Elle signifie la maturité : être pleinement grandi, complet. Dieu ne nous demande pas de l'impressionner. Il nous demande de grandir jusqu'à la ressemblance de son Fils, et il a promis d'achever ce qu'il a commencé."
+    ],
+    "tw": [
+     "Sɛ abɔfra renyini a, ɔnyini kɔ biribi ho: ɔpanin sɛso. Paulo ka deɛ gyidini nyini kɔ ho kyerɛ yɛn. Ɛnyɛ mmara bi, na ɛnyɛ obi foforɔ a ɔwɔ asɔre no mu. Ɛyɛ Kristo no ankasa. Onyankopɔn maa ne nkurɔfoɔ asomafoɔ, adiyifoɔ, asɛmpakafoɔ, nnwanhwɛfoɔ ne akyerɛkyerɛfoɔ wɔ atirimpɔ baako pɛ ho: sɛ wɔbɛkyekyere wɔn kɔsi sɛ wɔbɛduru Kristo mudie no nyinaa ho.",
+     "Yei ne Onyankopɔn nhyehyɛeɛ firi mfitiaseɛ. Romafoɔ 8:29 ka sɛ ɔyii ne nkurɔfoɔ sɛ wɔnyɛ sɛ ne Ba no. Asɛmfua pɛyɛ a ɛwɔ Bible mu no nkyerɛ obi a ɔnni mfomsoɔ da. Ɛkyerɛ onyini a awie, deɛ ɛdi mu. Onyankopɔn nka sɛ yɛnyɛ biribi mma nʼani nsɔ yɛn. Ɔka sɛ yɛnnyini nyɛ sɛ ne Ba no, na wahyɛ bɔ sɛ deɛ wahyɛ aseɛ no ɔbɛwie."
+    ],
+    "de": [
+     "Wenn ein Kind wächst, wächst es auf etwas zu: auf das Bild eines erwachsenen Menschen. Paulus sagt uns, worauf der Gläubige zuwächst. Es ist keine Liste von Regeln und auch nicht jemand anderes in der Gemeinde. Es ist Christus selbst. Gott gab seinem Volk Apostel, Propheten, Evangelisten, Hirten und Lehrer zu einem einzigen Zweck: es aufzubauen, bis es das volle Maß Christi erreicht.",
+     "Das ist Gottes Plan von Anfang an. Römer 8:29 sagt, dass er sein Volk dazu bestimmt hat, dem Bild seines Sohnes gleich zu werden. Das Wort Vollkommenheit meint in der Bibel nicht jemanden, der nie einen Fehler macht. Es meint Reife: ausgewachsen, vollständig sein. Gott verlangt nicht, dass wir ihn beeindrucken. Er bittet uns, in das Bild seines Sohnes hineinzuwachsen, und er hat versprochen, zu vollenden, was er begonnen hat."
+    ],
+    "pt": [
+     "Quando uma criança cresce, cresce em direção a algo: a semelhança de um adulto. Paulo nos diz para onde o cristão cresce. Não é uma lista de regras, nem outra pessoa da igreja. É o próprio Cristo. Deus deu ao seu povo apóstolos, profetas, evangelistas, pastores e mestres com um só propósito: edificá-lo até chegar à medida completa de Cristo.",
+     "Esse é o plano de Deus desde o princípio. Romanos 8:29 diz que ele destinou o seu povo a ser conforme a imagem do seu Filho. A palavra perfeição, na Bíblia, não quer dizer alguém que nunca erra. Quer dizer maturidade, ser plenamente crescido, completo. Deus não está pedindo que o impressionemos. Está pedindo que cresçamos até a semelhança do seu Filho, e prometeu terminar o que começou."
+    ],
+    "ar": [
+     "حين ينمو الطفل ينمو نحو شيء ما: نحو شبه إنسان بالغ. ويخبرنا بولس نحو ماذا ينمو المؤمن. ليس قائمة قوانين، وليس شخصًا آخر في الكنيسة. إنه المسيح نفسه. أعطى الله شعبه رسلًا وأنبياء ومبشرين ورعاة ومعلمين لغاية واحدة: أن يبنوه حتى يبلغ قياس قامة ملء المسيح.",
+     "هذه خطة الله منذ البداية. تقول رومية 8:29 إنه عيّن شعبه ليكونوا مشابهين صورة ابنه. كلمة الكمال في الكتاب المقدس لا تعني شخصًا لا يخطئ أبدًا. إنها تعني النضج، أن نكتمل نموًا. لا يطلب الله منا أن نبهره. إنه يطلب أن ننمو إلى شبه ابنه، وقد وعد أن يتمم ما بدأه."
+    ],
+    "sw": [
+     "Mtoto anapokua, hukua kuelekea kitu fulani: sura ya mtu mzima. Paulo anatuambia mwamini hukua kuelekea nini. Si orodha ya sheria, wala si mtu mwingine kanisani. Ni Kristo mwenyewe. Mungu aliwapa watu wake mitume, manabii, wainjilisti, wachungaji na walimu kwa kusudi moja: kuwajenga hadi wafikie kimo kamili cha Kristo.",
+     "Huu ndio mpango wa Mungu tangu mwanzo. Warumi 8:29 inasema aliwachagua watu wake wafanane na Mwanawe. Neno ukamilifu katika Biblia halimaanishi mtu asiyekosea kamwe. Linamaanisha ukomavu, kukua kikamilifu, kutimia. Mungu hatuombi tumvutie. Anatuomba tukue hadi tufanane na Mwanawe, na ameahidi kumaliza alichokianza."
+    ],
+    "he": [
+     "כשילד גדל, הוא גדל לקראת משהו: דמותו של אדם בוגר. שאול אומר לנו לקראת מה גדל המאמין. זו לא רשימת חוקים, וזה לא מישהו אחר בקהילה. זה המשיח עצמו. אלוהים נתן לעמו שליחים, נביאים, מבשרים, רועים ומורים למטרה אחת: לבנות אותו עד שיגיע אל מלוא שיעור קומתו של המשיח.",
+     "זו תוכנית אלוהים מן ההתחלה. באל הרומים 8:29 כתוב שהוא ייעד את עמו להיות דומה לדמות בנו. המילה שלמות בכתובים אינה מתארת מי שאף פעם אינו טועה. היא מתארת בגרות, גדילה מלאה. אלוהים אינו מבקש שנרשים אותו. הוא מבקש שנגדל אל דמות בנו, והוא הבטיח להשלים את מה שהתחיל."
     ]
    },
    "verse": {
     "ref": "EPH 4:13",
     "en": "until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ.",
-    "fr": "jusqu’à ce que nous soyons tous parvenus à l’unité de la foi et de la connaissance du Fils de Dieu, à l’état d’homme fait, à la mesure de la stature parfaite de Christ…"
+    "fr": "jusqu’à ce que nous soyons tous parvenus à l’unité de la foi et de la connaissance du Fils de Dieu, à l’état d’homme fait, à la mesure de la stature parfaite de Christ…",
+    "tw": "kɔsi sɛ yɛn nyinaa bɛnya gyidie baako ne Onyankopɔn Ba no ho nimdeɛ baako, na yɛawie nyini wɔ Kristo mayɛ mu.",
+    "de": "bis daß wir alle hinkommen zu einerlei Glauben und Erkenntnis des Sohnes Gottes und ein vollkommener Mann werden, der da sei im Maße des vollkommenen Alters Christi,",
+    "pt": "até que todos cheguemos à unidade da fé e do conhecimento do Filho de Deus, à maturidade, à medida da estatura da plenitude de Cristo.",
+    "ar": "إِلَى أَنْ نَنْتَهِيَ جَمِيعُنَا إِلَى وَحْدَانِيَّةِ ٱلْإِيمَانِ وَمَعْرِفَةِ ٱبْنِ ٱللهِ. إِلَى إِنْسَانٍ كَامِلٍ. إِلَى قِيَاسِ قَامَةِ مِلْءِ ٱلْمَسِيحِ.",
+    "sw": "mpaka sote tutakapoufikia umoja katika imani na katika kumjua sana Mwana wa Mungu na kuwa watu wazima kwa kufikia kimo cha ukamilifu wa Kristo.",
+    "he": "עד כי נגיע כלנו לאחדות האמונה ודעת בן האלהים כאיש אחד שלם לשעור קומת מלוא המשיח."
    }
   },
   {
    "h": {
     "en": "No longer tossed by the waves",
-    "fr": "Ne plus être ballottés par les flots"
+    "fr": "Ne plus être ballottés par les flots",
+    "tw": "Asorɔkye nto yɛn nkyene ha ne ha bio",
+    "de": "Nicht mehr von den Wellen hin und her geworfen",
+    "pt": "Não mais jogados pelas ondas",
+    "ar": "لا تتقاذفنا الأمواج بعد",
+    "sw": "Haturushwi tena na mawimbi",
+    "he": "לא עוד נזרקים בין הגלים"
    },
    "p": {
     "en": [
@@ -75,23 +171,65 @@
     "fr": [
      "Paul nous donne une image de l'enfance spirituelle : une petite barque secouée sur une mer agitée, poussée d'un côté puis de l'autre par chaque vent. Le croyant qui reste un bébé est facilement ébranlé. Une idée nouvelle, une voix habile, une semaine difficile, une déception, et sa foi vacille de nouveau.",
      "Grandir ne veut pas dire que les vents cessent de souffler. Cela veut dire que nos racines s'enfoncent et que notre ancre tient. Au lieu d'être emporté par chaque doctrine nouvelle, le croyant mûr tient ferme à la vérité et la professe dans l'amour. Le but n'est pas de gagner des débats, mais de croître à tous égards en Christ, qui est le chef."
+    ],
+    "tw": [
+     "Paulo ma yɛn honhom mu mmofraberɛ ho mfonini: kodoɔ ketewa bi a ɛpo a ahum retu so rekyim no, na mframa biara pia no kɔ ha kɔ ha. Gyidini a ɔkɔ so yɛ akokoaa no, ɛnyɛ den sɛ wɔbɛhinhim no. Adwene foforɔ ba, obi a ɔnim kasa, dapɛn a ɛyɛ den, abasamtuo, na ne gyidie san hinhim.",
+     "Sɛ wonyini a ɛnkyerɛ sɛ mframa bɛgyae bɔ. Ɛkyerɛ sɛ yɛn nhini kɔ fam na yɛn sɛkyɛ no kura mu. Sɛ anka nkyerɛkyerɛ foforɔ biara bɛfa no akɔ no, gyidini a wanyini no kura nokorɛ no mu na ɔde ɔdɔ ka. Botaeɛ no nyɛ sɛ yɛbɛdi akyinnyeɛ mu nkonim, na mmom sɛ yɛbɛnyini wɔ yɛn asetena fa biara mu akɔ Kristo a ɔyɛ ti no mu."
+    ],
+    "de": [
+     "Paulus zeigt uns ein Bild davon, wie geistliche Kindheit aussieht: ein kleines Boot auf stürmischer See, das jeder Wind bald hierhin, bald dorthin treibt. Ein Gläubiger, der ein Baby bleibt, ist leicht zu bewegen. Eine neue Idee kommt, eine kluge Stimme, eine schwere Woche, eine Enttäuschung, und schon wankt sein Glaube wieder.",
+     "Erwachsen werden heißt nicht, dass die Winde aufhören. Es heißt, dass unsere Wurzeln tief gehen und unser Anker hält. Statt sich von jeder neuen Lehre mitreißen zu lassen, hält der reife Gläubige an der Wahrheit fest und sagt sie in Liebe. Es geht nicht darum, Streitgespräche zu gewinnen, sondern in allen Lebensbereichen zu Christus hin zu wachsen, der das Haupt ist."
+    ],
+    "pt": [
+     "Paulo nos dá um retrato da infância espiritual: um barquinho sacudido num mar agitado, empurrado para um lado e para o outro por qualquer vento. O cristão que continua bebê é facilmente movido. Chega uma ideia nova, uma voz esperta, uma semana difícil, uma decepção, e a fé dele balança de novo.",
+     "Crescer não quer dizer que os ventos parem de soprar. Quer dizer que as nossas raízes vão fundo e a nossa âncora segura. Em vez de ser levado por todo ensino novo, o cristão maduro se firma na verdade e a fala em amor. O alvo não é ganhar discussões, mas crescer, em cada área da vida, até Cristo, que é a cabeça."
+    ],
+    "ar": [
+     "يعطينا بولس صورة للطفولة الروحية: قارب صغير يتقاذفه بحر عاصف، تدفعه كل ريح إلى هنا ثم إلى هناك. المؤمن الذي يبقى طفلًا يسهل تحريكه. تأتي فكرة جديدة، أو صوت بارع، أو أسبوع صعب، أو خيبة، فيهتز إيمانه مرة أخرى.",
+     "النضج لا يعني أن الرياح تتوقف. يعني أن جذورنا تتعمق وأن مرساتنا تثبت. فبدل أن يحمله كل تعليم جديد، يتمسك المؤمن الناضج بالحق وينطق به في المحبة. ليس الهدف أن نكسب الجدال، بل أن ننمو في كل جانب من الحياة إلى المسيح الذي هو الرأس."
+    ],
+    "sw": [
+     "Paulo anatupa picha ya jinsi utoto wa kiroho ulivyo: mashua ndogo inayorushwa kwenye bahari yenye dhoruba, ikisukumwa huku na huku na kila upepo. Mwamini anayebaki mchanga hutikiswa kwa urahisi. Wazo jipya linakuja, sauti yenye ujanja, wiki ngumu, kukatishwa tamaa, na imani yake inatikisika tena.",
+     "Kukua hakumaanishi pepo zinaacha kuvuma. Kunamaanisha mizizi yetu inaenda chini na nanga yetu inashika. Badala ya kuchukuliwa na kila fundisho jipya, mwamini aliyekomaa hushika kweli na kuisema kwa upendo. Lengo si kushinda mabishano bali kukua, katika kila sehemu ya maisha, kumfikia Kristo aliye kichwa."
+    ],
+    "he": [
+     "שאול נותן לנו תמונה של ילדות רוחנית: סירה קטנה שנזרקת בים סוער, וכל רוח דוחפת אותה לכאן ולכאן. מאמין שנשאר תינוק קל להזיז. בא רעיון חדש, קול מתוחכם, שבוע קשה, אכזבה, ואמונתו שוב מתערערת.",
+     "להתבגר אין פירושו שהרוחות מפסיקות לנשוב. פירושו שהשורשים שלנו מעמיקים והעוגן שלנו מחזיק. במקום להיסחף עם כל לימוד חדש, המאמין הבוגר אוחז באמת ואומר אותה באהבה. המטרה אינה לנצח בוויכוחים, אלא לגדול, בכל תחום בחיים, אל המשיח, שהוא הראש."
     ]
    },
    "verse": {
     "ref": "EPH 4:14-15",
     "en": "Then we will no longer be infants, tossed about by the waves and carried around by every wind of teaching and by the clever cunning of men in their deceitful scheming. Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head.",
-    "fr": "afin que nous ne soyons plus des enfants, flottants et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction, mais que, professant la vérité dans la charité, nous croissions à tous égards en celui qui est le chef, Christ."
+    "fr": "afin que nous ne soyons plus des enfants, flottants et emportés à tout vent de doctrine, par la tromperie des hommes, par leur ruse dans les moyens de séduction, mais que, professant la vérité dans la charité, nous croissions à tous égards en celui qui est le chef, Christ.",
+    "tw": "Yɛrenyɛ mmɔfra bio, wɔn a asorɔkye bɔ wɔn kɔ deɛ ɛpɛ, na nkyerɛkyerɛ mframa biara de wɔn di akɔneaba na nnipa bradɛtofoɔ ne anifirefoɔ daadaa wɔn. Mmom, sɛ yɛtena ase nokorɛ ne ɔdɔ honhom mu a, yɛbɛnyini wɔ Kristo a ɔyɛ asafo no Ti mu.",
+    "de": "auf daß wir nicht mehr Kinder seien und uns bewegen und wiegen lassen von allerlei Wind der Lehre durch Schalkheit der Menschen und Täuscherei, womit sie uns erschleichen, uns zu verführen. Lasset uns aber rechtschaffen sein in der Liebe und wachsen in allen Stücken an dem, der das Haupt ist, Christus,",
+    "pt": "O fim disso é que não mais sejamos crianças inconstantes, levadas de um lado para outro por todo vento de doutrina, pelo engano dos pessoas que, para enganar, usam de fraudes com astúcia. Pelo contrário, sigamos a verdade em amor, e cresçamos em tudo naquele que é a cabeça: Cristo.",
+    "ar": "كَيْ لَا نَكُونَ فِي مَا بَعْدُ أَطْفَالًا مُضْطَرِبِينَ وَمَحْمُولِينَ بِكُلِّ رِيحِ تَعْلِيمٍ، بِحِيلَةِ ٱلنَّاسِ، بِمَكْرٍ إِلَى مَكِيدَةِ ٱلضَّلَالِ. بَلْ صَادِقِينَ فِي ٱلْمَحَبَّةِ، نَنْمُو فِي كُلِّ شَيْءٍ إِلَى ذَاكَ ٱلَّذِي هُوَ ٱلرَّأْسُ: ٱلْمَسِيحُ،",
+    "sw": "Ili tusiwe tena watoto wachanga, tukitupwatupwa huku na huku na kuchukuliwa na kila upepo wa mafundisho kwa hila za watu, kwa ujanja, kwa kufuata njia zao za udanganyifu. Badala yake, tukiambiana kweli kwa upendo, katika mambo yote tukue, hata tumfikie yeye aliye kichwa, yaani, Kristo.",
+    "he": "ולא נהיה עוד ילדים נגרשים ונדפים בכל רוח הלמוד בתרמית בני אדם ומקשותם אשר שתו להתעות. כי אם נדבר האמת באהבה ונגדלה בכל דבר לו למשיח שהוא הראש."
    },
    "pic": "https://ninthhour.org/messages/img/growing-up-into-christ-3.webp",
    "cap": {
     "en": "A spiritual child is like a small boat, pushed about by every wind.",
-    "fr": "Un enfant spirituel est comme une petite barque, poussée par chaque vent."
+    "fr": "Un enfant spirituel est comme une petite barque, poussée par chaque vent.",
+    "tw": "Honhom mu abɔfra te sɛ kodoɔ ketewa a mframa biara pia no.",
+    "de": "Ein geistliches Kind ist wie ein kleines Boot, das jeder Wind umhertreibt.",
+    "pt": "Uma criança espiritual é como um barquinho, empurrado por qualquer vento.",
+    "ar": "الطفل الروحي يشبه قاربًا صغيرًا تدفعه كل ريح.",
+    "sw": "Mtoto wa kiroho ni kama mashua ndogo inayosukumwa na kila upepo.",
+    "he": "ילד רוחני דומה לסירה קטנה שכל רוח דוחפת."
    }
   },
   {
    "h": {
     "en": "Building stone upon stone",
-    "fr": "Bâtir pierre sur pierre"
+    "fr": "Bâtir pierre sur pierre",
+    "tw": "Yɛsi ɛboɔ so ɛboɔ",
+    "de": "Stein auf Stein bauen",
+    "pt": "Construindo pedra sobre pedra",
+    "ar": "البناء حجرًا فوق حجر",
+    "sw": "Kujenga jiwe juu ya jiwe",
+    "he": "בונים אבן על אבן"
    },
    "p": {
     "en": [
@@ -103,23 +241,71 @@
      "Comment grandissons-nous ? Pierre répond par une image de bâtisseur. La foi est le fondement, et sur ce fondement nous devons joindre, en faisant tous nos efforts : la vertu, puis la science, puis la tempérance, puis la patience, puis la piété, puis l'amour fraternel, et enfin la charité.",
      "Remarquez l'ordre. Chaque pierre repose sur celle qui est en dessous. La vertu, c'est la foi qui se montre dans une vie bonne et honnête. La science, c'est apprendre à mieux connaître Dieu par sa Parole. La tempérance, c'est dire non à ce qui nous éloigne de lui. La patience persévère quand la route est longue. La piété est une vie tournée vers Dieu en toutes choses. L'amour fraternel est un soin chaleureux et concret pour nos frères et sœurs. Un bâtisseur ne peut pas poser les pierres du haut sans celles du bas, et un croyant ne passe pas d'une foi nouvelle à la pleine maturité en un seul pas.",
      "C'est une bonne nouvelle. Cela veut dire que la croissance n'est pas un mystère réservé à quelques-uns. C'est un chemin, et toute personne qui croit peut faire le prochain pas aujourd'hui."
+    ],
+    "tw": [
+     "Yɛyɛ dɛn na yɛnyini? Petro de odansifoɔ mfonini bua. Gyidie ne fapem no, na ɛsɛ sɛ yɛde mmɔdenmmɔ nyinaa de ka ho: nneyɛeɛ a ɛho teɛ, afei nimdeɛ, afei ahohyɛsoɔ, afei boasetɔ, afei nyamesom pa, afei onuadɔ, na awieeɛ no ɔdɔ.",
+     "Hwɛ nnidisoɔ no. Ɛboɔ biara da deɛ ɛhyɛ aseɛ no so. Nneyɛeɛ a ɛho teɛ yɛ gyidie a ɛda ne ho adi wɔ abrabɔ pa ne nokorɛ mu. Nimdeɛ ne sɛ yɛnam Onyankopɔn Asɛm so rehunu no yie. Ahohyɛsoɔ ne sɛ yɛbɛka sɛ daabi akyerɛ deɛ ɛtwe yɛn firi ne ho. Boasetɔ toa so berɛ a ɛkwan no ware. Nyamesom pa yɛ abrabɔ a ɛde nʼani kyerɛ Onyankopɔn wɔ biribiara mu. Onuadɔ yɛ ɔdɔ mu hwɛ a yɛde hwɛ yɛn nuanom. Odansifoɔ rentumi nto soro aboɔ no sɛ fam deɛ no nni hɔ a, na gyidini nso nnhuri mfiri gyidie foforɔ mu anammɔn baako nkɔduru onyini a awie.",
+     "Yei yɛ asɛmpa. Ɛkyerɛ sɛ onyini nyɛ ahintasɛm a wɔde ama nnipa kakra bi. Ɛyɛ ɛkwan, na obiara a ɔgye di no bɛtumi atu anammɔn a ɛdi hɔ no ɛnnɛ."
+    ],
+    "de": [
+     "Wie wachsen wir? Petrus antwortet mit dem Bild eines Baumeisters. Der Glaube ist das Fundament, und darauf sollen wir mit allem Eifer weiterbauen: Tugend, dann Erkenntnis, dann Selbstbeherrschung, dann Geduld, dann Gottseligkeit, dann brüderliche Liebe und schließlich die Liebe zu allen.",
+     "Achte auf die Reihenfolge. Jeder Stein ruht auf dem darunter. Tugend ist Glaube, der sich in einem guten und ehrlichen Leben zeigt. Erkenntnis heißt, Gott durch sein Wort besser kennenzulernen. Selbstbeherrschung sagt Nein zu dem, was uns von ihm wegzieht. Geduld geht weiter, wenn der Weg lang ist. Gottseligkeit ist ein Leben, das in allem Gott zugewandt ist. Brüderliche Liebe ist warme, praktische Fürsorge für unsere Geschwister. Ein Baumeister kann die oberen Steine nicht ohne die unteren setzen, und ein Gläubiger springt nicht mit einem Schritt vom jungen Glauben zur vollen Reife.",
+     "Das ist eine gute Nachricht. Es bedeutet: Wachstum ist kein Geheimnis für wenige. Es ist ein Weg, und jeder, der glaubt, kann heute den nächsten Schritt gehen."
+    ],
+    "pt": [
+     "Como crescemos? Pedro responde com a imagem de um construtor. A fé é o alicerce, e sobre ele devemos acrescentar, com todo empenho: virtude, depois conhecimento, depois domínio próprio, depois perseverança, depois devoção a Deus, depois amor fraternal e, por fim, o amor.",
+     "Repare na ordem. Cada pedra se apoia na de baixo. Virtude é a fé que aparece numa vida boa e honesta. Conhecimento é conhecer melhor a Deus por meio da sua Palavra. Domínio próprio é dizer não ao que nos afasta dele. Perseverança é continuar quando a estrada é longa. Devoção é uma vida voltada para Deus em tudo. Amor fraternal é cuidado carinhoso e prático pelos nossos irmãos. Um construtor não pode pôr as pedras de cima sem as de baixo, e um cristão não salta da fé nova para a plena maturidade num só passo.",
+     "Isso é uma boa notícia. Quer dizer que o crescimento não é um mistério reservado a poucos. É um caminho, e quem crê pode dar o próximo passo hoje."
+    ],
+    "ar": [
+     "كيف ننمو؟ يجيب بطرس بصورة بنّاء. الإيمان هو الأساس، وعليه نضيف بكل اجتهاد: الفضيلة، ثم المعرفة، ثم التعفف، ثم الصبر، ثم التقوى، ثم المودة الأخوية، وأخيرًا المحبة.",
+     "لاحظ الترتيب. كل حجر يستند إلى الذي تحته. الفضيلة هي إيمان يظهر في حياة صالحة صادقة. والمعرفة هي أن نعرف الله أكثر من خلال كلمته. والتعفف هو أن نقول لا لما يجذبنا بعيدًا عنه. والصبر يواصل السير حين يطول الطريق. والتقوى حياة متجهة إلى الله في كل شيء. والمودة الأخوية عناية دافئة وعملية بإخوتنا وأخواتنا. لا يستطيع البنّاء أن يضع الحجارة العليا بلا السفلى، ولا يقفز المؤمن من إيمان جديد إلى نضج كامل بخطوة واحدة.",
+     "هذا خبر سار. فهو يعني أن النمو ليس سرًا محفوظًا لقلة. إنه طريق، وكل من يؤمن يستطيع أن يخطو الخطوة التالية اليوم."
+    ],
+    "sw": [
+     "Tunakuaje? Petro anajibu kwa picha ya mjenzi. Imani ndiyo msingi, na juu ya msingi huo tunapaswa kuongeza, kwa bidii yote: wema, kisha maarifa, kisha kiasi, kisha saburi, kisha utauwa, kisha upendano wa ndugu, na mwishowe upendo.",
+     "Angalia mpangilio. Kila jiwe hukaa juu ya lililo chini yake. Wema ni imani inayojionyesha katika maisha mema na ya uaminifu. Maarifa ni kumjua Mungu zaidi kupitia Neno lake. Kiasi ni kusema hapana kwa kinachotuvuta mbali naye. Saburi huendelea njia inapokuwa ndefu. Utauwa ni maisha yanayomwelekea Mungu katika yote. Upendano wa ndugu ni utunzaji wa upendo na wa vitendo kwa ndugu zetu. Mjenzi hawezi kuweka mawe ya juu bila ya chini, na mwamini haruki kutoka imani changa hadi ukomavu kamili kwa hatua moja.",
+     "Hii ni habari njema. Inamaanisha kukua si siri ya watu wachache. Ni njia, na yeyote anayeamini anaweza kuchukua hatua inayofuata leo."
+    ],
+    "he": [
+     "איך גדלים? פטרוס עונה בתמונה של בנאי. האמונה היא היסוד, ועליו אנחנו מוסיפים בכל מאמץ: מידה טובה, אחר כך דעת, אחר כך שליטה עצמית, אחר כך סבלנות, אחר כך יראת אלוהים, אחר כך אהבת אחים, ולבסוף אהבה.",
+     "שימו לב לסדר. כל אבן נשענת על זו שמתחתיה. מידה טובה היא אמונה שנראית בחיים טובים וישרים. דעת היא להכיר את אלוהים יותר דרך דברו. שליטה עצמית היא לומר לא למה שמושך אותנו ממנו. סבלנות ממשיכה כשהדרך ארוכה. יראת אלוהים היא חיים שפונים אליו בכול. אהבת אחים היא דאגה חמה ומעשית לאחינו ולאחיותינו. בנאי אינו יכול להניח את האבנים העליונות בלי התחתונות, ומאמין אינו קופץ מאמונה צעירה לבגרות מלאה בצעד אחד.",
+     "זו בשורה טובה. פירושה שהגדילה אינה סוד ששמור למעטים. היא דרך, וכל מי שמאמין יכול לעשות היום את הצעד הבא."
     ]
    },
    "verse": {
     "ref": "2PE 1:5-7",
     "en": "For this very reason, make every effort to add to your faith virtue; and to virtue, knowledge; and to knowledge, self-control; and to self-control, perseverance; and to perseverance, godliness; and to godliness, brotherly kindness; and to brotherly kindness, love.",
-    "fr": "à cause de cela même, faites tous vos efforts pour joindre à votre foi la vertu, à la vertu la science, à la science la tempérance, à la tempérance la patience, à la patience la piété, à la piété l’amour fraternel, à l’amour fraternel la charité."
+    "fr": "à cause de cela même, faites tous vos efforts pour joindre à votre foi la vertu, à la vertu la science, à la science la tempérance, à la tempérance la patience, à la patience la piété, à la piété l’amour fraternel, à l’amour fraternel la charité.",
+    "tw": "Esiane saa enti, mommɔ mmɔden mfa nneyɛeɛ a ɛho teɛ nka mo gyidie ho; na momfa nimdeɛ nka nneyɛeɛ a ɛho teɛ ho; na momfa ahohyɛsoɔ nka mo nimdeɛ ho; na momfa boasetɔ nka mo ahohyɛsoɔ ho; na momfa nyamesom pa nka mo boasetɔ ho; na momfa onuadɔ nka nyamesom pa ho, na momfa ɔdɔ amapa nka onuadɔ ho.",
+    "de": "so wendet allen euren Fleiß daran und reichet dar in eurem Glauben Tugend und in der Tugend Erkenntnis und in der Erkenntnis Mäßigkeit und in der Mäßigkeit Geduld und in der Geduld Gottseligkeit und in der Gottseligkeit brüderliche Liebe und in der brüderlichen Liebe allgemeine Liebe.",
+    "pt": "E por isso mesmo, pondo todo o empenho, acrescentai a vossa fé virtude; e à virtude, conhecimento; E ao conhecimento, domínio próprio; e ao domínio próprio, paciência; e à paciência, devoção divina; E à devoção divina, amor fraternal; e ao amor fraternal, amor.",
+    "ar": "وَلِهَذَا عَيْنِهِ -وَأَنْتُمْ بَاذِلُونَ كُلَّ ٱجْتِهَادٍ- قَدِّمُوا فِي إِيمَانِكُمْ فَضِيلَةً، وَفِي ٱلْفَضِيلَةِ مَعْرِفَةً، وَفِي ٱلْمَعْرِفَةِ تَعَفُّفًا، وَفِي ٱلتَّعَفُّفِ صَبْرًا، وَفِي ٱلصَّبْرِ تَقْوَى، وَفِي ٱلتَّقْوَى مَوَدَّةً أَخَوِيَّةً، وَفِي ٱلْمَوَدَّةِ ٱلْأَخَوِيَّةِ مَحَبَّةً.",
+    "sw": "Kwa sababu hii hasa, jitahidini sana katika imani yenu kuongeza wema; na katika wema, maarifa; katika maarifa, kiasi; katika kiasi, saburi; katika saburi, utauwa; katika utauwa, upendano wa ndugu; na katika upendano wa ndugu, upendo.",
+    "he": "בעבור זאת השתדלו להעמיד באמונתכם את הצדקה ובצדקה את הדעת. ובדעת את הפרישות ובפרישות את הסבלנות ובסבלנות את החסידות. ובחסידות את האחוה ובאחוה את האהבה."
    },
    "pic": "https://ninthhour.org/messages/img/growing-up-into-christ-4.webp",
    "cap": {
     "en": "Faith is the foundation. Each new stone rests on the one beneath it.",
-    "fr": "La foi est le fondement. Chaque nouvelle pierre repose sur celle du dessous."
+    "fr": "La foi est le fondement. Chaque nouvelle pierre repose sur celle du dessous.",
+    "tw": "Gyidie ne fapem no. Ɛboɔ foforɔ biara da deɛ ɛhyɛ aseɛ no so.",
+    "de": "Der Glaube ist das Fundament. Jeder neue Stein ruht auf dem darunter.",
+    "pt": "A fé é o alicerce. Cada nova pedra se apoia na de baixo.",
+    "ar": "الإيمان هو الأساس. وكل حجر جديد يستند إلى الذي تحته.",
+    "sw": "Imani ndiyo msingi. Kila jiwe jipya hukaa juu ya lililo chini yake.",
+    "he": "האמונה היא היסוד. כל אבן חדשה נשענת על זו שמתחתיה."
    }
   },
   {
    "h": {
     "en": "Love holds it all together",
-    "fr": "L'amour tient tout ensemble"
+    "fr": "L'amour tient tout ensemble",
+    "tw": "Ɔdɔ ka ne nyinaa bɔ mu",
+    "de": "Die Liebe hält alles zusammen",
+    "pt": "O amor mantém tudo unido",
+    "ar": "المحبة تجمع كل شيء",
+    "sw": "Upendo huunganisha yote",
+    "he": "האהבה מחזיקה הכול יחד"
    },
    "p": {
     "en": [
@@ -129,23 +315,65 @@
     "fr": [
      "La liste de Pierre se termine par la charité, et Paul dit la même chose autrement : par-dessus toutes ces choses, revêtez-vous de la charité, qui est le lien de la perfection. L'amour est la pierre du sommet. Sans lui, la connaissance nous rend orgueilleux et la tempérance nous rend durs. Avec lui, chaque autre qualité devient douce et forte.",
      "Cet amour n'est pas seulement un sentiment. C'est l'amour de Dieu répandu dans nos cœurs, l'amour qui a donné son Fils pour nous. Il se voit dans la manière dont nous nous traitons les uns les autres. Paul dit que tout le corps de Christ grandit et s'édifie lui-même dans la charité, chaque partie faisant son œuvre. La maturité spirituelle n'est jamais solitaire. Nous grandissons ensemble, unis à Christ et unis les uns aux autres, et le signe le plus clair que nous grandissons en lui, c'est que nous aimons comme lui."
+    ],
+    "tw": [
+     "Petro nnidisoɔ no de ɔdɔ na ɛba awieeɛ, na Paulo nso fa ɔkwan foforɔ so ka saa ara: yeinom nyinaa akyi no, monhyɛ ɔdɔ a ɛka biribiara bɔ mu ma ɛyɛ pɛ. Ɔdɔ ne ɛboɔ a ɛda soro no. Sɛ ɛnni hɔ a, nimdeɛ ma yɛyɛ ahantan na ahohyɛsoɔ ma yɛn akoma yɛ den. Sɛ ɛwɔ hɔ a, su pa biara yɛ brɛoo na ahoɔden wɔ mu.",
+     "Saa ɔdɔ yi nyɛ atenka nko ara. Ɛyɛ Onyankopɔn dɔ a wɔahwie agu yɛn akoma mu, ɔdɔ a ɛmaa ne Ba maa yɛn no. Ɛda ne ho adi wɔ sɛdeɛ yɛne yɛn ho yɛn ho di no mu. Paulo ka sɛ Kristo nipadua no nyinaa nyini na ɛkyekyere ne ho wɔ ɔdɔ mu, berɛ a ɔfa biara yɛ nʼadwuma. Honhom mu onyini nyɛ ankonamsɛm da. Yɛbɔ mu na yɛnyini, yɛne Kristo aka abɔ mu na yɛne yɛn ho yɛn ho nso aka abɔ mu, na nsɛnkyerɛnneɛ a ɛda adi pefee sɛ yɛrenyini akɔ ne mu ne sɛ yɛdɔ te sɛ ɔno."
+    ],
+    "de": [
+     "Die Liste des Petrus endet mit der Liebe, und Paulus sagt dasselbe mit anderen Worten: Über all das zieht die Liebe an, die alles vollkommen verbindet. Die Liebe ist der oberste Stein. Ohne sie macht Erkenntnis stolz und Selbstbeherrschung hart. Mit ihr wird jede andere Eigenschaft sanft und stark.",
+     "Diese Liebe ist nicht nur ein Gefühl. Es ist die Liebe Gottes, die in unser Herz ausgegossen ist, die Liebe, die seinen Sohn für uns gab. Sie zeigt sich darin, wie wir miteinander umgehen. Paulus sagt, dass der ganze Leib Christi in Liebe wächst und sich aufbaut, wenn jeder Teil seine Arbeit tut. Geistliche Reife ist nie einsam. Wir wachsen gemeinsam, mit Christus verbunden und miteinander verbunden, und das deutlichste Zeichen, dass wir zu ihm hin wachsen, ist, dass wir lieben wie er."
+    ],
+    "pt": [
+     "A lista de Pedro termina com o amor, e Paulo diz o mesmo de outro modo: acima de tudo isso, revistam-se do amor, que é o laço que une tudo com perfeição. O amor é a pedra do topo. Sem ele, o conhecimento nos deixa orgulhosos e o domínio próprio nos deixa duros. Com ele, todas as outras qualidades se tornam gentis e fortes.",
+     "Esse amor não é só um sentimento. É o amor de Deus derramado em nosso coração, o amor que deu o seu Filho por nós. Ele aparece no modo como tratamos uns aos outros. Paulo diz que todo o corpo de Cristo cresce e se edifica em amor, quando cada parte faz o seu trabalho. A maturidade espiritual nunca é solitária. Crescemos juntos, ligados a Cristo e ligados uns aos outros, e o sinal mais claro de que estamos crescendo até ele é amarmos como ele."
+    ],
+    "ar": [
+     "تنتهي قائمة بطرس بالمحبة، ويقول بولس الأمر نفسه بطريقة أخرى: فوق هذا كله البسوا المحبة التي هي رباط الكمال. المحبة هي حجر القمة. بدونها تجعلنا المعرفة متكبرين ويجعلنا التعفف قساة. ومعها تصير كل صفة أخرى لطيفة وقوية.",
+     "هذه المحبة ليست شعورًا فقط. إنها محبة الله المنسكبة في قلوبنا، المحبة التي بذلت ابنه لأجلنا. وهي تظهر في طريقة تعاملنا بعضنا مع بعض. يقول بولس إن جسد المسيح كله ينمو ويبني نفسه في المحبة حين يقوم كل جزء بعمله. النضج الروحي ليس منعزلًا أبدًا. نحن ننمو معًا، متصلين بالمسيح وبعضنا ببعض، وأوضح علامة على أننا ننمو إليه أننا نحب كما أحب."
+    ],
+    "sw": [
+     "Orodha ya Petro inaishia kwa upendo, na Paulo anasema jambo hilo hilo kwa njia nyingine: juu ya haya yote vaeni upendo, unaounganisha yote katika umoja mkamilifu. Upendo ndio jiwe la juu. Bila huo, maarifa hutufanya tuwe na kiburi na kiasi hutufanya tuwe wagumu. Pamoja nao, kila sifa nyingine huwa ya upole na yenye nguvu.",
+     "Upendo huu si hisia tu. Ni upendo wa Mungu uliomiminwa mioyoni mwetu, upendo uliomtoa Mwanawe kwa ajili yetu. Hujionyesha katika jinsi tunavyotendeana. Paulo anasema mwili wote wa Kristo hukua na kujijenga katika upendo, kila sehemu inapofanya kazi yake. Ukomavu wa kiroho si wa upweke kamwe. Tunakua pamoja, tumeunganishwa na Kristo na sisi kwa sisi, na ishara iliyo wazi zaidi kwamba tunakua kumfikia yeye ni kwamba tunapenda kama yeye."
+    ],
+    "he": [
+     "הרשימה של פטרוס מסתיימת באהבה, ושאול אומר אותו דבר בדרך אחרת: על כל אלה לבשו את האהבה, שהיא הקשר של השלמות. האהבה היא האבן העליונה. בלעדיה הדעת עושה אותנו גאים והשליטה העצמית עושה אותנו קשים. איתה כל תכונה אחרת נעשית עדינה וחזקה.",
+     "האהבה הזאת אינה רק רגש. היא אהבת אלוהים שנשפכה בלבנו, האהבה שנתנה את בנו בעדנו. היא נראית בדרך שבה אנחנו מתייחסים זה לזה. שאול אומר שכל גוף המשיח גדל ונבנה באהבה כשכל חלק עושה את עבודתו. בגרות רוחנית אף פעם אינה בודדה. אנחנו גדלים יחד, מחוברים למשיח ומחוברים זה לזה, והסימן הברור ביותר שאנחנו גדלים אליו הוא שאנחנו אוהבים כמוהו."
     ]
    },
    "verse": {
     "ref": "COL 3:14",
     "en": "And over all these virtues put on love, which is the bond of perfect unity.",
-    "fr": "Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection."
+    "fr": "Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection.",
+    "tw": "Yei nyinaa akyi no, momfa ɔdɔ a ɛde baakoyɛ ba no nka mo abrabɔ ho.",
+    "de": "Über alles aber ziehet an die Liebe, die da ist das Band der Vollkommenheit.",
+    "pt": "E acima de tudo isto, revesti-vos do amor, que é o vínculo da perfeição.",
+    "ar": "وَعَلَى جَمِيعِ هَذِهِ ٱلْبَسُوا ٱلْمَحَبَّةَ ٱلَّتِي هِيَ رِبَاطُ ٱلْكَمَالِ.",
+    "sw": "Zaidi ya maadili haya yote jivikeni upendo, ambao ndio unaofunga kila kitu pamoja katika umoja mkamilifu.",
+    "he": "ועל כל אלה לבשו האהבה היא אגדת השלמות."
    },
    "pic": "https://ninthhour.org/messages/img/growing-up-into-christ-5.webp",
    "cap": {
     "en": "The whole body grows and builds itself up in love.",
-    "fr": "Tout le corps grandit et s'édifie lui-même dans l'amour."
+    "fr": "Tout le corps grandit et s'édifie lui-même dans l'amour.",
+    "tw": "Nipadua no nyinaa nyini na ɛkyekyere ne ho wɔ ɔdɔ mu.",
+    "de": "Der ganze Leib wächst und baut sich auf in der Liebe.",
+    "pt": "O corpo inteiro cresce e se edifica em amor.",
+    "ar": "الجسد كله ينمو ويبني نفسه في المحبة.",
+    "sw": "Mwili wote hukua na kujijenga katika upendo.",
+    "he": "הגוף כולו גדל ונבנה באהבה."
    }
   },
   {
    "h": {
     "en": "God gives the growth",
-    "fr": "Dieu donne la croissance"
+    "fr": "Dieu donne la croissance",
+    "tw": "Onyankopɔn na ɔma ɛnyini",
+    "de": "Gott schenkt das Wachstum",
+    "pt": "Deus dá o crescimento",
+    "ar": "الله هو الذي ينمي",
+    "sw": "Mungu ndiye anayekuza",
+    "he": "אלוהים הוא המצמיח"
    },
    "p": {
     "en": [
@@ -155,23 +383,65 @@
     "fr": [
      "Pierre nous demande de faire tous nos efforts, mais il commence par nous rappeler d'où vient la puissance. La divine puissance de Dieu nous a déjà donné tout ce qui contribue à la vie et à la piété. Nous ne grandissons pas en serrant les dents et en essayant plus fort par nous-mêmes. Un agriculteur ne peut pas faire pousser une graine ; il ne peut que planter, arroser et enlever les mauvaises herbes. Paul a planté, Apollos a arrosé, mais Dieu a fait croître.",
      "Notre part est de rester près de ce que Dieu utilise : sa Parole chaque jour, la prière aux heures que nous avons mises à part, la communion avec d'autres croyants, et une obéissance prompte quand il parle à notre cœur. Sa part est le miracle de la croissance. Et il est fidèle. Philippiens 1:6 promet que celui qui a commencé en vous cette bonne œuvre la rendra parfaite."
+    ],
+    "tw": [
+     "Petro ka sɛ yɛmmɔ mmɔden nyinaa, nanso ɔdi kan kae yɛn baabi a tumi no firi. Onyankopɔn tumi ama yɛn biribiara a ɛhia yɛn wɔ nkwa ne nyamesom pa ho dada. Ɛnyɛ sɛ yɛbɛka yɛn se na yɛabɔ mmɔden pii yɛn nko ara na yɛnyini. Okuafoɔ rentumi mma aba nnyini; deɛ ɔbɛtumi ayɛ ara ne sɛ ɔbɛdua, agugu so nsuo na wayi wira afiri ho. Paulo duaeɛ, Apolo guguu so nsuo, nanso Onyankopɔn na ɔmaa ɛnyiniiɛ.",
+     "Yɛn fam deɛ ne sɛ yɛbɛbɛn nneɛma a Onyankopɔn de yɛ adwuma no: nʼAsɛm da biara, mpaeɛbɔ wɔ mmerɛ a yɛayi asi hɔ no mu, yɛne agyidifoɔ afoforɔ ayɔnkofa, ne setie ntɛm berɛ a ɔkasa kyerɛ yɛn akoma. Ne fam deɛ ne onyini nwonwadeɛ no. Na ɔyɛ nokwafoɔ. Filipifoɔ 1:6 hyɛ bɔ sɛ deɛ ɔhyɛɛ adwuma pa ase wɔ wo mu no bɛwie."
+    ],
+    "de": [
+     "Petrus bittet uns um allen Eifer, aber zuerst erinnert er uns daran, woher die Kraft kommt. Gottes Macht hat uns schon alles gegeben, was wir für ein Leben mit ihm brauchen. Wir wachsen nicht, indem wir die Zähne zusammenbeißen und uns allein mehr anstrengen. Ein Bauer kann keinen Samen wachsen lassen; er kann nur pflanzen, gießen und das Unkraut fernhalten. Paulus pflanzte, Apollos goss, aber Gott gab das Wachstum.",
+     "Unser Teil ist, nahe bei dem zu bleiben, was Gott gebraucht: täglich sein Wort, das Gebet zu den Stunden, die wir dafür frei halten, die Gemeinschaft mit anderen Gläubigen und schneller Gehorsam, wenn er zu unserem Herzen spricht. Sein Teil ist das Wunder des Wachstums. Und er ist treu. In Philipper 1:6 steht die Zusage, dass er das gute Werk, das er in dir angefangen hat, auch vollendet."
+    ],
+    "pt": [
+     "Pedro nos pede todo empenho, mas começa lembrando de onde vem a força. O poder de Deus já nos deu tudo o que precisamos para uma vida com ele. Não crescemos cerrando os dentes e nos esforçando mais sozinhos. O agricultor não pode fazer a semente crescer; só pode plantar, regar e tirar as ervas daninhas. Paulo plantou, Apolo regou, mas Deus deu o crescimento.",
+     "A nossa parte é ficar perto daquilo que Deus usa: a sua Palavra todos os dias, a oração nas horas que separamos, a comunhão com outros cristãos e a obediência pronta quando ele fala ao nosso coração. A parte dele é o milagre do crescimento. E ele é fiel. Filipenses 1:6 promete que aquele que começou em você uma boa obra vai completá-la."
+    ],
+    "ar": [
+     "يطلب منا بطرس كل اجتهاد، لكنه يبدأ بتذكيرنا من أين تأتي القوة. لقد وهبتنا قدرة الله من قبل كل ما نحتاج إليه للحياة والتقوى. لا ننمو بأن نصرّ على أسناننا ونجتهد أكثر وحدنا. لا يستطيع الفلاح أن يجعل البذرة تنمو؛ يستطيع فقط أن يزرع ويسقي ويبعد الأعشاب. زرع بولس، وسقى أبلوس، لكن الله هو الذي أنمى.",
+     "نصيبنا أن نبقى قريبين مما يستخدمه الله: كلمته كل يوم، والصلاة في الساعات التي خصصناها، والشركة مع مؤمنين آخرين، والطاعة السريعة حين يكلم قلوبنا. ونصيبه هو معجزة النمو. وهو أمين. تَعِد فيلبي 1:6 بأن الذي ابتدأ فيك عملًا صالحًا سيكمله."
+    ],
+    "sw": [
+     "Petro anatuomba tufanye bidii yote, lakini anaanza kwa kutukumbusha nguvu inatoka wapi. Uweza wa Mungu tayari umetupa kila tunachohitaji kwa ajili ya uzima na utauwa. Hatukui kwa kung’ata meno na kujitahidi zaidi peke yetu. Mkulima hawezi kuifanya mbegu ikue; anaweza tu kupanda, kumwagilia na kuondoa magugu. Paulo alipanda, Apolo akamwagilia, lakini Mungu ndiye aliyekuza.",
+     "Sehemu yetu ni kukaa karibu na vitu ambavyo Mungu hutumia: Neno lake kila siku, maombi katika saa tulizozitenga, ushirika na waumini wengine, na utii wa haraka anaposema na mioyo yetu. Sehemu yake ni muujiza wa kukua. Naye ni mwaminifu. Wafilipi 1:6 inaahidi kwamba yeye aliyeanza kazi njema ndani yako ataikamilisha."
+    ],
+    "he": [
+     "פטרוס מבקש מאיתנו כל מאמץ, אבל הוא פותח בתזכורת מאין בא הכוח. גבורתו של אלוהים כבר נתנה לנו כל מה שדרוש לחיים וליראת אלוהים. איננו גדלים בחריקת שיניים ובמאמץ גדול יותר לבדנו. חקלאי אינו יכול לגרום לזרע לצמוח; הוא יכול רק לשתול, להשקות ולהרחיק את העשבים. שאול נטע, אפולוס השקה, אבל אלוהים הצמיח.",
+     "חלקנו הוא להישאר קרובים לדברים שאלוהים משתמש בהם: דברו בכל יום, תפילה בשעות שייחדנו, התחברות עם מאמינים אחרים, וציות מהיר כשהוא מדבר אל לבנו. חלקו הוא נס הצמיחה. והוא נאמן. באל הפיליפים 1:6 מובטח שמי שהתחיל בכם מעשה טוב גם ישלים אותו."
     ]
    },
    "verse": {
     "ref": "2PE 1:3",
     "en": "His divine power has given us everything we need for life and godliness through the knowledge of Him who called us by His own glory and excellence.",
-    "fr": "Comme sa divine puissance nous a donné tout ce qui contribue à la vie et à la piété, au moyen de la connaissance de celui qui nous a appelés par sa propre gloire et par sa vertu…"
+    "fr": "Comme sa divine puissance nous a donné tout ce qui contribue à la vie et à la piété, au moyen de la connaissance de celui qui nous a appelés par sa propre gloire et par sa vertu…",
+    "tw": "Onyankopɔn nam ne tumi so ama mo biribiara a ɛho hia ma asetena pa ne nyamesu. Nimdeɛ a yɛwɔ wɔ deɛ ɔfiri nʼanimuonyam ne nnepa mu frɛɛ yɛn no na ama yɛn saa tumi yi.",
+    "de": "Nachdem allerlei seiner göttlichen Kraft, was zum Leben und göttlichen Wandel dient, uns geschenkt ist durch die Erkenntnis des, der uns berufen hat durch seine Herrlichkeit und Tugend,",
+    "pt": "Como seu divino poder ele tem nos dado tudo o que pertence à vida e à devoção divina, por meio do conhecimento daquele que nos chamou à glória e virtude;",
+    "ar": "كَمَا أَنَّ قُدْرَتَهُ ٱلْإِلَهِيَّةَ قَدْ وَهَبَتْ لَنَا كُلَّ مَا هُوَ لِلْحَيَاةِ وَٱلتَّقْوَى، بِمَعْرِفَةِ ٱلَّذِي دَعَانَا بِٱلْمَجْدِ وَٱلْفَضِيلَةِ،",
+    "sw": "Uweza wake wa uungu umetupatia mambo yote tunayohitaji kwa ajili ya uzima na uchaji wa Mungu, kwa kumjua yeye aliyetuita kwa utukufu wake na wema wake mwenyewe.",
+    "he": "באשר גבורתו האלהית נתנה לנו את כל אשר לחיים ולחסידות על ידי דעת הקורא אתנו בכבודו וחילו."
    },
    "pic": "https://ninthhour.org/messages/img/growing-up-into-christ-6.webp",
    "cap": {
     "en": "We plant and water, but only God makes things grow.",
-    "fr": "Nous plantons et arrosons, mais seul Dieu fait croître."
+    "fr": "Nous plantons et arrosons, mais seul Dieu fait croître.",
+    "tw": "Yɛdua na yɛgugu so nsuo, nanso Onyankopɔn nko ara na ɔma nneɛma nyini.",
+    "de": "Wir pflanzen und gießen, aber Gott allein lässt wachsen.",
+    "pt": "Nós plantamos e regamos, mas só Deus faz crescer.",
+    "ar": "نحن نزرع ونسقي، لكن الله وحده ينمي.",
+    "sw": "Sisi hupanda na kumwagilia, lakini Mungu peke yake hukuza.",
+    "he": "אנחנו נוטעים ומשקים, אבל רק אלוהים מצמיח."
    }
   },
   {
    "h": {
     "en": "Taking the next step",
-    "fr": "Faire le pas suivant"
+    "fr": "Faire le pas suivant",
+    "tw": "Anammɔn a ɛdi hɔ",
+    "de": "Der nächste Schritt",
+    "pt": "Dando o próximo passo",
+    "ar": "الخطوة التالية",
+    "sw": "Kuchukua hatua inayofuata",
+    "he": "הצעד הבא"
    },
    "p": {
     "en": [
@@ -181,18 +451,54 @@
     "fr": [
      "Pierre conclut par une promesse merveilleuse. Si ces qualités sont en nous et y grandissent, elles ne nous laisseront ni oisifs ni stériles dans la connaissance du Seigneur Jésus. Celui qui pratique ces choses ne bronchera jamais, et l'entrée dans le royaume éternel lui sera pleinement accordée.",
      "Regardez donc de nouveau les pierres. Où en êtes-vous sur cet escalier ? Peut-être devez-vous joindre la science en donnant plus de temps à la Parole de Dieu. Peut-être la tempérance est-elle la pierre que le Seigneur pose en vous maintenant. Peut-être votre foi est-elle forte, mais votre amour pour les autres s'est-il refroidi. Ne vous découragez pas. Tout croyant mûr a d'abord été un bébé. Faites le pas suivant aujourd'hui, et confiez-vous en celui qui vous façonne à l'image de son Fils."
+    ],
+    "tw": [
+     "Petro de bɔhyɛ nwonwasoɔ na ɛwie. Sɛ saa suban yi wɔ yɛn mu na ɛkɔ so nyini a, ɛremma yɛnyɛ nnipa a yɛn ho nni mfasoɔ na yɛnsoa aba wɔ Awurade Yesu ho nimdeɛ mu. Obiara a ɔyɛ yeinom no renhwe ase da, na wɔbɛgye no fɛɛfɛ akɔ daa ahennie no mu.",
+     "Enti san hwɛ aboɔ no. Ɛhe na wowɔ wɔ antweri no so? Ebia ɛhia sɛ wode nimdeɛ ka ho, na woma Onyankopɔn Asɛm berɛ pii. Ebia ahohyɛsoɔ ne ɛboɔ a Awurade de reto wo mu seesei. Ebia wo gyidie yɛ den nanso wo dɔ ma afoforɔ adwoɔ. Mma wʼabamu mmu. Gyidini biara a wanyini no yɛɛ akokoaa da. Tu anammɔn a ɛdi hɔ no ɛnnɛ, na fa wo ho to deɛ ɔrenwono wo ma woayɛ sɛ ne Ba no so."
+    ],
+    "de": [
+     "Petrus schließt mit einem wunderbaren Versprechen. Wenn diese Eigenschaften in uns sind und weiter wachsen, bleiben wir in der Erkenntnis des Herrn Jesus nicht nutzlos und ohne Frucht. Wer so lebt, wird nicht straucheln und in das ewige Reich reichlich willkommen geheißen.",
+     "Sieh dir also die Steine noch einmal an. Wo stehst du auf der Treppe? Vielleicht fehlt dir Erkenntnis, und du darfst dem Wort Gottes mehr Zeit geben. Vielleicht ist Selbstbeherrschung der Stein, den der Herr gerade in dir setzt. Vielleicht ist dein Glaube stark, aber deine Liebe zu anderen ist kalt geworden. Verlier nicht den Mut. Jeder erwachsene Gläubige war einmal ein Baby. Geh heute den nächsten Schritt und vertrau dem, der dich in das Bild seines Sohnes formt."
+    ],
+    "pt": [
+     "Pedro termina com uma promessa maravilhosa. Se essas qualidades estiverem em nós e continuarem crescendo, não seremos inúteis nem sem fruto no conhecimento do Senhor Jesus. Quem vive assim não tropeçará, e será ricamente recebido no reino eterno.",
+     "Então olhe de novo para as pedras. Onde você está na escada? Talvez precise acrescentar conhecimento, dando mais tempo à Palavra de Deus. Talvez o domínio próprio seja a pedra que o Senhor está assentando em você agora. Talvez a sua fé seja forte, mas o seu amor pelos outros tenha esfriado. Não desanime. Todo cristão maduro já foi bebê. Dê o próximo passo hoje e confie naquele que está formando você à semelhança do seu Filho."
+    ],
+    "ar": [
+     "يختم بطرس بوعد رائع. إن كانت هذه الصفات فينا وكثرت، فلن نكون متكاسلين ولا بلا ثمر في معرفة الرب يسوع. ومن يفعل هذه الأمور لن يزل أبدًا، وسيُستقبل بسعة في الملكوت الأبدي.",
+     "فانظر إلى الحجارة مرة أخرى. أين أنت على الدرج؟ ربما تحتاج أن تضيف المعرفة فتعطي كلمة الله وقتًا أكثر. ربما التعفف هو الحجر الذي يضعه الرب فيك الآن. ربما إيمانك قوي لكن محبتك للآخرين بردت. لا تيأس. كل مؤمن ناضج كان يومًا طفلًا. اخطُ الخطوة التالية اليوم، وثق بالذي يشكلك إلى شبه ابنه."
+    ],
+    "sw": [
+     "Petro anamalizia kwa ahadi ya ajabu. Sifa hizi zikiwa ndani yetu na kuendelea kukua, zitatuzuia tusiwe wasiofaa na wasio na matunda katika kumjua Bwana Yesu. Anayefanya mambo haya hatajikwaa kamwe, na atakaribishwa kwa wingi katika ufalme wa milele.",
+     "Kwa hiyo yatazame mawe tena. Uko wapi kwenye ngazi? Labda unahitaji kuongeza maarifa kwa kulipa Neno la Mungu muda zaidi. Labda kiasi ndilo jiwe ambalo Bwana analiweka ndani yako sasa. Labda imani yako ina nguvu lakini upendo wako kwa wengine umepoa. Usikate tamaa. Kila mwamini aliyekomaa aliwahi kuwa mchanga. Chukua hatua inayofuata leo, na umtumaini yeye anayekuunda ufanane na Mwanawe."
+    ],
+    "he": [
+     "פטרוס מסיים בהבטחה נפלאה. אם התכונות האלה נמצאות בנו וממשיכות לגדול, לא נהיה חסרי תועלת וחסרי פרי בהיכרותנו עם האדון ישוע. מי שעושה את הדברים האלה לא ייכשל, ויתקבל ברוחב לב במלכות הנצח.",
+     "אז הביטו שוב באבנים. איפה אתם על המדרגות? אולי עליכם להוסיף דעת ולתת יותר זמן לדבר אלוהים. אולי שליטה עצמית היא האבן שהאדון מניח בכם עכשיו. אולי אמונתכם חזקה אבל אהבתכם לאחרים התקררה. אל תתייאשו. כל מאמין בוגר היה פעם תינוק. עשו היום את הצעד הבא, ובטחו במי שמעצב אתכם לדמות בנו."
     ]
    },
    "verse": {
     "ref": "2PE 1:8",
     "en": "For if you possess these qualities and continue to grow in them, they will keep you from being ineffective and unproductive in your knowledge of our Lord Jesus Christ.",
-    "fr": "Car si ces choses sont en vous, et y sont avec abondance, elles ne vous laisseront point oisifs ni stériles pour la connaissance de notre Seigneur Jésus-Christ."
+    "fr": "Car si ces choses sont en vous, et y sont avec abondance, elles ne vous laisseront point oisifs ni stériles pour la connaissance de notre Seigneur Jésus-Christ.",
+    "tw": "Yeinom ne su pa a ɛho hia mo. Na sɛ monya ma ɛdɔɔso a, ɛbɛma mo ayɛ nnam wɔ yɛn Awurade Yesu Kristo ho nimdeɛ mu.",
+    "de": "Denn wo solches reichlich bei euch ist, wird's euch nicht faul noch unfruchtbar sein lassen in der Erkenntnis unsers HERRN Jesu Christi;",
+    "pt": "Porque se em vós existirem e abundarem estas coisas, elas não vos deixarão ociosos nem estéreis no conhecimento de nosso Senhor Jesus Cristo.",
+    "ar": "لِأَنَّ هَذِهِ إِذَا كَانَتْ فِيكُمْ وَكَثُرَتْ، تُصَيِّرُكُمْ لَا مُتَكَاسِلِينَ وَلَا غَيْرَ مُثْمِرِينَ لِمَعْرِفَةِ رَبِّنَا يَسُوعَ ٱلْمَسِيحِ.",
+    "sw": "Kwa maana haya yakiwa ndani yenu kwa wingi na kuzidi kuongezeka, yanawasaidia msikose bidii wala kutozaa matunda katika kumjua Bwana wetu Yesu Kristo.",
+    "he": "כי אם אלה תמצאנה ותרבינה בכם לא תתנה אתכם להיות בטלים ובלא עשות פרי לדעת אדנינו ישוע המשיח."
    }
   }
  ],
  "prayer": {
   "en": "Father, thank You for making me Your child. I do not want to stay a baby in faith. Lay in me, stone by stone, the qualities that make me more like Jesus, and fill everything with Your love. Finish the good work You have begun in me. In Jesus' name, Amen.",
-  "fr": "Père, merci de m'avoir fait ton enfant. Je ne veux pas rester un bébé dans la foi. Pose en moi, pierre après pierre, les qualités qui me rendent plus semblable à Jésus, et remplis tout de ton amour. Achève la bonne œuvre que tu as commencée en moi. Au nom de Jésus, Amen."
+  "fr": "Père, merci de m'avoir fait ton enfant. Je ne veux pas rester un bébé dans la foi. Pose en moi, pierre après pierre, les qualités qui me rendent plus semblable à Jésus, et remplis tout de ton amour. Achève la bonne œuvre que tu as commencée en moi. Au nom de Jésus, Amen.",
+  "tw": "Agya, meda wo ase sɛ woama mayɛ wo ba. Mempɛ sɛ mekɔ so yɛ akokoaa wɔ gyidie mu. Fa suban a ɛma meyɛ sɛ Yesu no to me mu, ɛboɔ so ɛboɔ, na fa wo dɔ hyɛ biribiara ma. Wie adwuma pa a woahyɛ aseɛ wɔ me mu no. Yesu din mu, Amen.",
+  "de": "Vater, danke, dass du mich zu deinem Kind gemacht hast. Ich will im Glauben kein Baby bleiben. Leg in mich, Stein für Stein, die Eigenschaften, die mich Jesus ähnlicher machen, und erfülle alles mit deiner Liebe. Vollende das gute Werk, das du in mir begonnen hast. In Jesu Namen, Amen.",
+  "pt": "Pai, obrigado por me fazeres teu filho. Não quero continuar bebê na fé. Põe em mim, pedra por pedra, as qualidades que me tornam mais parecido com Jesus, e enche tudo com o teu amor. Termina a boa obra que começaste em mim. Em nome de Jesus, amém.",
+  "ar": "أيها الآب، شكرًا لأنك جعلتني ولدك. لا أريد أن أبقى طفلًا في الإيمان. ضع فيّ، حجرًا فوق حجر، الصفات التي تجعلني أشبه يسوع أكثر، واملأ كل شيء بمحبتك. تمم العمل الصالح الذي بدأته فيّ. باسم يسوع، آمين.",
+  "sw": "Baba, asante kwa kunifanya mtoto wako. Sitaki kubaki mchanga katika imani. Weka ndani yangu, jiwe kwa jiwe, sifa zinazonifanya nifanane zaidi na Yesu, na ujaze kila kitu kwa upendo wako. Maliza kazi njema uliyoianza ndani yangu. Katika jina la Yesu, Amina.",
+  "he": "אבא, תודה שעשית אותי לילדך. אינני רוצה להישאר תינוק באמונה. הנח בי, אבן על אבן, את התכונות שעושות אותי דומה יותר לישוע, ומלא הכול באהבתך. השלם את המעשה הטוב שהתחלת בי. בשם ישוע, אמן."
  },
  "questions": {
   "en": [
@@ -204,6 +510,36 @@
    "Laquelle des qualités de 2 Pierre 1:5-7 voyez-vous grandir dans votre vie ? Laquelle semble manquer ?",
    "Quels vents ont récemment secoué votre foi, et qu'est-ce qui aiderait vos racines à s'enfoncer davantage ?",
    "À qui dans votre famille d'église pourriez-vous montrer de l'amour fraternel cette semaine ?"
+  ],
+  "tw": [
+   "Suban a ɛwɔ 2 Petro 1:5–7 no mu deɛ ɛwɔ he na wohunu sɛ ɛrenyini wɔ wʼasetena mu, na deɛ ɛwɔ he na ɛyɛ sɛ ɛnni hɔ?",
+   "Mframa bɛn na nnansa yi ahinhim wo gyidie, na ɛdeɛn na ɛbɛboa ma wo nhini akɔ fam yie?",
+   "Hwan na ɔwɔ wʼasɔre abusua no mu a wobɛtumi akyerɛ no onuadɔ dapɛn yi?"
+  ],
+  "de": [
+   "Welche der Eigenschaften aus 2. Petrus 1:5–7 siehst du in deinem Leben wachsen, und welche scheint zu fehlen?",
+   "Welche Winde haben deinen Glauben in letzter Zeit umhergeworfen, und was würde deinen Wurzeln helfen, tiefer zu gehen?",
+   "Wem in deiner Gemeindefamilie könntest du diese Woche brüderliche Liebe zeigen?"
+  ],
+  "pt": [
+   "Quais das qualidades de 2 Pedro 1:5–7 você vê crescendo na sua vida, e qual parece estar faltando?",
+   "Que ventos sacudiram a sua fé ultimamente, e o que ajudaria as suas raízes a irem mais fundo?",
+   "A quem da sua família da igreja você poderia mostrar amor fraternal esta semana?"
+  ],
+  "ar": [
+   "أي الصفات في بطرس الثانية 1:5–7 تراها تنمو في حياتك، وأيها يبدو ناقصًا؟",
+   "أي رياح تقاذفت إيمانك مؤخرًا، وما الذي يساعد جذورك أن تتعمق أكثر؟",
+   "من في عائلتك الكنسية يمكنك أن تظهر له المودة الأخوية هذا الأسبوع؟"
+  ],
+  "sw": [
+   "Ni sifa zipi katika 2 Petro 1:5–7 unazoziona zikikua maishani mwako, na ni ipi inaonekana kukosekana?",
+   "Ni pepo gani zimeirusha imani yako hivi karibuni, na ni nini kingeisaidia mizizi yako iende chini zaidi?",
+   "Ni nani katika familia ya kanisa lako unayeweza kumwonyesha upendano wa ndugu wiki hii?"
+  ],
+  "he": [
+   "אילו מהתכונות שבשנייה לפטרוס 1:5–7 אתם רואים גדלות בחייכם, ואיזו נראית חסרה?",
+   "אילו רוחות טלטלו לאחרונה את אמונתכם, ומה יעזור לשורשים שלכם להעמיק?",
+   "למי במשפחת הקהילה שלכם תוכלו להראות השבוע אהבת אחים?"
   ]
  },
  "refs": [
@@ -224,55 +560,133 @@
  "labels": {
   "1PE 2:2": {
    "en": "1 Peter 2:2",
-   "fr": "1 Pierre 2:2"
+   "fr": "1 Pierre 2:2",
+   "tw": "1 Petro 2:2",
+   "de": "1. Petrus 2:2",
+   "pt": "1 Pedro 2:2",
+   "ar": "بطرس الأولى 2:2",
+   "sw": "1 Petro 2:2",
+   "he": "הראשונה לפטרוס 2:2"
   },
   "EPH 4:13": {
    "en": "Ephesians 4:13",
-   "fr": "Éphésiens 4:13"
+   "fr": "Éphésiens 4:13",
+   "tw": "Efesofoɔ 4:13",
+   "de": "Epheser 4:13",
+   "pt": "Efésios 4:13",
+   "ar": "أفسس 4:13",
+   "sw": "Waefeso 4:13",
+   "he": "אל האפסים 4:13"
   },
   "EPH 4:14-15": {
    "en": "Ephesians 4:14–15",
-   "fr": "Éphésiens 4:14–15"
+   "fr": "Éphésiens 4:14–15",
+   "tw": "Efesofoɔ 4:14–15",
+   "de": "Epheser 4:14–15",
+   "pt": "Efésios 4:14–15",
+   "ar": "أفسس 4:14–15",
+   "sw": "Waefeso 4:14–15",
+   "he": "אל האפסים 4:14–15"
   },
   "2PE 1:5-7": {
    "en": "2 Peter 1:5–7",
-   "fr": "2 Pierre 1:5–7"
+   "fr": "2 Pierre 1:5–7",
+   "tw": "2 Petro 1:5–7",
+   "de": "2. Petrus 1:5–7",
+   "pt": "2 Pedro 1:5–7",
+   "ar": "بطرس الثانية 1:5–7",
+   "sw": "2 Petro 1:5–7",
+   "he": "השנייה לפטרוס 1:5–7"
   },
   "COL 3:14": {
    "en": "Colossians 3:14",
-   "fr": "Colossiens 3:14"
+   "fr": "Colossiens 3:14",
+   "tw": "Kolosefoɔ 3:14",
+   "de": "Kolosser 3:14",
+   "pt": "Colossenses 3:14",
+   "ar": "كولوسي 3:14",
+   "sw": "Wakolosai 3:14",
+   "he": "אל הקולוסים 3:14"
   },
   "2PE 1:3": {
    "en": "2 Peter 1:3",
-   "fr": "2 Pierre 1:3"
+   "fr": "2 Pierre 1:3",
+   "tw": "2 Petro 1:3",
+   "de": "2. Petrus 1:3",
+   "pt": "2 Pedro 1:3",
+   "ar": "بطرس الثانية 1:3",
+   "sw": "2 Petro 1:3",
+   "he": "השנייה לפטרוס 1:3"
   },
   "2PE 1:8": {
    "en": "2 Peter 1:8",
-   "fr": "2 Pierre 1:8"
+   "fr": "2 Pierre 1:8",
+   "tw": "2 Petro 1:8",
+   "de": "2. Petrus 1:8",
+   "pt": "2 Pedro 1:8",
+   "ar": "بطرس الثانية 1:8",
+   "sw": "2 Petro 1:8",
+   "he": "השנייה לפטרוס 1:8"
   },
   "EPH 4:11-16": {
    "en": "Ephesians 4:11–16",
-   "fr": "Éphésiens 4:11–16"
+   "fr": "Éphésiens 4:11–16",
+   "tw": "Efesofoɔ 4:11–16",
+   "de": "Epheser 4:11–16",
+   "pt": "Efésios 4:11–16",
+   "ar": "أفسس 4:11–16",
+   "sw": "Waefeso 4:11–16",
+   "he": "אל האפסים 4:11–16"
   },
   "2PE 1:3-11": {
    "en": "2 Peter 1:3–11",
-   "fr": "2 Pierre 1:3–11"
+   "fr": "2 Pierre 1:3–11",
+   "tw": "2 Petro 1:3–11",
+   "de": "2. Petrus 1:3–11",
+   "pt": "2 Pedro 1:3–11",
+   "ar": "بطرس الثانية 1:3–11",
+   "sw": "2 Petro 1:3–11",
+   "he": "השנייה לפטרוס 1:3–11"
   },
   "ROM 8:29": {
    "en": "Romans 8:29",
-   "fr": "Romains 8:29"
+   "fr": "Romains 8:29",
+   "tw": "Romafoɔ 8:29",
+   "de": "Römer 8:29",
+   "pt": "Romanos 8:29",
+   "ar": "رومية 8:29",
+   "sw": "Warumi 8:29",
+   "he": "אל הרומים 8:29"
   },
   "1CO 3:6-7": {
    "en": "1 Corinthians 3:6–7",
-   "fr": "1 Corinthiens 3:6–7"
+   "fr": "1 Corinthiens 3:6–7",
+   "tw": "1 Korintofoɔ 3:6–7",
+   "de": "1. Korinther 3:6–7",
+   "pt": "1 Coríntios 3:6–7",
+   "ar": "كورنثوس الأولى 3:6–7",
+   "sw": "1 Wakorintho 3:6–7",
+   "he": "הראשונה אל הקורינתים 3:6–7"
   },
   "PHP 1:6": {
    "en": "Philippians 1:6",
-   "fr": "Philippiens 1:6"
+   "fr": "Philippiens 1:6",
+   "tw": "Filipifoɔ 1:6",
+   "de": "Philipper 1:6",
+   "pt": "Filipenses 1:6",
+   "ar": "فيلبي 1:6",
+   "sw": "Wafilipi 1:6",
+   "he": "אל הפיליפים 1:6"
   },
   "1CO 13:13": {
    "en": "1 Corinthians 13:13",
-   "fr": "1 Corinthiens 13:13"
+   "fr": "1 Corinthiens 13:13",
+   "tw": "1 Korintofoɔ 13:13",
+   "de": "1. Korinther 13:13",
+   "pt": "1 Coríntios 13:13",
+   "ar": "كورنثوس الأولى 13:13",
+   "sw": "1 Wakorintho 13:13",
+   "he": "הראשונה אל הקורינתים 13:13"
   }
  },
  "minutes": 5

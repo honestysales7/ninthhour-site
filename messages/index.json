@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "while-it-is-still-day",
+   "date": "2026-12-24",
+   "cats": [
+    "coming",
+    "holiness",
+    "faith"
+   ],
+   "title": {
+    "en": "While It Is Still Day",
+    "fr": "Tandis qu'il est jour",
+    "tw": "Ɛberɛ a Ɛda so Yɛ Awia",
+    "de": "Solange es Tag ist",
+    "pt": "Enquanto é dia",
+    "ar": "ما دام نهار",
+    "sw": "Wakati Bado Ni Mchana",
+    "he": "בעוד יום"
+   },
+   "summary": {
+    "en": "Every countdown comes to an end, and Scripture tells us that the days of our lives are numbered too. From Noah's long years of building to Jesus working while it was day, discover why God's waiting is mercy, and how to make the most of the time He gives you today.",
+    "fr": "Tout compte à rebours prend fin, et l'Écriture nous dit que les jours de notre vie sont comptés eux aussi. Des longues années où Noé construisait l'arche à Jésus qui travaillait tandis qu'il était jour, découvrez pourquoi l'attente de Dieu est une miséricorde, et comment bien employer le temps qu'il vous donne aujourd'hui.",
+    "tw": "Akontabuo biara a ɛsane akyire ba nʼawieeɛ, na Twerɛsɛm ka kyerɛ yɛn sɛ wɔakan yɛn nkwa nna nso. Ɛfiri mfeɛ pii a Noa de sii adaka no kɔsi Yesu a ɔyɛɛ adwuma ɛberɛ a na ɛda so yɛ awia no, hunu deɛ enti a Onyankopɔn twɛn no yɛ mmɔborɔhunu, ne sɛdeɛ wobɛtumi de ɛberɛ a ɔde ma wo ɛnnɛ no ayɛ adeɛ pa.",
+    "de": "Jeder Countdown geht einmal zu Ende, und die Schrift sagt uns, dass auch die Tage unseres Lebens gezählt sind. Von Noahs langen Jahren des Bauens bis zu Jesus, der wirkte, solange es Tag war: Entdecke, warum Gottes Warten Barmherzigkeit ist und wie du die Zeit, die er dir heute schenkt, gut nutzen kannst.",
+    "pt": "Toda contagem regressiva chega ao fim, e as Escrituras nos dizem que os dias da nossa vida também estão contados. Dos longos anos em que Noé construía a arca até Jesus, que trabalhava enquanto era dia, descubra por que a espera de Deus é misericórdia e como aproveitar bem o tempo que ele lhe dá hoje.",
+    "ar": "كلّ عدٍّ تنازليّ ينتهي، والكتاب المقدّس يخبرنا أنّ أيّام حياتنا معدودة هي أيضًا. من سنوات نوح الطويلة في بناء الفلك إلى يسوع الذي عمل ما دام نهار، اكتشف لماذا انتظار الله رحمة، وكيف تُحسن استخدام الوقت الذي يعطيك إيّاه اليوم.",
+    "sw": "Kila hesabu ya kurudi nyuma hufika mwisho, na Maandiko yanatuambia kwamba siku za maisha yetu nazo zimehesabiwa. Kuanzia miaka mingi ambayo Nuhu alijenga safina hadi Yesu aliyefanya kazi wakati bado ni mchana, gundua kwa nini kungoja kwa Mungu ni rehema, na jinsi ya kuutumia vizuri wakati anaokupa leo.",
+    "he": "כל ספירה לאחור מגיעה לסופה, והכתובים אומרים לנו שגם ימי חיינו ספורים. משנות הבנייה הארוכות של נח ועד ישוע שפעל בעוד יום, גלו מדוע ההמתנה של אלוהים היא רחמים, ואיך לנצל היטב את הזמן שהוא נותן לכם היום."
+   },
+   "cover": "https://ninthhour.org/messages/img/while-it-is-still-day-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "the-nearness-of-god",
    "date": "2026-12-23",
    "cats": [

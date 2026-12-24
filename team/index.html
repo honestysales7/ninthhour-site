@@ -48,6 +48,7 @@
   <div id="app" class="hide">
     <div class="tabs row">
       <button data-tab="req" class="on">🙏 Requests</button>
+      <button data-tab="co">🤝 Counsel</button>
       <button data-tab="ts">✨ Testimonies</button>
       <button data-tab="rep">🚩 Reports</button>
       <button data-tab="team" id="teamtab" class="hide">👥 Team</button>
@@ -59,6 +60,12 @@
         <span id="count" class="meta"></span>
       </div>
       <div id="reqs"></div>
+    </section>
+
+    <section id="co" class="hide">
+      <p class="meta">Personal counsel requests from the Grown-ups section. The person sees nothing until a team member presses <b>Approve and send</b>. Read every draft carefully: check it is true to the Bible, kind, safe, and written in the person's language. If someone is in danger, contact them through the details they gave and point them to emergency help.</p>
+      <div class="row"><select id="cofilter" style="max-width:260px"><option value="open">Waiting for an answer</option><option value="answered">Answered</option><option value="all">All</option></select><span id="cocount" class="meta"></span></div>
+      <div id="cos"></div>
     </section>
 
     <section id="ts" class="hide"><p class="meta">Testimonies appear in the app only after you approve them.</p><div id="tss"></div></section>
@@ -95,7 +102,7 @@ let me = null, myName = '', isAdmin = false, unsub = [];
 
 document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => {
   document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
-  ['req', 'ts', 'rep', 'team'].forEach((s) => show(s, s === b.dataset.tab));
+  ['req', 'co', 'ts', 'rep', 'team'].forEach((s) => show(s, s === b.dataset.tab));
 });
 $('signin').onclick = () => signInWithEmailAndPassword(auth, $('em').value.trim(), $('pw').value).catch((e) => $('loginmsg').textContent = 'Could not sign in: ' + e.code);
 $('signup').onclick = async () => { try { const c = await createUserWithEmailAndPassword(auth, $('em').value.trim(), $('pw').value); await setDoc(doc(db, 'users', c.user.uid), { name: c.user.email.split('@')[0], email: c.user.email.toLowerCase(), lang: 'en', createdAt: serverTimestamp() }); await sendEmailVerification(c.user); } catch (e) { $('loginmsg').textContent = 'Could not create: ' + e.code; } };
@@ -113,7 +120,7 @@ onAuthStateChanged(auth, async (u) => {
   if (!owner && !t) { $('ntemail').textContent = u.email; show('verify', OWNERS.includes(u.email) && !u.emailVerified); return show('notteam'); }
   isAdmin = owner || t?.role === 'admin'; myName = t?.name || u.email.split('@')[0];
   show('teamtab', isAdmin); show('app');
-  watchRequests(); watchTestimonies(); watchReports(); if (isAdmin) watchTeam();
+  watchRequests(); watchCounsel(); watchTestimonies(); watchReports(); if (isAdmin) watchTeam();
 });
 
 // ---------- Requests ----------
@@ -150,6 +157,54 @@ async function showNotes(id) {
   const s = await getDocs(collection(db, 'requests', id, 'notes'));
   const notes = s.docs.map((d) => d.data()).sort((a, b) => (a.at?.toMillis?.() || 0) - (b.at?.toMillis?.() || 0));
   $('n-' + id).innerHTML = notes.map((n) => `<div class="note ${n.kind === 'prayed' || n.kind === 'word' ? 'team' : ''}">${{ prayed: '🙏 Prayed', word: '💬 Word sent', update: '📝 Update from them', answered: '🎉 They marked it answered' }[n.kind] || n.kind} · <span class="meta">${when(n.at)}${n.byName ? ' · ' + esc(n.byName) : ''}</span>${n.text ? `<br>${esc(n.text)}` : ''}</div>`).join('') || '<p class="meta">No updates yet.</p>';
+}
+
+// ---------- Counsel ----------
+const TOPIC = { marriage: '💍 Marriage', children: '👨‍👩‍👧 Children', money: '💰 Money', mood: '💙 Low mood or worry', habits: '🔓 Addiction or habits', grief: '🕊️ Grief', health: '🩺 Health', work: '🛠️ Work', loneliness: '🏮 Loneliness', faith: '✝️ Faith', other: '🙏 Other' };
+const LONG = ['A few weeks', 'A few months', 'A year or more', 'Many years'];
+const WHO = ['Just me', 'Husband or wife', 'Children', 'Wider family', 'Someone else'];
+let COS = [];
+$('cofilter').onchange = drawCounsel;
+function watchCounsel() {
+  unsub.push(onSnapshot(collection(db, 'counsel'), (s) => { COS = s.docs.map((d) => ({ id: d.id, ...d.data() })); drawCounsel(); }, (e) => $('cos').textContent = e.message));
+}
+function drawCounsel() {
+  const f = $('cofilter').value;
+  const list = COS.filter((c) => f === 'all' || (f === 'answered' ? c.status === 'answered' : c.status !== 'answered'))
+    .sort((a, b) => (b.unsafe - a.unsafe) || ((a.createdAt?.toMillis?.() || 0) - (b.createdAt?.toMillis?.() || 0)));
+  $('cocount').textContent = `${list.length} request${list.length === 1 ? '' : 's'}`;
+  $('cos').innerHTML = list.map((c) => `
+    <div class="card ${c.status === 'answered' ? 'done' : c.unsafe ? 'urgent' : 'prayed'}">
+      <div class="row"><b>${esc(c.name)}</b>${c.unsafe ? '<span class="badge" style="color:var(--danger)">SAID SOMEONE MAY BE IN DANGER</span>' : ''}<span class="badge">${esc(c.status)}</span><span class="meta">${when(c.createdAt)} · language: ${esc(c.lang)}</span></div>
+      <p>${TOPIC[c.topic] || esc(c.topic)} · ${c.howLong != null ? LONG[c.howLong] : 'how long not said'} · ${(c.who || []).map((i) => WHO[i]).join(', ') || 'who not said'}</p>
+      ${c.tried ? `<p class="meta">Tried so far:</p><p style="white-space:pre-wrap">${esc(c.tried)}</p>` : ''}
+      ${c.hope ? `<p class="meta">Hoping for:</p><p style="white-space:pre-wrap">${esc(c.hope)}</p>` : ''}
+      <p class="meta">In their words:</p><p style="white-space:pre-wrap">${esc(c.text)}</p>
+      ${c.answer ? `<div class="note team">✅ Sent by ${esc(c.answer.byName)} · <span class="meta">${when(c.answer.at)}</span><br><span style="white-space:pre-wrap">${esc(c.answer.text)}</span></div>` : `
+      <div id="cd-${c.id}" class="meta">Loading draft…</div>
+      <textarea id="ct-${c.id}" style="min-height:220px" placeholder="The answer, in their language (${esc(c.lang)})"></textarea>
+      <div class="row"><button class="ghost" data-co="save" data-id="${c.id}">💾 Save draft</button><button data-co="send" data-id="${c.id}">✅ Approve and send</button></div>`}
+    </div>`).join('') || '<p class="meta">Nothing here.</p>';
+  $('cos').querySelectorAll('button').forEach((b) => b.onclick = () => coAct(b.dataset.co, b.dataset.id));
+  list.filter((c) => !c.answer).forEach(loadDraft);
+}
+async function loadDraft(c) {
+  let d = null; try { d = (await getDoc(doc(db, 'counsel', c.id, 'draft', 'reply'))).data(); } catch {}
+  const box = $('ct-' + c.id), info = $('cd-' + c.id);
+  if (!box || !info) return;
+  if (d && !box.value) box.value = d.text || '';
+  info.innerHTML = d ? `Draft by ${esc(d.byName || d.by)} · ${when(d.at)}${d.english ? `<div class="note">English, for checking:<br><span style="white-space:pre-wrap">${esc(d.english)}</span></div>` : ''}${d.notes ? `<div class="note">Notes for the team:<br><span style="white-space:pre-wrap">${esc(d.notes)}</span></div>` : ''}` : 'No draft yet: write the answer below.';
+}
+async function coAct(kind, id) {
+  const text = $('ct-' + id).value.trim();
+  if (!text) return alert('Write the answer first.');
+  if (kind === 'save') {
+    await setDoc(doc(db, 'counsel', id, 'draft', 'reply'), { text, by: me.uid, byName: myName, at: serverTimestamp() }, { merge: true });
+    await updateDoc(doc(db, 'counsel', id), { status: 'drafting', updatedAt: serverTimestamp() });
+    return alert('Draft saved. The person cannot see it.');
+  }
+  if (!confirm('Send this answer? The person will see it in the app straight away.')) return;
+  await updateDoc(doc(db, 'counsel', id), { status: 'answered', answer: { text, byName: myName, at: Timestamp.now() }, updatedAt: serverTimestamp() });
 }
 
 // ---------- Testimonies ----------

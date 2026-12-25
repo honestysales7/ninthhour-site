@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "he-stilled-the-storm",
+   "date": "2026-12-25",
+   "cats": [
+    "trials",
+    "faith",
+    "bible-lives"
+   ],
+   "title": {
+    "en": "He Stilled the Storm",
+    "fr": "Il arrêta la tempête",
+    "tw": "Ɔmaa Ahum no Yɛɛ Dinn",
+    "de": "Er stillte den Sturm",
+    "pt": "Ele acalmou a tempestade",
+    "ar": "أسكتَ العاصفة",
+    "sw": "Alituliza Dhoruba",
+    "he": "הוא השקיט את הסערה"
+   },
+   "summary": {
+    "en": "Some of the Bible's most moving testimonies were born on the open sea, in wind and waves that no skill could master. From frightened sailors and sinking Peter to a shipwrecked apostle and a runaway prophet, discover the God who hears from the deep, and why every rescue is meant to become a story you tell.",
+    "fr": "Certains des témoignages les plus émouvants de la Bible sont nés en pleine mer, dans le vent et les vagues qu'aucune habileté ne pouvait maîtriser. Des marins effrayés à Pierre qui s'enfonce, d'un apôtre naufragé à un prophète en fuite, découvrez le Dieu qui entend du fond de l'abîme, et pourquoi chaque délivrance est faite pour devenir une histoire que l'on raconte.",
+    "tw": "Bible mu adanseɛ a ɛka akoma kɛseɛ no bi firi ɛpo mfimfini, wɔ mframa ne asorɔkye a obiara nimdeɛ antumi anni so nkonim mu. Firi hyɛnmufoɔ a wɔn ho popoeɛ ne Petro a ɔrememe so kɔsi ɔsomafoɔ a ne hyɛn bɔeɛ ne odiyifoɔ a ɔredwane so, hunu Onyankopɔn a ɔte asɛm firi bunu mu, ne deɛ enti a wɔde gyeɛ biara sii hɔ sɛ ɛnyɛ asɛm a wobɛka akyerɛ afoforɔ.",
+    "de": "Einige der bewegendsten Zeugnisse der Bibel sind auf offener See entstanden, mitten in Wind und Wellen, die kein Können bezwingen konnte. Von verängstigten Seeleuten und dem sinkenden Petrus bis zu einem schiffbrüchigen Apostel und einem flüchtenden Propheten: Entdecke den Gott, der aus der Tiefe hört, und warum jede Rettung dazu bestimmt ist, eine Geschichte zu werden, die du weitererzählst.",
+    "pt": "Alguns dos testemunhos mais comoventes da Bíblia nasceram em alto-mar, no meio de ventos e ondas que nenhuma habilidade conseguia dominar. De marinheiros assustados e de Pedro afundando até um apóstolo náufrago e um profeta fugitivo, descubra o Deus que ouve desde as profundezas, e por que cada livramento foi feito para se tornar uma história que você conta.",
+    "ar": "وُلدت بعضُ أكثر الشهادات تأثيرًا في الكتاب المقدس في عرض البحر، وسط رياحٍ وأمواجٍ لم تقدر أيّ مهارة على قهرها. من بحّارةٍ خائفين وبطرس الذي بدأ يغرق، إلى رسولٍ تحطّمت سفينته ونبيٍّ هارب، اكتشف الإله الذي يسمع من الأعماق، ولماذا يُراد لكل نجاةٍ أن تصير قصةً ترويها.",
+    "sw": "Baadhi ya shuhuda zinazogusa moyo zaidi katika Biblia zilizaliwa baharini, katikati ya upepo na mawimbi ambayo hakuna ujuzi wowote ungeweza kuyashinda. Kuanzia mabaharia waliojaa hofu na Petro aliyekuwa akizama hadi mtume aliyevunjikiwa na meli na nabii aliyekuwa akikimbia, mjue Mungu anayesikia hata kutoka vilindini, na kwa nini kila wokovu unakusudiwa kuwa hadithi unayoisimulia.",
+    "he": "כמה מן העדויות המרגשות ביותר בכתובים נולדו בלב ים, בתוך רוחות וגלים שאף מיומנות לא יכלה להם. ממלחים מבוהלים ומפטרוס ששוקע, ועד שליח שספינתו נטרפה ונביא שברח, גלו את האלוהים השומע גם מן המעמקים, ולמה כל הצלה נועדה להפוך לסיפור שאתם מספרים."
+   },
+   "cover": "https://ninthhour.org/messages/img/he-stilled-the-storm-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "while-it-is-still-day",
    "date": "2026-12-24",
    "cats": [

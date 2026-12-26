@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "god-stands-behind-his-word",
+   "date": "2026-12-26",
+   "cats": [
+    "faith",
+    "word",
+    "holy-spirit"
+   ],
+   "title": {
+    "en": "God Stands Behind His Word",
+    "fr": "Dieu se tient derrière sa parole",
+    "tw": "Onyankopɔn Gyina Nʼasɛm Akyi",
+    "de": "Gott steht zu seinem Wort",
+    "pt": "Deus sustenta a sua palavra",
+    "ar": "الله يقف وراء كلمته",
+    "sw": "Mungu Husimamia Neno Lake",
+    "he": "אלוהים עומד מאחורי דברו"
+   },
+   "summary": {
+    "en": "God's word is true simply because He has spoken it, yet again and again He kindly confirms it to His people. From Gideon's fleece and Elijah's fire to Thomas's doubt and the boldness of the first believers, discover how God sets His seal on His promises, and how He confirms them in your life today.",
+    "fr": "La parole de Dieu est vraie simplement parce qu'il l'a prononcée, et pourtant, encore et encore, il la confirme avec bonté à son peuple. De la toison de Gédéon au feu d'Élie, du doute de Thomas à l'assurance des premiers croyants, découvrez comment Dieu met son sceau sur ses promesses, et comment il les confirme dans votre vie aujourd'hui.",
+    "tw": "Onyankopɔn asɛm yɛ nokware ɛfiri sɛ ɔno na ɔkaeɛ, nanso mpɛn pii ɔnam nʼadɔeɛ so si so dua ma ne nkurɔfoɔ. Ɛfiri Gideon odwannwi ne Elia ogya so kɔsi Toma akyinnyegyeɛ ne agyidifoɔ a wɔdi kan no akokoɔduru so, hunu sɛdeɛ Onyankopɔn de ne nsɔano to ne bɔhyɛ so, ne sɛdeɛ ɔsi so dua wɔ wo asetena mu ɛnnɛ.",
+    "de": "Gottes Wort ist wahr, einfach weil er es gesprochen hat, und doch bestätigt er es seinem Volk immer wieder voller Güte. Vom Fell Gideons und dem Feuer Elias bis zum Zweifel des Thomas und dem Mut der ersten Gläubigen: Entdecke, wie Gott sein Siegel auf seine Verheißungen setzt und wie er sie heute in deinem Leben bestätigt.",
+    "pt": "A palavra de Deus é verdadeira simplesmente porque ele a falou, e mesmo assim, vez após vez, ele a confirma com bondade ao seu povo. Do velo de Gideão e do fogo de Elias à dúvida de Tomé e à coragem dos primeiros cristãos, descubra como Deus coloca o seu selo nas suas promessas, e como ele as confirma na sua vida hoje.",
+    "ar": "كلمة الله حقٌّ لمجرد أنه هو الذي نطق بها، ومع ذلك فهو يثبّتها لشعبه بلطفه مرةً بعد مرة. من جزّة جدعون ونار إيليا إلى شكّ توما وجرأة المؤمنين الأوائل، اكتشف كيف يضع الله ختمه على مواعيده، وكيف يثبّتها في حياتك اليوم.",
+    "sw": "Neno la Mungu ni kweli kwa sababu tu yeye amelinena, lakini tena na tena kwa wema wake analithibitisha kwa watu wake. Kuanzia ngozi ya kondoo ya Gideoni na moto wa Eliya hadi shaka ya Tomaso na ujasiri wa waumini wa kwanza, gundua jinsi Mungu anavyotia muhuri wake juu ya ahadi zake, na jinsi anavyozithibitisha katika maisha yako leo.",
+    "he": "דבר אלוהים אמת פשוט משום שהוא אמר אותו, ובכל זאת הוא מאשר אותו לעמו בטובו שוב ושוב. מגזת הצמר של גדעון והאש של אליהו ועד ספקו של תומא ואומץ ליבם של המאמינים הראשונים, גלו כיצד אלוהים שם את חותמו על הבטחותיו, וכיצד הוא מאשר אותן בחייכם היום."
+   },
+   "cover": "https://ninthhour.org/messages/img/god-stands-behind-his-word-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "he-stilled-the-storm",
    "date": "2026-12-25",
    "cats": [

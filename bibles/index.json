@@ -1,0 +1,319 @@
+[
+ {
+  "id": "as",
+  "name": "অসমীয়া",
+  "english": "Assamese",
+  "voice": "as-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2018 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 10704030
+ },
+ {
+  "id": "bn",
+  "name": "বাংলা",
+  "english": "Bengali",
+  "voice": "bn-IN",
+  "credit": "Indian Revised Version (IRV) © 2018, 2019 Bridge Connectivity Solutions Pvt. Ltd.",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 10147077
+ },
+ {
+  "id": "my",
+  "name": "မြန်မာ",
+  "english": "Burmese",
+  "voice": "my-MM",
+  "credit": "Judson Bible",
+  "licence": "Public domain",
+  "bytes": 12139933
+ },
+ {
+  "id": "zh",
+  "name": "中文（简体）",
+  "english": "Chinese (Simplified)",
+  "voice": "zh-CN",
+  "credit": "新标点和合本",
+  "licence": "Public domain",
+  "bytes": 3329100
+ },
+ {
+  "id": "zht",
+  "name": "中文（繁體）",
+  "english": "Chinese (Traditional)",
+  "voice": "zh-TW",
+  "credit": "新標點和合本",
+  "licence": "Public domain",
+  "bytes": 3331263
+ },
+ {
+  "id": "cs",
+  "name": "Čeština",
+  "english": "Czech",
+  "voice": "cs-CZ",
+  "credit": "Bible kralická 1613",
+  "licence": "Public domain",
+  "bytes": 3973322
+ },
+ {
+  "id": "nl",
+  "name": "Nederlands",
+  "english": "Dutch",
+  "voice": "nl-NL",
+  "credit": "De Heilige Schrift 1917",
+  "licence": "Public domain",
+  "bytes": 4405088
+ },
+ {
+  "id": "fi",
+  "name": "Suomi",
+  "english": "Finnish",
+  "voice": "fi-FI",
+  "credit": "Raamattu 1933/38",
+  "licence": "Public domain",
+  "bytes": 4314926
+ },
+ {
+  "id": "gu",
+  "name": "ગુજરાતી",
+  "english": "Gujarati",
+  "voice": "gu-IN",
+  "credit": "Indian Revised Version (IRV) © 2019 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 9929852
+ },
+ {
+  "id": "ha",
+  "name": "Hausa",
+  "english": "Hausa",
+  "voice": "ha-NG",
+  "credit": "Biblica® Open Hausa Contemporary Bible™ © 2009, 2020 Biblica, Inc.",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 4138518
+ },
+ {
+  "id": "hi",
+  "name": "हिन्दी",
+  "english": "Hindi",
+  "voice": "hi-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2018, 2019 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 9782133
+ },
+ {
+  "id": "hu",
+  "name": "Magyar",
+  "english": "Hungarian",
+  "voice": "hu-HU",
+  "credit": "Károli",
+  "licence": "Public domain",
+  "bytes": 4275354
+ },
+ {
+  "id": "it",
+  "name": "Italiano",
+  "english": "Italian",
+  "voice": "it-IT",
+  "credit": "Riveduta 1927",
+  "licence": "Public domain",
+  "bytes": 4268743
+ },
+ {
+  "id": "ja",
+  "name": "日本語",
+  "english": "Japanese",
+  "voice": "ja-JP",
+  "credit": "口語訳聖書 (1954/1955)",
+  "licence": "Public domain",
+  "bytes": 5434766
+ },
+ {
+  "id": "kn",
+  "name": "ಕನ್ನಡ",
+  "english": "Kannada",
+  "voice": "kn-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2019 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 10843991
+ },
+ {
+  "id": "ko",
+  "name": "한국어",
+  "english": "Korean",
+  "voice": "ko-KR",
+  "credit": "개역한글 (1952/1961)",
+  "licence": "Public domain",
+  "bytes": 4508946
+ },
+ {
+  "id": "ml",
+  "name": "മലയാളം",
+  "english": "Malayalam",
+  "voice": "ml-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2019 Bridge Communication Systems",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 11531094
+ },
+ {
+  "id": "mr",
+  "name": "मराठी",
+  "english": "Marathi",
+  "voice": "mr-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2019 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 10717852
+ },
+ {
+  "id": "ne",
+  "name": "नेपाली",
+  "english": "Nepali",
+  "voice": "ne-NP",
+  "credit": "Biblica® Open Nepali Contemporary Bible™ © 1998, 2006, 2021, 2024 Biblica, Inc.",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 10848603
+ },
+ {
+  "id": "nb",
+  "name": "Norsk",
+  "english": "Norwegian",
+  "voice": "nb-NO",
+  "credit": "Bibelen 1930",
+  "licence": "Public domain",
+  "bytes": 3857425
+ },
+ {
+  "id": "or",
+  "name": "ଓଡ଼ିଆ",
+  "english": "Odia",
+  "voice": "or-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2019, 2021 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 11017521
+ },
+ {
+  "id": "fa",
+  "name": "فارسی",
+  "english": "Persian (Farsi)",
+  "voice": "fa-IR",
+  "credit": "ترجمه قدیم",
+  "licence": "Public domain",
+  "bytes": 5875238,
+  "rtl": true
+ },
+ {
+  "id": "pl",
+  "name": "Polski",
+  "english": "Polish",
+  "voice": "pl-PL",
+  "credit": "Biblia Gdańska 1881",
+  "licence": "Public domain",
+  "bytes": 4087523
+ },
+ {
+  "id": "pa",
+  "name": "ਪੰਜਾਬੀ",
+  "english": "Punjabi",
+  "voice": "pa-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2019 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 10082128
+ },
+ {
+  "id": "ro",
+  "name": "Română",
+  "english": "Romanian",
+  "voice": "ro-RO",
+  "credit": "Cornilescu Corectată",
+  "licence": "Public domain",
+  "bytes": 4325302
+ },
+ {
+  "id": "ru",
+  "name": "Русский",
+  "english": "Russian",
+  "voice": "ru-RU",
+  "credit": "Синодальный перевод",
+  "licence": "Public domain",
+  "bytes": 6164485
+ },
+ {
+  "id": "sr",
+  "name": "Srpski",
+  "english": "Serbian",
+  "voice": "sr-RS",
+  "credit": "Daničić–Karadžić 1865",
+  "licence": "Public domain",
+  "bytes": 3500113
+ },
+ {
+  "id": "es",
+  "name": "Español",
+  "english": "Spanish",
+  "voice": "es-ES",
+  "credit": "Reina-Valera 1909",
+  "licence": "Public domain",
+  "bytes": 4021503
+ },
+ {
+  "id": "sv",
+  "name": "Svenska",
+  "english": "Swedish",
+  "voice": "sv-SE",
+  "credit": "Bibeln 1917",
+  "licence": "Public domain",
+  "bytes": 4347922
+ },
+ {
+  "id": "tl",
+  "name": "Tagalog",
+  "english": "Tagalog (Filipino)",
+  "voice": "fil-PH",
+  "credit": "Unlocked Literal Bible © 2018 Door43 World Missions Community",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 5033494
+ },
+ {
+  "id": "ta",
+  "name": "தமிழ்",
+  "english": "Tamil",
+  "voice": "ta-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2019 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 12790310
+ },
+ {
+  "id": "te",
+  "name": "తెలుగు",
+  "english": "Telugu",
+  "voice": "te-IN",
+  "credit": "Indian Revised Version (IRV) © 2017, 2019 Bridge Connectivity Solutions",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 10495587
+ },
+ {
+  "id": "uk",
+  "name": "Українська",
+  "english": "Ukrainian",
+  "voice": "uk-UA",
+  "credit": "Переклад П. Куліша (1871–1903)",
+  "licence": "Public domain",
+  "bytes": 6109886
+ },
+ {
+  "id": "ur",
+  "name": "اردو",
+  "english": "Urdu",
+  "voice": "ur-PK",
+  "credit": "Biblica® Open Urdu Contemporary Version™ © 1999, 2005, 2022, 2024 Biblica, Inc.",
+  "licence": "CC BY-SA 4.0",
+  "bytes": 7758832,
+  "rtl": true
+ },
+ {
+  "id": "vi",
+  "name": "Tiếng Việt",
+  "english": "Vietnamese",
+  "voice": "vi-VN",
+  "credit": "Kinh Thánh 1934 (Cadman)",
+  "licence": "Public domain",
+  "bytes": 5202121
+ }
+]

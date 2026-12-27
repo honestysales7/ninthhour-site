@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "the-path-that-grows-brighter",
+   "date": "2026-12-27",
+   "cats": [
+    "holiness",
+    "salvation",
+    "faith"
+   ],
+   "title": {
+    "en": "The Path That Grows Brighter",
+    "fr": "Le sentier qui s'illumine",
+    "tw": "Ɛkwan a Ɛkɔ so Hyerɛn",
+    "de": "Der Weg, der immer heller wird",
+    "pt": "O caminho que fica cada vez mais claro",
+    "ar": "الطريق الذي يزداد نورًا",
+    "sw": "Njia Inayozidi Kungʼaa",
+    "he": "הדרך שהולכת ומאירה"
+   },
+   "summary": {
+    "en": "The Bible pictures life as a road, and for those who walk with God it is like the dawn, growing brighter with every step. From the narrow gate and the ancient paths to Isaiah's highway of holiness and Enoch's daily walk, discover where the path of life begins, who it is, and how to take the next step today.",
+    "fr": "La Bible décrit la vie comme une route, et pour ceux qui marchent avec Dieu elle ressemble à l'aurore, dont l'éclat grandit à chaque pas. De la porte étroite et des anciens sentiers à la voie sainte d'Ésaïe et à la marche quotidienne d'Hénoc, découvrez où commence le sentier de la vie, qui il est, et comment faire le prochain pas aujourd'hui.",
+    "tw": "Bible no kyerɛ asetena sɛ ɛkwan, na wɔn a wɔne Onyankopɔn nante no, ɛte sɛ adekyeɛ hann a ɛkɔ so hyerɛn anammɔn biara. Ɛfiri ɛpono teateaa no ne tete akwan no so kɔsi Yesaia Ahoteefoɔ Kwan no ne Henok nantewdie da biara so, hunu baabi a nkwa kwan no fi ase, ɔno ne hwan, ne sɛdeɛ wobɛtu anammɔn a ɛdi hɔ no ɛnnɛ.",
+    "de": "Die Bibel beschreibt das Leben als einen Weg, und für alle, die mit Gott gehen, gleicht er der Morgendämmerung, die mit jedem Schritt heller wird. Von der engen Pforte und den alten Pfaden bis zu Jesajas Weg der Heiligkeit und Henochs täglichem Gang mit Gott: Entdecke, wo der Weg des Lebens beginnt, wer er ist und wie du heute den nächsten Schritt gehst.",
+    "pt": "A Bíblia descreve a vida como uma estrada, e para quem anda com Deus ela é como o amanhecer, que fica mais claro a cada passo. Da porta estreita e dos caminhos antigos à estrada da santidade de Isaías e à caminhada diária de Enoque, descubra onde começa o caminho da vida, quem ele é e como dar o próximo passo hoje.",
+    "ar": "يصوّر الكتاب المقدس الحياة طريقًا، وهو لمن يسير مع الله كالفجر الذي يزداد إشراقًا مع كل خطوة. من الباب الضيّق والسبل القديمة إلى طريق القداسة عند إشعياء ومسيرة أخنوخ اليومية، اكتشف أين يبدأ طريق الحياة، ومن هو، وكيف تخطو الخطوة التالية اليوم.",
+    "sw": "Biblia inaieleza maisha kama safari barabarani, na kwa wale wanaotembea na Mungu ni kama mapambazuko, yanayozidi kungʼaa kwa kila hatua. Kuanzia mlango mwembamba na mapito ya zamani hadi njia kuu ya utakatifu ya Isaya na kutembea kwa Enoki kila siku, gundua mahali njia ya uzima inapoanzia, yeye ni nani, na jinsi ya kupiga hatua inayofuata leo.",
+    "he": "הכתובים מתארים את החיים כדרך, ולמי שהולך עם אלוהים היא דומה לשחר, שהולך ומאיר בכל צעד. מן השער הצר והנתיבות הקדומות ועד דרך הקודש של ישעיהו והליכתו היומיומית של חנוך, גלו היכן מתחיל אורח החיים, מי הוא, ואיך לעשות את הצעד הבא היום."
+   },
+   "cover": "https://ninthhour.org/messages/img/the-path-that-grows-brighter-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "god-stands-behind-his-word",
    "date": "2026-12-26",
    "cats": [

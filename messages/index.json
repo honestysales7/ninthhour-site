@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "until-we-see-his-face",
+   "date": "2026-12-28",
+   "cats": [
+    "deity",
+    "holiness",
+    "coming"
+   ],
+   "title": {
+    "en": "Until We See His Face",
+    "fr": "Jusqu'à ce que nous voyions sa face",
+    "tw": "Kɔsi sɛ Yɛbɛhunu Nʼanim",
+    "de": "Bis wir sein Angesicht sehen",
+    "pt": "Até vermos a sua face",
+    "ar": "حتى نرى وجهه",
+    "sw": "Hadi Tutakapouona Uso Wake",
+    "he": "עד שנראה את פניו"
+   },
+   "summary": {
+    "en": "Moses begged to see God's glory, and was hidden in a rock while it passed by. Discover how God has shown His face in Jesus, why the pure in heart will see Him, how faith sees Him even now, and the promise that one day His servants will see Him face to face.",
+    "fr": "Moïse supplia Dieu de lui faire voir sa gloire, et fut caché dans un rocher pendant qu'elle passait. Découvrez comment Dieu a montré son visage en Jésus, pourquoi ceux qui ont le cœur pur le verront, comment la foi le voit dès maintenant, et la promesse qu'un jour ses serviteurs le verront face à face.",
+    "tw": "Mose srɛɛ Onyankopɔn sɛ ɔnkyerɛ no nʼanuonyam, na Onyankopɔn de no siee ɔbotan mu ɛberɛ a nʼanuonyam no retwam. Hunu sɛdeɛ Onyankopɔn ada nʼanim adi wɔ Yesu mu, deɛ enti a wɔn a wɔn akoma mu teɛ bɛhunu no, sɛdeɛ gyidie hunu no seesei ara, ne bɔhyɛ a ɛne sɛ da bi nʼasomfoɔ bɛhunu no animu ne animu.",
+    "de": "Mose bat Gott, ihm seine Herrlichkeit zu zeigen, und wurde in einem Felsen verborgen, während sie vorüberzog. Entdecke, wie Gott sein Angesicht in Jesus gezeigt hat, warum die, die reinen Herzens sind, ihn sehen werden, wie der Glaube ihn schon jetzt sieht, und die Verheißung, dass seine Knechte ihn eines Tages von Angesicht zu Angesicht sehen werden.",
+    "pt": "Moisés pediu a Deus que lhe mostrasse a sua glória e foi escondido numa rocha enquanto ela passava. Descubra como Deus mostrou a sua face em Jesus, por que os puros de coração o verão, como a fé o vê já agora, e a promessa de que um dia os seus servos o verão face a face.",
+    "ar": "توسّل موسى إلى الله أن يُريه مجده، فخبّأه الله في صخرة بينما كان مجده يعبر. اكتشف كيف أظهر الله وجهه في يسوع، ولماذا سيعاينه أنقياء القلب، وكيف يراه الإيمان منذ الآن، والوعد بأن عبيده سيرونه يومًا وجهًا لوجه.",
+    "sw": "Mose alimsihi Mungu amwonyeshe utukufu wake, naye akafichwa ndani ya mwamba utukufu huo ulipokuwa ukipita. Gundua jinsi Mungu alivyoonyesha uso wake ndani ya Yesu, kwa nini wenye moyo safi watamwona, jinsi imani inavyomwona hata sasa, na ahadi kwamba siku moja watumishi wake watamwona uso kwa uso.",
+    "he": "משה התחנן לפני אלוהים שיראה לו את כבודו, ואלוהים הסתיר אותו בנקרת הצור בשעה שכבודו עבר. גלו כיצד הראה אלוהים את פניו בישוע, מדוע ברי הלבב יראו אותו, כיצד האמונה רואה אותו כבר עכשיו, ואת ההבטחה שיום אחד עבדיו יראו אותו פנים אל פנים."
+   },
+   "cover": "https://ninthhour.org/messages/img/until-we-see-his-face-cover.webp",
+   "minutes": 8
+  },
+  {
    "id": "the-path-that-grows-brighter",
    "date": "2026-12-27",
    "cats": [

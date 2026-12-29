@@ -63,7 +63,7 @@ blockquote cite{display:block;color:var(--gold);font:800 15px system-ui,sans-ser
     const t = T[lang];
     document.title = `${t.title} | Ninth Hour`;
     const words = fold(query).split(/\s+/).filter(w => w.length > 1);
-    const shown = index.filter(e => (!cat || e.cats.includes(cat)) && (!words.length || words.every(w => fold([pick(e.title), e.title.en, e.title.fr, e.summary.en, e.summary.fr, ...e.cats.flatMap(c => { const k = catOf(c); return k ? [k.en, k.fr] : []; })].join(' ')).includes(w))));
+    const shown = index.filter(e => (!cat || e.cats.includes(cat)) && (!words.length || words.every(w => fold([...Object.values(e.title), ...Object.values(e.summary), ...e.cats.flatMap(c => { const k = catOf(c); return k ? [k.en, k.fr] : []; })].join(' ')).includes(w))));
     const counts = {}; index.forEach(e => e.cats.forEach(c => counts[c] = (counts[c] || 0) + 1));
     const filtering = cat || words.length;
     app.innerHTML = `<h1>📜 ${t.title}</h1><p class="sub">${t.sub}</p><input id="q" placeholder="${t.search}" value="${esc(query)}"><div class="label">${t.topics}</div><div class="cats">${cats.map(c => `<button class="cat${cat === c.id ? ' on' : ''}" data-c="${c.id}"><span>${c.emoji}</span>${esc(lang === 'fr' ? c.fr : c.en)}<span class="n">${counts[c.id] || 0}</span></button>`).join('')}</div>` +
@@ -71,8 +71,8 @@ blockquote cite{display:block;color:var(--gold);font:800 15px system-ui,sans-ser
         : index.length ? `<div class="label">${t.newest}</div>${row(index[0], true)}${index.length > 1 ? `<div class="label">${t.more}</div>` : ''}${index.slice(1, 60).map(e => row(e)).join('')}` : `<p class="muted">${t.none}</p>`) +
       appLink.replace('%GET%', t.get);
     const q = document.getElementById('q');
-    q.oninput = () => { query = q.value; const pos = q.selectionStart; list(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos); };
-    app.querySelectorAll('.cat').forEach(b => b.onclick = () => { cat = cat === b.dataset.c ? null : b.dataset.c; list(); });
+    q.oninput = () => { query = q.value; if (query.trim()) cat = null; const pos = q.selectionStart; list(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos); };
+    app.querySelectorAll('.cat').forEach(b => b.onclick = () => { query = ''; cat = cat === b.dataset.c ? null : b.dataset.c; list(); const f = app.querySelectorAll('.label')[1]; if (cat && f) f.scrollIntoView({ behavior: 'smooth' }); });
   }
   async function one(id) {
     const t = T[lang];

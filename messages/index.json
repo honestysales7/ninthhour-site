@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "strong-in-the-lord",
+   "date": "2026-12-29",
+   "cats": [
+    "trials",
+    "faith",
+    "prayer"
+   ],
+   "title": {
+    "en": "Strong in the Lord",
+    "fr": "Fortifiés dans le Seigneur",
+    "tw": "Yɛ Den wɔ Awurade Mu",
+    "de": "Stark im Herrn",
+    "pt": "Fortes no Senhor",
+    "ar": "أقوياء في الرب",
+    "sw": "Hodari katika Bwana",
+    "he": "חזקים באדון"
+   },
+   "summary": {
+    "en": "Paul, chained to a Roman soldier, saw in his armour a picture of how God's children can stand. Discover the real battle we face, the belt of truth, the breastplate of righteousness, shoes of peace, the shield of faith, the helmet of salvation and the sword of the Spirit, and how to put them on in prayer each day.",
+    "fr": "Paul, enchaîné à un soldat romain, vit dans son armure une image de la façon dont les enfants de Dieu peuvent tenir ferme. Découvrez le vrai combat que nous menons, la ceinture de la vérité, la cuirasse de la justice, les chaussures de la paix, le bouclier de la foi, le casque du salut et l'épée de l'Esprit, et comment les revêtir chaque jour dans la prière.",
+    "tw": "Ɛberɛ a wɔde nkɔnsɔnkɔnsɔn akyekyere Paulo ne Romafoɔ sraani bi abom no, ɔhunuu sraani no akodeɛ mu mfonini a ɛkyerɛ sɛdeɛ Onyankopɔn mma betumi agyina pintinn. Hunu ɔko ankasa a yɛko, nokorɛ abɔsoɔ, tenenee nkataboɔ, asomdwoeɛ mpaboa, gyidie kyɛm, nkwagyeɛ dadeɛ kyɛ ne Honhom no akofena, ne sɛdeɛ wobɛhyɛ wɔn wɔ mpaeɛbɔ mu da biara.",
+    "de": "Paulus, an einen römischen Soldaten gekettet, sah in dessen Rüstung ein Bild dafür, wie Gottes Kinder standhalten können. Entdecke, welchen Kampf wir wirklich führen, den Gürtel der Wahrheit, den Panzer der Gerechtigkeit, die Schuhe des Friedens, den Schild des Glaubens, den Helm des Heils und das Schwert des Geistes, und wie du sie jeden Tag im Gebet anlegst.",
+    "pt": "Paulo, acorrentado a um soldado romano, viu na armadura dele uma imagem de como os filhos de Deus podem permanecer firmes. Descubra qual é a verdadeira batalha que enfrentamos, o cinturão da verdade, a couraça da justiça, os calçados da paz, o escudo da fé, o capacete da salvação e a espada do Espírito, e como vesti-los em oração a cada dia.",
+    "ar": "رأى بولس، وهو مقيَّد بالسلاسل إلى جندي روماني، في سلاح ذلك الجندي صورةً لكيفية ثبات أولاد الله. اكتشف المعركة الحقيقية التي نخوضها، ومنطقة الحق، ودرع البر، وحذاء السلام، وترس الإيمان، وخوذة الخلاص، وسيف الروح، وكيف تلبسها في الصلاة كل يوم.",
+    "sw": "Paulo, akiwa amefungwa kwa mnyororo pamoja na askari wa Kirumi, aliona katika silaha za askari huyo picha ya jinsi watoto wa Mungu wanavyoweza kusimama imara. Gundua vita halisi tunavyopigana, mshipi wa kweli, dirii ya haki, viatu vya amani, ngao ya imani, chapeo ya wokovu na upanga wa Roho, na jinsi ya kuvivaa katika maombi kila siku.",
+    "he": "פאולוס, כבול בשלשלאות לחייל רומאי, ראה בשריונו של החייל תמונה של הדרך שבה ילדי האלוהים יכולים לעמוד איתן. גלו מהו הקרב האמיתי שאנו נלחמים בו, את חגורת האמת, שריון הצדק, נעלי השלום, מגן האמונה, כובע הישועה וחרב הרוח, ואיך ללבוש אותם בתפילה בכל יום."
+   },
+   "cover": "https://ninthhour.org/messages/img/strong-in-the-lord-cover.webp",
+   "minutes": 7
+  },
+  {
    "id": "until-we-see-his-face",
    "date": "2026-12-28",
    "cats": [

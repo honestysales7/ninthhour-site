@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "lift-up-your-eyes-to-the-harvest",
+   "date": "2026-12-30",
+   "cats": [
+    "salvation",
+    "coming",
+    "holy-spirit"
+   ],
+   "title": {
+    "en": "Lift Up Your Eyes to the Harvest",
+    "fr": "Levez les yeux vers la moisson",
+    "tw": "Mommue Mo Ani Nhwɛ Otwaberɛ no",
+    "de": "Hebt eure Augen auf zur Ernte",
+    "pt": "Levantem os olhos para a colheita",
+    "ar": "ارفعوا أعينكم إلى الحصاد",
+    "sw": "Inueni Macho Yenu Mtazame Mavuno",
+    "he": "שאו עיניכם אל הקציר"
+   },
+   "summary": {
+    "en": "Jesus told His disciples to lift up their eyes, because the fields were already ripe. Discover from a woman at a well, a promise about the last days and a conversation on a desert road how God sends ordinary believers, in the power of His Spirit, to gather His harvest today.",
+    "fr": "Jésus a dit à ses disciples de lever les yeux, car les champs étaient déjà mûrs. Découvrez, à travers une femme près d'un puits, une promesse sur les derniers jours et une conversation sur une route déserte, comment Dieu envoie des croyants ordinaires, dans la puissance de son Esprit, récolter sa moisson aujourd'hui.",
+    "tw": "Yesu ka kyerɛɛ nʼasuafoɔ sɛ wɔmmue wɔn ani, ɛfiri sɛ mfuo no abereɛ dada. Fa ɔbaa bi a ɔwɔ abura ho, bɔhyɛ bi a ɛfa nna a ɛdi akyire ho, ne nkɔmmɔdie bi a ɛkɔɔ so wɔ ɛserɛ so kwan so, hunu sɛdeɛ Onyankopɔn de ne Honhom tumi soma agyidifoɔ a wɔnyɛ nnipa titire sɛ wɔnkɔtwa nʼotwa ɛnnɛ.",
+    "de": "Jesus sagte seinen Jüngern, sie sollten ihre Augen aufheben, denn die Felder seien schon reif. Entdecke an einer Frau am Brunnen, an einer Verheißung über die letzten Tage und an einem Gespräch auf einer Wüstenstraße, wie Gott gewöhnliche Gläubige in der Kraft seines Geistes aussendet, um heute seine Ernte einzubringen.",
+    "pt": "Jesus disse aos seus discípulos que levantassem os olhos, porque os campos já estavam maduros. Descubra, através de uma mulher junto a um poço, de uma promessa sobre os últimos dias e de uma conversa numa estrada deserta, como Deus envia crentes comuns, no poder do seu Espírito, para recolher a sua colheita hoje.",
+    "ar": "قال يسوع لتلاميذه أن يرفعوا أعينهم، لأن الحقول قد نضجت. اكتشف من خلال امرأة عند بئر، ووعدٍ عن الأيام الأخيرة، وحديثٍ على طريق في البرية، كيف يرسل الله مؤمنين عاديين، بقوة روحه، ليجمعوا حصاده اليوم.",
+    "sw": "Yesu aliwaambia wanafunzi wake wainue macho yao, kwa sababu mashamba yalikuwa tayari yameiva. Gundua kupitia mwanamke kisimani, ahadi kuhusu siku za mwisho na mazungumzo katika barabara ya jangwani, jinsi Mungu anavyowatuma waamini wa kawaida, kwa nguvu za Roho wake, kukusanya mavuno yake leo.",
+    "he": "ישוע אמר לתלמידיו לשאת את עיניהם, כי השדות כבר בשלו. גלו, דרך אישה ליד באר, הבטחה על אחרית הימים ושיחה בדרך במדבר, איך אלוהים שולח מאמינים פשוטים, בכוח רוחו, לאסוף את הקציר שלו היום."
+   },
+   "cover": "https://ninthhour.org/messages/img/lift-up-your-eyes-to-the-harvest-cover.webp",
+   "minutes": 6
+  },
+  {
    "id": "strong-in-the-lord",
    "date": "2026-12-29",
    "cats": [

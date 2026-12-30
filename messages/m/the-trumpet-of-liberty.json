@@ -84,7 +84,7 @@
     "sw": "Mwaka wa hamsini mtauweka wakfu na kutangaza uhuru katika nchi kwa wakazi wake wote. Itakuwa ni yubile kwenu; kila mmoja wenu atairudia mali ya jamaa yake, na kila mmoja kurudi kwenye ukoo wake.",
     "he": "וקדשתם את שנת החמשים שנה וקראתם דרור בארץ לכל ישביה יובל הוא תהיה לכם ושבתם איש אל אחזתו ואיש אל משפחתו תשבו."
    },
-   "pic": "https://ninthhour.org/messages/img/the-trumpet-of-liberty-1.webp",
+   "pic": "https://ninthhour.org/messages/img/the-trumpet-of-liberty-1-p.webp",
    "cap": {
     "en": "In the year of Jubilee, families who had lost everything walked home to their own land.",
     "fr": "L'année du jubilé, les familles qui avaient tout perdu rentraient sur leur propre terre.",
@@ -151,17 +151,6 @@
     "ar": "ثُمَّ تُعَبِّرُ بُوقَ ٱلْهُتَافِ فِي ٱلشَّهْرِ ٱلسَّابِعِ فِي عَاشِرِ ٱلشَّهْرِ. فِي يَوْمِ ٱلْكَفَّارَةِ تُعَبِّرُونَ ٱلْبُوقَ فِي جَمِيعِ أَرْضِكُمْ.",
     "sw": "Ndipo tarumbeta itapigwa kila mahali katika siku ya kumi ya mwezi wa saba. Katika Siku ya Upatanisho, piga tarumbeta katika nchi yako yote.",
     "he": "והעברת שופר תרועה בחדש השבעי בעשור לחדש ביום הכפרים תעבירו שופר בכל ארצכם."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-trumpet-of-liberty-2.webp",
-   "cap": {
-    "en": "The trumpet of liberty sounded only after the sacrifice on the Day of Atonement.",
-    "fr": "La trompette de la liberté ne sonnait qu'après le sacrifice du jour des expiations.",
-    "tw": "Mpata Da no afɔrebɔ akyi nko ara na wɔhyɛnn ahofadie totorobɛnto no.",
-    "de": "Die Posaune der Freiheit erklang erst nach dem Opfer am Versöhnungstag.",
-    "pt": "A trombeta da liberdade só soava depois do sacrifício, no Dia da Expiação.",
-    "ar": "لم يُضرب بوق الحرية إلا بعد الذبيحة في يوم الكفارة.",
-    "sw": "Tarumbeta ya uhuru ililia tu baada ya dhabihu ya Siku ya Upatanisho.",
-    "he": "שופר החירות נשמע רק אחרי הקורבן ביום הכיפורים."
    }
   },
   {
@@ -219,17 +208,6 @@
     "ar": "إِذَا ٱفْتَقَرَ أَخُوكَ فَبَاعَ مِنْ مُلْكِهِ، يَأْتِي وَلِيُّهُ ٱلْأَقْرَبُ إِلَيْهِ وَيَفُكُّ مَبِيعَ أَخِيهِ.",
     "sw": " ‘Ikiwa mmoja wa wazawa wa nchi yako amekuwa maskini na akauza baadhi ya mali yake, ndugu yake wa karibu atakuja na kukomboa kile ndugu yako alichokiuza.",
     "he": "כי ימוך אחיך ומכר מאחזתו ובא גאלו הקרב אליו וגאל את ממכר אחיו."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-trumpet-of-liberty-3.webp",
-   "cap": {
-    "en": "A near relative could pay the price and buy back what his brother had lost.",
-    "fr": "Un proche parent pouvait payer le prix et racheter ce que son frère avait perdu.",
-    "tw": "Na busuani a ɔbɛn bɛtumi atua boɔ no na watɔ deɛ ne nua ahwere no asan.",
-    "de": "Ein naher Verwandter konnte den Preis zahlen und zurückkaufen, was sein Bruder verloren hatte.",
-    "pt": "Um parente próximo podia pagar o preço e comprar de volta o que o irmão tinha perdido.",
-    "ar": "كان القريب يستطيع أن يدفع الثمن ويسترد ما فقده أخوه.",
-    "sw": "Ndugu wa karibu angeweza kulipa bei na kununua tena kile ambacho ndugu yake alikipoteza.",
-    "he": "קרוב משפחה יכול היה לשלם את המחיר ולקנות בחזרה את מה שאחיו איבד."
    }
   },
   {
@@ -287,17 +265,6 @@
     "ar": "«رُوحُ ٱلرَّبِّ عَلَيَّ، لِأَنَّهُ مَسَحَنِي لِأُبَشِّرَ ٱلْمَسَاكِينَ، أَرْسَلَنِي لِأَشْفِيَ ٱلْمُنْكَسِرِي ٱلْقُلُوبِ، لِأُنَادِيَ لِلْمَأْسُورِينَ بِٱلْإِطْلَاقِ ولِلْعُمْيِ بِٱلْبَصَرِ، وَأُرْسِلَ ٱلْمُنْسَحِقِينَ فِي ٱلْحُرِّيَّةِ، وَأَكْرِزَ بِسَنَةِ ٱلرَّبِّ ٱلْمَقْبُولَةِ».",
     "sw": "Roho wa Bwana yu juu yangu, kwa sababu amenitia mafuta kuwahubiria maskini habari njema. Amenituma kuwatangazia wafungwa kufunguliwa kwao, na vipofu kupata kuona tena, kuwaweka huru wanaoonewa, na kutangaza mwaka wa Bwana uliokubalika.”",
     "he": "רוח אדני עלי יען משח אתי לבשר ענוים. שלחני לחבש לנשברי לב לקרא לשבוים דרור ולעורים פקח קוח לשלח רצוצים חפשים לקרא שנת רצון ליהוה."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-trumpet-of-liberty-4.webp",
-   "cap": {
-    "en": "Jesus read from the scroll and said, \"Today this Scripture is fulfilled.\"",
-    "fr": "Jésus lut le livre et dit : « Aujourd'hui cette parole est accomplie. »",
-    "tw": "Yesu kenkan nwoma mmobɔeɛ no na ɔkaa sɛ ɛnnɛ Twerɛsɛm no aba mu.",
-    "de": "Jesus las aus der Schriftrolle und sagte, dass sie heute erfüllt ist.",
-    "pt": "Jesus leu o rolo e disse que naquele dia a Escritura se cumpria.",
-    "ar": "قرأ يسوع من السفر وقال إن المكتوب قد تم اليوم.",
-    "sw": "Yesu alisoma kutoka kwenye gombo na kusema kwamba leo Andiko limetimia.",
-    "he": "ישוע קרא מן המגילה ואמר שהיום התקיים הכתוב."
    }
   },
   {
@@ -355,17 +322,6 @@
     "ar": "إِذْ مَحَا ٱلصَّكَّ ٱلَّذِي عَلَيْنَا فِي ٱلْفَرَائِضِ، ٱلَّذِي كَانَ ضِدًّا لَنَا، وَقَدْ رَفَعَهُ مِنَ ٱلْوَسَطِ مُسَمِّرًا إِيَّاهُ بِٱلصَّلِيبِ،",
     "sw": "akiisha kuifuta ile hati yenye mashtaka yaliyokuwa yanatukabili, pamoja na maagizo yake. Aliiondoa isiwepo tena, akiigongomea kwenye msalaba wake.",
     "he": "וימחק את השטר המעיד בנו בחקתיו אשר היה לנגדנו וישאהו מתוכנו ויתקעהו בצלב."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-trumpet-of-liberty-5.webp",
-   "cap": {
-    "en": "At the cross the whole record against us was taken away.",
-    "fr": "À la croix, tout l'acte qui nous accusait a été ôté.",
-    "tw": "Wɔ asɛnnua no ho no, wɔyii nsɛm a na wɔatwerɛ atia yɛn no nyinaa firii hɔ.",
-    "de": "Am Kreuz wurde alles weggenommen, was gegen uns geschrieben stand.",
-    "pt": "Na cruz todo o registro contra nós foi tirado.",
-    "ar": "عند الصليب رُفع السجل كله الذي كان ضدنا.",
-    "sw": "Msalabani rekodi yote iliyokuwa dhidi yetu iliondolewa.",
-    "he": "בצלב הוסר כל הרישום שעמד נגדנו."
    }
   },
   {
@@ -423,17 +379,6 @@
     "ar": "لِأَنَّ ٱلرَّبَّ نَفْسَهُ بِهُتَافٍ، بِصَوْتِ رَئِيسِ مَلَائِكَةٍ وَبُوقِ ٱللهِ، سَوْفَ يَنْزِلُ مِنَ ٱلسَّمَاءِ وَٱلْأَمْوَاتُ فِي ٱلْمَسِيحِ سَيَقُومُونَ أَوَّلًا. ثُمَّ نَحْنُ ٱلْأَحْيَاءَ ٱلْبَاقِينَ سَنُخْطَفُ جَمِيعًا مَعَهُمْ فِي ٱلسُّحُبِ لِمُلَاقَاةِ ٱلرَّبِّ فِي ٱلْهَوَاءِ، وَهَكَذَا نَكُونُ كُلَّ حِينٍ مَعَ ٱلرَّبِّ.",
     "sw": "Kwa maana Bwana mwenyewe atashuka kutoka mbinguni, akitoa amri kwa sauti kuu, pamoja na sauti ya malaika mkuu, na sauti ya tarumbeta ya Mungu. Nao waliokufa wakiwa katika Kristo watafufuka kwanza. Baada ya hilo sisi tulio hai, tuliosalia, tutanyakuliwa pamoja nao katika mawingu ili kumlaki Bwana hewani, hivyo tutakuwa pamoja na Bwana milele.",
     "he": "כי הוא האדון ירד מן השמים בתרועה בקול שר המלאכים ובשופר אלהים ואז יקומו ראשונה המתים במשיח. אחרי כן אנחנו החיים הנשארים נלקח אתם יחדו בעננים לקראת האדון לרקיע ובכן נהיה תמיד עם האדון."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-trumpet-of-liberty-6.webp",
-   "cap": {
-    "en": "At the trumpet of God, all His children will be gathered home together.",
-    "fr": "Au son de la trompette de Dieu, tous ses enfants seront rassemblés à la maison.",
-    "tw": "Onyankopɔn totorobɛnto no hyɛn a, wɔbɛboaboa ne mma nyinaa ano akɔ fie.",
-    "de": "Wenn Gottes Posaune erklingt, werden alle seine Kinder zu Hause versammelt.",
-    "pt": "Ao som da trombeta de Deus, todos os seus filhos serão reunidos em casa.",
-    "ar": "عند بوق الله يُجمع كل أولاده معًا إلى البيت.",
-    "sw": "Kwa tarumbeta ya Mungu, watoto wake wote watakusanywa nyumbani pamoja.",
-    "he": "לקול שופר אלוהים ייאספו כל ילדיו הביתה יחד."
    }
   },
   {

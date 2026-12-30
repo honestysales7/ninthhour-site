@@ -83,17 +83,6 @@
     "ar": "كُونُوا مُتَمَثِّلِينَ بِي كَمَا أَنَا أَيْضًا بِٱلْمَسِيحِ.",
     "sw": "Igeni mfano wangu, kama ninavyouiga mfano wa Kristo.",
     "he": "לכו בעקבותי כאשר גם אני הלך בעקבות המשיח."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-lives-we-touch-1.webp",
-   "cap": {
-    "en": "A little boy follows close behind his father, step by step: someone is always following.",
-    "fr": "Un petit garçon suit son père de près, pas à pas : quelqu'un nous suit toujours.",
-    "tw": "Abarimaa ketewa di nʼagya akyi pɛɛ, anammɔn anammɔn: daa obi di yɛn akyi.",
-    "de": "Ein kleiner Junge folgt dicht hinter seinem Vater, Schritt für Schritt: Jemand folgt uns immer.",
-    "pt": "Um menininho segue bem atrás do pai, passo a passo: sempre há alguém seguindo.",
-    "ar": "صبي صغير يتبع أباه عن قرب خطوة خطوة: هناك دائمًا من يتبع.",
-    "sw": "Mvulana mdogo anafuata nyuma ya baba yake kwa karibu, hatua kwa hatua: daima kuna mtu anayefuata.",
-    "he": "ילד קטן הולך צמוד אחרי אביו, צעד אחר צעד: תמיד יש מי שהולך אחרינו."
    }
   },
   {
@@ -208,17 +197,6 @@
     "ar": "كَانَ أَنْدَرَاوُسُ أَخُو سِمْعَانَ بُطْرُسَ وَاحِدًا مِنَ ٱلِٱثْنَيْنِ ٱللَّذَيْنِ سَمِعَا يُوحَنَّا وَتَبِعَاهُ. هَذَا وَجَدَ أَوَّلًا أَخَاهُ سِمْعَانَ، فَقَالَ لَهُ: «قَدْ وَجَدْنَا مَسِيَّا» ٱلَّذِي تَفْسِيرُهُ: ٱلْمَسِيحُ. فَجَاءَ بِهِ إِلَى يَسُوعَ. فَنَظَرَ إِلَيْهِ يَسُوعُ وَقَالَ: «أَنْتَ سِمْعَانُ بْنُ يُونَا. أَنْتَ تُدْعَى صَفَا» ٱلَّذِي تَفْسِيرُهُ: بُطْرُسُ.",
     "sw": "Andrea nduguye Simoni Petro, alikuwa mmoja wa wale wawili waliosikia yale Yohana aliyokuwa amesema, naye ndiye alimfuata Yesu. Kitu cha kwanza Andrea alichofanya ni kumtafuta Simoni nduguye na kumwambia, Tumemwona Masiya” (yaani, Kristo). Naye akamleta kwa Yesu. Yesu akamwangalia na kusema, Wewe ni Simoni mwana wa Yohana. Utaitwa Kefa” (ambalo limetafsiriwa Petro).",
     "he": "ואחד מן השנים אשר שמעו מאת יוחנן והלכו אחריו הוא אנדרי אחי שמעון פטרוס. הוא פגש בראשונה את שמעון אחיו ויאמר אליו את המשיח מצאנו אשר תרגומו כריסטוס. ויוליכהו אל ישוע ויהי כהביט אליו ישוע ויאמר שמעון בן יונה לך יקרא כיפא אשר תרגומו פטרוס."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-lives-we-touch-3.webp",
-   "cap": {
-    "en": "Andrew leads his brother Simon to meet Jesus.",
-    "fr": "André conduit son frère Simon à la rencontre de Jésus.",
-    "tw": "Andrea de ne nua Simon rekɔhyia Yesu.",
-    "de": "Andreas führt seinen Bruder Simon zu Jesus.",
-    "pt": "André leva o irmão Simão para conhecer Jesus.",
-    "ar": "أندراوس يقود أخاه سمعان ليلتقي يسوع.",
-    "sw": "Andrea anamwongoza ndugu yake Simoni akutane na Yesu.",
-    "he": "אנדרי מוביל את אחיו שמעון לפגוש את ישוע."
    }
   },
   {
@@ -277,7 +255,7 @@
     "sw": "Lakini Ruthu akajibu, Usinisihi nikuache au niache kukufuata. Utakakokwenda nami nitakwenda, na wewe utakapoishi nitaishi. Watu wako watakuwa watu wangu, na Mungu wako atakuwa Mungu wangu.",
     "he": "ותאמר רות אל תפגעי בי לעזבך לשוב מאחריך כי אל אשר תלכי אלך ובאשר תליני אלין עמך עמי ואלהיך אלהי."
    },
-   "pic": "https://ninthhour.org/messages/img/the-lives-we-touch-4.webp",
+   "pic": "https://ninthhour.org/messages/img/the-lives-we-touch-4-p.webp",
    "cap": {
     "en": "Ruth walks beside Naomi towards Bethlehem, while Orpah turns back home.",
     "fr": "Ruth marche aux côtés de Naomi vers Bethléhem, tandis qu'Orpa retourne chez elle.",
@@ -344,17 +322,6 @@
     "ar": "وَلَمَّا جَاءَ شَاوُلُ إِلَى أُورُشَلِيمَ حَاوَلَ أَنْ يَلْتَصِقَ بِٱلتَّلَامِيذِ، وَكَانَ ٱلْجَمِيعُ يَخَافُونَهُ غَيْرَ مُصَدِّقِينَ أَنَّهُ تِلْمِيذٌ. فَأَخَذَهُ بَرْنَابَا وَأَحْضَرَهُ إِلَى ٱلرُّسُلِ، وَحَدَّثَهُمْ كَيْفَ أَبْصَرَ ٱلرَّبَّ فِي ٱلطَّرِيقِ وَأَنَّهُ كَلَّمَهُ، وَكَيْفَ جَاهَرَ فِي دِمَشْقَ بِٱسْمِ يَسُوعَ.",
     "sw": "Sauli alipofika Yerusalemu akajaribu kujiunga na wanafunzi lakini wote walimwogopa, kwa maana hawakuamini kwamba kweli naye alikuwa mwanafunzi. Lakini Barnaba akamchukua, akampeleka kwa wale mitume. Akawaeleza jinsi Sauli akiwa njiani alivyomwona Bwana, jinsi Bwana alivyosema naye na jinsi alivyohubiri kwa ujasiri kwa jina la Yesu huko Dameski.",
     "he": "ויהי כבוא שאול ירושלימה ויבקש להלות אל התלמידים וייראו כלם מפניו ולא האמינו כי תלמיד הוא. ויקח אתו בר נבא ויביאהו אל השליחים ויספר להם את אשר ראה בדרך את האדון וכי הוא דבר אליו ואיך בדמשק השמיע בבטחון את שם ישוע."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-lives-we-touch-5.webp",
-   "cap": {
-    "en": "Barnabas brings the newly converted Saul to meet the wary apostles.",
-    "fr": "Barnabas amène Saul, nouvellement converti, auprès des apôtres méfiants.",
-    "tw": "Barnaba de Saulo a wasakyera foforɔ no brɛ asomafoɔ a wɔsuro no.",
-    "de": "Barnabas bringt den gerade bekehrten Saulus zu den misstrauischen Aposteln.",
-    "pt": "Barnabé leva Saulo, recém-convertido, para conhecer os apóstolos desconfiados.",
-    "ar": "برنابا يأتي بشاول المهتدي حديثًا إلى الرسل الحذرين.",
-    "sw": "Barnaba anamleta Sauli, aliyeokoka hivi karibuni, kwa mitume wenye wasiwasi.",
-    "he": "בר־נבא מביא את שאול, שזה עתה בא לאמונה, אל השליחים החוששים."
    }
   },
   {
@@ -412,17 +379,6 @@
     "ar": "إِذْ أَتَذَكَّرُ ٱلْإِيمَانَ ٱلْعَدِيمَ ٱلرِّيَاءِ ٱلَّذِي فِيكَ، ٱلَّذِي سَكَنَ أَوَّلًا فِي جَدَّتِكَ لَوْئِيسَ وَأُمِّكَ أَفْنِيكِي، وَلَكِنِّي مُوقِنٌ أَنَّهُ فِيكَ أَيْضًا.",
     "sw": "Nimekuwa nikiikumbuka imani yako ya kweli, waliokuwa nayo bibi yako Loisi na mama yako Eunike na ambayo mimi ninasadiki sasa wewe pia unayo.",
     "he": "כי באתי לזכר את אמונתך בלתי צבועה ששכנה כבר בלואיס זקנתך ובאבניקה אמך ומבטח אני כי תשכן גם בך."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-lives-we-touch-6.webp",
-   "cap": {
-    "en": "Grandmother Lois reads the Scriptures to young Timothy while his mother Eunice looks on.",
-    "fr": "Grand-mère Loïs lit les Écritures au jeune Timothée sous le regard de sa mère Eunice.",
-    "tw": "Nanabaa Lois kenkan Twerɛsɛm no kyerɛ Timoteo ketewa berɛ a ne maame Eunike rehwɛ.",
-    "de": "Großmutter Lois liest dem kleinen Timotheus aus der Schrift vor, während seine Mutter Eunike zusieht.",
-    "pt": "A avó Loide lê as Escrituras para o pequeno Timóteo enquanto a mãe, Eunice, observa.",
-    "ar": "الجدة لوئيس تقرأ الكتب المقدسة لتيموثاوس الصغير وأمه أفنيكي تنظر.",
-    "sw": "Bibi Loisi anamsomea Timotheo mdogo Maandiko huku mama yake Eunike akitazama.",
-    "he": "סבתא לואיס קוראת את הכתובים לטימותיוס הקטן, ואמו אבניקה מביטה."
    }
   },
   {
@@ -480,17 +436,6 @@
     "ar": "وَلْنُلَاحِظْ بَعْضُنَا بَعْضًا لِلتَّحْرِيضِ عَلَى ٱلْمَحَبَّةِ وَٱلْأَعْمَالِ ٱلْحَسَنَةِ، غَيْرَ تَارِكِينَ ٱجْتِمَاعَنَا كَمَا لِقَوْمٍ عَادَةٌ، بَلْ وَاعِظِينَ بَعْضُنَا بَعْضًا، وَبِٱلْأَكْثَرِ عَلَى قَدْرِ مَا تَرَوْنَ ٱلْيَوْمَ يَقْرُبُ،",
     "sw": "Tuangaliane na kuhimizana sisi kwa sisi katika upendo na katika kutenda mema. Wala tusiache kukutana pamoja, kama wengine walivyo na desturi, bali tuhimizane sisi kwa sisi kadiri tuonavyo Siku ile inakaribia.",
     "he": "ונתבוננה זה על זה לעורר אתנו לאהבה ולמעשים טובים. ואל נעזב את כנאיתנו כמנהג קצת אנשים כי אם נוכיח איש את אחיו וביותר בראתכם כי קרוב היום."
-   },
-   "pic": "https://ninthhour.org/messages/img/the-lives-we-touch-7.webp",
-   "cap": {
-    "en": "One after another, people follow a path that leads towards the light.",
-    "fr": "L'un après l'autre, chacun suit un chemin qui mène vers la lumière.",
-    "tw": "Mmaako mmaako, nnipa di ɛkwan bi a ɛkɔ hann mu akyi.",
-    "de": "Einer nach dem anderen folgt einem Weg, der zum Licht führt.",
-    "pt": "Um após o outro, as pessoas seguem um caminho que leva à luz.",
-    "ar": "واحدًا بعد آخر يتبع الناس طريقًا يقود نحو النور.",
-    "sw": "Mmoja baada ya mwingine, watu wanafuata njia inayoelekea nuruni.",
-    "he": "זה אחר זה הולכים אנשים בדרך שמובילה אל האור."
    }
   }
  ],

@@ -83,17 +83,6 @@
     "ar": "أَلَسْتُمْ تَعْلَمُونَ أَنَّ ٱلَّذِينَ يَرْكُضُونَ فِي ٱلْمَيْدَانِ جَمِيعُهُمْ يَرْكُضُونَ، وَلَكِنَّ وَاحِدًا يَأْخُذُ ٱلْجَعَالَةَ؟ هَكَذَا ٱرْكُضُوا لِكَيْ تَنَالُوا.",
     "sw": "Je, hamjui kwamba katika mashindano ya mbio wote wanaoshindana hukimbia, lakini ni mmoja wao tu apewaye tuzo? Kwa hiyo kimbieni katika mashindano kwa jinsi ambavyo mtapata tuzo.",
     "he": "הלא ידעתם כי רצי המרוצה באסטדין רצים כלם ורק אחד מהם ישיג את שכר הנצוח ככה רוצו למען תשיגהו."
-   },
-   "pic": "https://ninthhour.org/messages/img/pressing-on-towards-the-goal-1.webp",
-   "cap": {
-    "en": "A child keeps running while her father calls from the finish: \"Keep going!\"",
-    "fr": "Une enfant continue de courir pendant que son père l'appelle depuis l'arrivée : « Continue ! »",
-    "tw": "Abɔfra kɔ so tu mmirika berɛ a nʼagya firi awieeɛ hɔ teateaam sɛ: “Kɔ so!”",
-    "de": "Ein Kind läuft weiter, während sein Vater vom Ziel her ruft: „Weiter!“",
-    "pt": "Uma criança continua correndo enquanto o pai grita da chegada: “Continue!”",
-    "ar": "طفلة تواصل الركض وأبوها ينادي من خط النهاية: «واصلي!»",
-    "sw": "Mtoto anaendelea kukimbia huku baba yake akiita kutoka mwisho: “Endelea!”",
-    "he": "ילדה ממשיכה לרוץ ואביה קורא מקו הסיום: “תמשיכי!”"
    }
   },
   {
@@ -266,7 +255,7 @@
     "sw": "Kwa sababu hii, kwa kuwa tumezungukwa na wingu kubwa namna hii la mashahidi, basi na tuweke kando kila kitu kinachotuzuia na ile dhambi inayotuzinga kwa urahisi, nasi tupige mbio kwa saburi katika yale mashindano yaliyowekwa kwa ajili yetu. Basi na tumtazame sana Yesu mwanzilishi na mkamilishaji wa imani yetu, yeye ambaye kwa ajili ya furaha iliyowekwa mbele yake alistahimili msalaba, bila kujali aibu ya huo msalaba, naye ameketi mkono wa kuume wa kiti cha enzi cha Mungu.",
     "he": "לכן גם אנחנו אשר ענן עדים רב כזה סבב אתנו נשליכה ממנו כל טרח והחטא המקיף עלינו ונרוצה בתוחלת את המרוצה הערוכה לפנינו. ונביטה אל ישוע ראש האמונה ומשלימה אשר בעד השמחה השמורה לו סבל את הצלב ויבז החרפה וישב לימין כסא האלהים."
    },
-   "pic": "https://ninthhour.org/messages/img/pressing-on-towards-the-goal-4.webp",
+   "pic": "https://ninthhour.org/messages/img/pressing-on-towards-the-goal-4-p.webp",
    "cap": {
     "en": "Travellers walk lightly towards the sunrise, their eyes on the road ahead.",
     "fr": "Des voyageurs avancent d'un pas léger vers le lever du soleil, les yeux fixés sur le chemin.",
@@ -333,17 +322,6 @@
     "ar": "اِحْسِبُوهُ كُلَّ فَرَحٍ يَا إِخْوَتِي حِينَمَا تَقَعُونَ فِي تَجَارِبَ مُتَنَوِّعَةٍ، عَالِمِينَ أَنَّ ٱمْتِحَانَ إِيمَانِكُمْ يُنْشِئُ صَبْرًا. وَأَمَّا ٱلصَّبْرُ فَلْيَكُنْ لَهُ عَمَلٌ تَامٌّ، لِكَيْ تَكُونُوا تَامِّينَ وَكَامِلِينَ غَيْرَ نَاقِصِينَ فِي شَيْءٍ.",
     "sw": "Ndugu zangu, hesabuni kuwa ni furaha tupu mnapopatwa na majaribu mbalimbali, kwa sababu mnajua ya kuwa kujaribiwa kwa imani yenu huleta saburi. Saburi na iwe na kazi timilifu, ili mpate kuwa wakamilifu, mmekamilishwa, bila kupungukiwa na kitu chochote.",
     "he": "אך לשמחה חשבו לכם אחי כאשר תבאו בנסינות שונים. בדעתכם כי בחן אמונתכם מביא לידי סבלנות. והסבלנות שלמה תהיה בפעלה להיותכם שלמים ותמימים ולא תחסרו כל דבר."
-   },
-   "pic": "https://ninthhour.org/messages/img/pressing-on-towards-the-goal-5.webp",
-   "cap": {
-    "en": "Walking on through wind and rain: trials teach us to persevere.",
-    "fr": "Avancer malgré le vent et la pluie : les épreuves nous apprennent la persévérance.",
-    "tw": "Yɛnante mframa ne osuo mu: sɔhwɛ kyerɛ yɛn boasetɔ.",
-    "de": "Weiter durch Wind und Regen: Prüfungen lehren uns durchzuhalten.",
-    "pt": "Seguindo em meio a vento e chuva: as provações nos ensinam a perseverar.",
-    "ar": "نواصل السير وسط الريح والمطر: التجارب تعلمنا أن نثبت.",
-    "sw": "Kuendelea kutembea katika upepo na mvua: majaribu hutufundisha kuvumilia.",
-    "he": "ממשיכים ללכת ברוח ובגשם: הניסיונות מלמדים אותנו להתמיד."
    }
   },
   {
@@ -401,17 +379,6 @@
     "ar": "لِأَنَّ كُلَّ مَنْ يَتَنَاوَلُ ٱللَّبَنَ هُوَ عَدِيمُ ٱلْخِبْرَةِ فِي كَلَامِ ٱلْبِرِّ لِأَنَّهُ طِفْلٌ، وَأَمَّا ٱلطَّعَامُ ٱلْقَوِيُّ فَلِلْبَالِغِينَ، ٱلَّذِينَ بِسَبَبِ ٱلتَّمَرُّنِ قَدْ صَارَتْ لَهُمُ ٱلْحَوَاسُّ مُدَرَّبَةً عَلَى ٱلتَّمْيِيزِ بَيْنَ ٱلْخَيْرِ وَٱلشَّرِّ.",
     "sw": "Kwa maana yeyote aishiye kwa kunywa maziwa bado yeye ni mtoto mchanga, hana ujuzi katika mafundisho kuhusu neno la haki. Lakini chakula kigumu ni kwa ajili ya watu wazima, ambao kwa kujizoeza wamejifunza kupambanua kati ya mema na mabaya.",
     "he": "כי כל אשר מאכלו חלב איננו מבין בדבר צדק כי עודנו עולל. אך לשלמים המאכל הבריא אשר על פי ההרגל יש להם חושים מנסים להבדיל בין טוב לרע."
-   },
-   "pic": "https://ninthhour.org/messages/img/pressing-on-towards-the-goal-6.webp",
-   "cap": {
-    "en": "Morning by morning, God's Word trains us and makes us strong.",
-    "fr": "Matin après matin, la Parole de Dieu nous exerce et nous fortifie.",
-    "tw": "Anɔpa biara Onyankopɔn Asɛm tete yɛn na ɛma yɛn ahoɔden.",
-    "de": "Morgen für Morgen schult uns Gottes Wort und macht uns stark.",
-    "pt": "Manhã após manhã, a Palavra de Deus nos treina e nos torna fortes.",
-    "ar": "صباحًا بعد صباح تدربنا كلمة الله وتقوينا.",
-    "sw": "Asubuhi baada ya asubuhi, Neno la Mungu hutuzoeza na kutufanya imara.",
-    "he": "בוקר אחר בוקר מאמן אותנו דבר אלוהים ועושה אותנו חזקים."
    }
   },
   {
@@ -469,17 +436,6 @@
     "ar": "أَيُّهَا ٱلْأَحِبَّاءُ، ٱلْآنَ نَحْنُ أَوْلَادُ ٱللهِ، وَلَمْ يُظْهَرْ بَعْدُ مَاذَا سَنَكُونُ. وَلَكِنْ نَعْلَمُ أَنَّهُ إِذَا أُظْهِرَ نَكُونُ مِثْلَهُ، لِأَنَّنَا سَنَرَاهُ كَمَا هُوَ. وَكُلُّ مَنْ عِنْدَهُ هَذَا ٱلرَّجَاءُ بِهِ، يُطَهِّرُ نَفْسَهُ كَمَا هُوَ طَاهِرٌ.",
     "sw": "Wapendwa, sasa tu wana wa Mungu, lakini bado haijadhihirika tutakavyokuwa, lakini twajua ya kwamba yeye atakapodhihirishwa, tutafanana naye, kwa maana tutamwona kama alivyo. Kila mmoja mwenye matumaini haya ndani yake hujitakasa, kama vile yeye alivyo mtakatifu.",
     "he": "אהובי עתה בנים לאלהים אנחנו ועוד לא נגלה מה נהיה אך ידענו כי בהגלותו נדמה לו כי נראהו כאשר הוא. וכל אשר לו תקוה כזאת יטהר את עצמו כאשר טהור גם הוא."
-   },
-   "pic": "https://ninthhour.org/messages/img/pressing-on-towards-the-goal-7.webp",
-   "cap": {
-    "en": "One day the race will be over, and we will be like Him.",
-    "fr": "Un jour, la course sera finie, et nous serons semblables à lui.",
-    "tw": "Da bi mmirikatuo no bɛba awieeɛ, na yɛbɛyɛ sɛ ɔno.",
-    "de": "Eines Tages ist das Rennen vorbei, und wir werden sein wie er.",
-    "pt": "Um dia a corrida terá acabado, e seremos como ele.",
-    "ar": "يومًا ما ينتهي السباق، ونكون مثله.",
-    "sw": "Siku moja mbio zitakwisha, nasi tutafanana naye.",
-    "he": "יום אחד המרוץ ייגמר, ונהיה דומים לו."
    }
   },
   {

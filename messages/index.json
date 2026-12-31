@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "standing-on-the-lords-side",
+   "date": "2026-12-31",
+   "cats": [
+    "faith",
+    "holiness",
+    "bible-lives"
+   ],
+   "title": {
+    "en": "Standing on the Lord's Side",
+    "fr": "Du côté du Seigneur",
+    "tw": "Awurade Afa",
+    "de": "Auf der Seite des Herrn",
+    "pt": "Do lado do Senhor",
+    "ar": "في صفّ الرب",
+    "sw": "Upande wa Bwana",
+    "he": "לצד האדון"
+   },
+   "summary": {
+    "en": "Joshua, Moses and Elijah each called God's people to choose whose side they were on, and Jesus asks the same question today. Discover from a fire in a courtyard, a breakfast on a lakeshore and a man who came out of hiding how to stand with the Lord, and how He restores those who have failed Him.",
+    "fr": "Josué, Moïse et Élie ont chacun appelé le peuple de Dieu à choisir son camp, et Jésus pose la même question aujourd'hui. Découvrez, à travers un feu dans une cour, un repas au bord d'un lac et un homme sorti de l'ombre, comment se tenir du côté du Seigneur, et comment il relève ceux qui ont failli.",
+    "tw": "Yosua, Mose ne Elia nyinaa frɛɛ Onyankopɔn nkurɔfoɔ sɛ wɔmpaw afa a wɔwɔ so, na Yesu bisa saa asɛmmisa korɔ no ara ɛnnɛ. Fa ogya bi a ɛwɔ adihyia mu, anɔpa aduane bi a wɔdiiɛ wɔ ɔtadeɛ ano, ne ɔbarima bi a ɔfirii ahintabea pueeɛ so hunu sɛdeɛ wobɛgyina Awurade afa, ne sɛdeɛ ɔma wɔn a wɔadi nkoguo no sɔre bio.",
+    "de": "Josua, Mose und Elia riefen Gottes Volk jeweils dazu auf, sich zu entscheiden, auf wessen Seite es steht, und Jesus stellt heute dieselbe Frage. Entdecke an einem Feuer in einem Hof, einem Frühstück am Seeufer und einem Mann, der aus der Verborgenheit trat, wie du auf der Seite des Herrn stehen kannst und wie er die wieder aufrichtet, die versagt haben.",
+    "pt": "Josué, Moisés e Elias chamaram o povo de Deus a escolher de que lado estava, e Jesus faz a mesma pergunta hoje. Descubra, por meio de uma fogueira num pátio, de um café da manhã à beira de um lago e de um homem que saiu do esconderijo, como ficar do lado do Senhor e como ele restaura aqueles que falharam.",
+    "ar": "دعا يشوع وموسى وإيليا شعب الله، كلٌّ في زمانه، إلى أن يختاروا في أي صفّ يقفون، ويسوع يطرح السؤال نفسه اليوم. اكتشف، من خلال نار في ساحة دار، وفطور على شاطئ بحيرة، ورجل خرج من الخفاء، كيف تقف في صفّ الرب، وكيف يُقيم من جديد الذين سقطوا.",
+    "sw": "Yoshua, Musa na Eliya kila mmoja aliwaita watu wa Mungu wachague upande wao, na Yesu anauliza swali hilo hilo leo. Gundua, kupitia moto uani, kifungua kinywa ufuoni mwa ziwa na mtu aliyetoka mafichoni, jinsi ya kusimama upande wa Bwana, na jinsi anavyowainua tena wale walioanguka.",
+    "he": "יהושע, משה ואליהו קראו כל אחד לעם אלוהים לבחור לצד מי הם עומדים, וישוע שואל את אותה שאלה היום. גלו, דרך אש בחצר, ארוחת בוקר על שפת אגם ואיש שיצא מן הסתר, איך לעמוד לצד האדון, ואיך הוא מקים מחדש את מי שנכשלו."
+   },
+   "cover": "https://ninthhour.org/messages/img/standing-on-the-lords-side-cover.webp",
+   "minutes": 8
+  },
+  {
    "id": "lift-up-your-eyes-to-the-harvest",
    "date": "2026-12-30",
    "cats": [

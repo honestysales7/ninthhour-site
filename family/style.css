@@ -1,0 +1,16 @@
+body{margin:0;background:#0B1026;color:#FFFDF8;font:23px/1.6 Georgia,'Times New Roman',serif}
+main{max-width:680px;margin:0 auto;padding:18px 16px 72px}a{color:#F5C451}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:#F4EFE6;text-decoration:none;font-weight:600}.brand img{width:34px;border-radius:9px}
+.exit{color:#FF9E8A;font:800 20px/1.4 system-ui,sans-serif}
+.pic{width:100%;height:auto;border-radius:18px;margin-top:18px;display:block}.kid{max-width:460px;margin:28px auto 0}
+.kidtext,figcaption{text-align:center;font:600 24px/1.45 system-ui,sans-serif;margin:12px auto 0;max-width:520px}figure{margin:0}
+.kick{color:#FFE3A3;font:800 19px/1.4 system-ui,sans-serif;margin:22px 0 0}
+h1{font-size:36px;line-height:1.25;margin:6px 0 18px}h2{font-size:28px;line-height:1.3;margin:36px 0 4px}
+.lead{font-style:italic;color:#EDE6F5}.note{color:#C9C3D9;font-size:19px}.num{color:#F5C451;font-size:16px}.ref{color:#F5C451;font-weight:700}
+.box{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);border-radius:16px;padding:16px;margin:18px 0}
+.box p{margin:0 0 10px}.box p:last-child{margin-bottom:0}.box .kick{margin:0 0 6px}.box ul,.box ol{margin:0;padding-inline-start:26px}.box li{margin:4px 0}
+.line.ans{color:#F5C451}audio{width:100%;margin:10px 0}
+.btn,.get div a{display:inline-block;background:#F5C451;color:#2A1A00;text-decoration:none;border-radius:999px;padding:11px 18px;font:600 20px/1.6 system-ui,sans-serif}
+.get{margin-top:34px;font:600 20px/1.6 system-ui,sans-serif}.get div{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.langs{margin-top:26px;font:20px/2.2 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:0 14px}[dir=rtl] em,[dir=rtl] .lead{font-style:normal}

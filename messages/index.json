@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "the-battle-already-won",
+   "date": "2027-01-01",
+   "cats": [
+    "trials",
+    "salvation",
+    "coming"
+   ],
+   "title": {
+    "en": "The Battle Already Won",
+    "fr": "La bataille déjà gagnée",
+    "tw": "Ɔko a Wɔadi So Nkonim Dada",
+    "de": "Der Sieg ist schon errungen",
+    "pt": "A batalha já vencida",
+    "ar": "معركة حُسمت بالفعل",
+    "sw": "Vita Vilivyokwisha Kushindwa",
+    "he": "המערכה שכבר הוכרעה"
+   },
+   "summary": {
+    "en": "From a garden to a desert to a hill outside Jerusalem, the Bible tells of a real conflict between God and the enemy of our souls, and it tells us how that conflict ends. Discover the first promise God ever gave, why the enemy is always on a leash, and how you can stand in the victory Jesus has already won.",
+    "fr": "D'un jardin à un désert, puis à une colline près de Jérusalem, la Bible raconte un vrai combat entre Dieu et l'ennemi de nos âmes, et elle nous dit comment ce combat se termine. Découvrez la toute première promesse de Dieu, pourquoi l'ennemi est toujours tenu en laisse, et comment vous pouvez vous tenir dans la victoire que Jésus a déjà remportée.",
+    "tw": "Ɛfiri turo bi mu kɔsi ɛserɛ so, na ɛkɔsi bepɔ ketewa bi a ɛwɔ Yerusalem akyi, Bible no ka ɔko ankasa bi a ɛda Onyankopɔn ne yɛn kra tamfoɔ ntam ho asɛm, na ɛka sɛdeɛ saa ɔko no bɛba nʼawieeɛ. Hunu bɔhyɛ a ɛdi kan koraa a Onyankopɔn hyɛeɛ, deɛ enti a ɔtamfoɔ no da hama mu daa, ne sɛdeɛ wobɛtumi agyina nkonimdie a Yesu adi dada no mu.",
+    "de": "Von einem Garten über eine Wüste bis zu einem Hügel vor Jerusalem erzählt die Bibel von einem echten Kampf zwischen Gott und dem Feind unserer Seelen, und sie sagt uns, wie dieser Kampf ausgeht. Entdecke die allererste Verheißung Gottes, warum der Feind immer an der Leine liegt und wie du in dem Sieg stehen kannst, den Jesus schon errungen hat.",
+    "pt": "De um jardim a um deserto e a uma colina perto de Jerusalém, a Bíblia conta uma batalha real entre Deus e o inimigo das nossas almas, e nos diz como essa batalha termina. Descubra a primeira promessa que Deus fez, por que o inimigo está sempre na coleira e como você pode permanecer na vitória que Jesus já conquistou.",
+    "ar": "من جنّة إلى برّية، ثم إلى تلّة خارج أورشليم، يروي الكتاب المقدس قصة صراع حقيقي بين الله وعدوّ نفوسنا، ويخبرنا كيف ينتهي هذا الصراع. اكتشف أول وعد أعطاه الله، ولماذا يبقى العدو دائمًا مقيّدًا، وكيف يمكنك أن تثبت في النصرة التي نالها يسوع بالفعل.",
+    "sw": "Kutoka bustanini hadi jangwani na hadi kilima kimoja nje ya Yerusalemu, Biblia inasimulia vita halisi kati ya Mungu na adui wa roho zetu, na inatuambia jinsi vita hivyo vitakavyoisha. Gundua ahadi ya kwanza kabisa ambayo Mungu alitoa, kwa nini adui amefungwa kamba daima, na jinsi unavyoweza kusimama katika ushindi ambao Yesu ameshaupata.",
+    "he": "מגן אל מדבר, ומשם אל גבעה מחוץ לירושלים, הכתובים מספרים על מאבק אמיתי בין אלוהים לבין אויב נפשותינו, והם גם אומרים לנו איך המאבק הזה נגמר. גלו את ההבטחה הראשונה שאלוהים נתן, למה האויב תמיד קשור ברצועה, ואיך אתם יכולים לעמוד בניצחון שישוע כבר השיג."
+   },
+   "cover": "https://ninthhour.org/messages/img/the-battle-already-won-cover.webp",
+   "minutes": 8
+  },
+  {
    "id": "standing-on-the-lords-side",
    "date": "2026-12-31",
    "cats": [

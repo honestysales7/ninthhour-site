@@ -226,8 +226,15 @@ function watchTestimonies() {
 // ---------- Reports ----------
 function watchReports() {
   unsub.push(onSnapshot(collection(db, 'reports'), (s) => {
-    $('reps').innerHTML = s.docs.map((d) => { const r = d.data(); if (r.prayerId) return `<div class="card urgent"><p>Prayer in the circle <b>${esc(r.circleName)}</b> reported · <span class="meta">${when(r.at)}</span></p><p style="white-space:pre-wrap">${esc(r.text)}</p><p class="meta">Written by ${esc(r.writerName || 'someone with no name')} · account ${esc(r.writer)}<br>Circle ${esc(r.circleId)} · prayer ${esc(r.prayerId)}</p><p class="meta">If someone is in danger, call 999 or their local emergency number first. Keep this report until the prayer has been dealt with: dismissing it deletes our only copy.</p><button class="ghost" data-id="${d.id}">Dismiss</button></div>`; return `<div class="card urgent"><p>Testimony <b>${esc(r.testimonyId)}</b> reported · <span class="meta">${when(r.at)}</span></p><p class="meta">${esc(r.reason)}</p><button class="ghost" data-id="${d.id}">Dismiss</button></div>`; }).join('') || '<p class="meta">No reports.</p>';
-    $('reps').querySelectorAll('button').forEach((b) => b.onclick = () => deleteDoc(doc(db, 'reports', b.dataset.id)));
+    $('reps').innerHTML = s.docs.map((d) => { const r = d.data(); if (r.prayerId) return `<div class="card urgent"><p>Prayer in the circle <b>${esc(r.circleName)}</b> reported · <span class="meta">${when(r.at)}</span></p><p style="white-space:pre-wrap">${esc(r.text)}</p><p class="meta">Written by ${esc(r.writerName || 'someone with no name')} · account ${esc(r.writer)}<br>Circle ${esc(r.circleId)} · prayer ${esc(r.prayerId)}</p><p class="meta">If someone is in danger, call 999 or their local emergency number first. Keep this report until the prayer has been dealt with: dismissing it deletes our only copy.</p><button data-del="${esc(r.circleId)}/${esc(r.prayerId)}">Delete this prayer from the circle</button> <button class="ghost" data-id="${d.id}">Dismiss</button></div>`; return `<div class="card urgent"><p>Testimony <b>${esc(r.testimonyId)}</b> reported · <span class="meta">${when(r.at)}</span></p><p class="meta">${esc(r.reason)}</p><button class="ghost" data-id="${d.id}">Dismiss</button></div>`; }).join('') || '<p class="meta">No reports.</p>';
+    $('reps').querySelectorAll('button[data-id]').forEach((b) => b.onclick = () => deleteDoc(doc(db, 'reports', b.dataset.id)));
+    $('reps').querySelectorAll('button[data-del]').forEach((b) => b.onclick = async () => {
+      if (!confirm('Delete this prayer for everyone in the circle? This cannot be undone. The report stays here until you dismiss it.')) return;
+      const [c, p] = b.dataset.del.split('/');
+      b.disabled = true;
+      try { await deleteDoc(doc(db, 'circles', c, 'prayers', p)); b.textContent = '✓ Deleted from the circle'; }
+      catch { b.disabled = false; alert('It could not be deleted. Check your internet and try again.'); }
+    });
   }));
 }
 

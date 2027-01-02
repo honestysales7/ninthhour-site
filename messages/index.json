@@ -2,6 +2,37 @@
  "about": "Ninth Hour messages: Bible teachings written for Ninth Hour. © Honesty Sales Ltd.",
  "items": [
   {
+   "id": "laying-down-the-heavy-load",
+   "date": "2027-01-02",
+   "cats": [
+    "trials",
+    "prayer",
+    "faith"
+   ],
+   "title": {
+    "en": "Laying Down the Heavy Load",
+    "fr": "Déposer le lourd fardeau",
+    "tw": "Fa Adesoa Duru no To Hɔ",
+    "de": "Die schwere Last ablegen",
+    "pt": "Deixando o fardo pesado",
+    "ar": "وضع الحمل الثقيل",
+    "sw": "Kuutua Mzigo Mzito",
+    "he": "להניח את המשא הכבד"
+   },
+   "summary": {
+    "en": "Pressure builds in all of us, and even the prophet Elijah once sat under a tree and told God he had had enough. Discover how the Lord answered him, what Hannah did with her burden, and the invitation Jesus gives to everyone who is weary.",
+    "fr": "La pression s'accumule en chacun de nous, et même le prophète Élie s'est un jour assis sous un arbre pour dire à Dieu : c'est assez. Découvrez comment le Seigneur lui a répondu, ce qu'Anne a fait de son fardeau, et l'invitation que Jésus adresse à tous ceux qui sont fatigués.",
+    "tw": "Nhyɛsoɔ boa ano wɔ yɛn nyinaa mu, na mpo odiyifoɔ Elia tenaa dua bi ase da bi ka kyerɛɛ Onyankopɔn sɛ ɛdɔɔ no so. Hunu sɛdeɛ Awurade buaa no, deɛ Hana de nʼadesoa yɛeɛ, ne frɛ a Yesu frɛ obiara a wabrɛ no.",
+    "de": "Druck staut sich in uns allen an, und sogar der Prophet Elia saß einmal unter einem Strauch und sagte Gott, dass es genug sei. Entdecke, wie der Herr ihm antwortete, was Hanna mit ihrer Last tat und welche Einladung Jesus allen gibt, die müde sind.",
+    "pt": "A pressão se acumula em todos nós, e até o profeta Elias um dia se sentou debaixo de uma árvore e disse a Deus que já bastava. Descubra como o Senhor lhe respondeu, o que Ana fez com o seu fardo e o convite que Jesus faz a todos os que estão cansados.",
+    "ar": "يتراكم الضغط في داخلنا جميعًا، وحتى النبي إيليا جلس يومًا تحت شجرة وقال لله إنه قد اكتفى. اكتشف كيف أجابه الرب، وماذا فعلت حنّة بحملها، والدعوة التي يقدّمها يسوع لكل متعب.",
+    "sw": "Shinikizo hujilimbikiza ndani yetu sote, na hata nabii Eliya aliwahi kukaa chini ya mti na kumwambia Mungu kwamba yatosha. Gundua jinsi Bwana alivyomjibu, kile Hana alichofanya na mzigo wake, na mwaliko ambao Yesu anautoa kwa kila aliyechoka.",
+    "he": "לחץ מצטבר בכולנו, ואפילו הנביא אליהו ישב פעם תחת עץ ואמר לאלוהים שדי לו. גלו כיצד ענה לו האדון, מה עשתה חנה במשאה, ואת ההזמנה שישוע מושיט לכל מי שעייף."
+   },
+   "cover": "https://ninthhour.org/messages/img/laying-down-the-heavy-load-cover.webp",
+   "minutes": 8
+  },
+  {
    "id": "the-battle-already-won",
    "date": "2027-01-01",
    "cats": [

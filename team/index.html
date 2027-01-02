@@ -51,6 +51,7 @@
       <button data-tab="co">🤝 Counsel</button>
       <button data-tab="ts">✨ Testimonies</button>
       <button data-tab="rep">🚩 Reports</button>
+      <button data-tab="ch" id="chtab" class="hide">⛪ Churches</button>
       <button data-tab="team" id="teamtab" class="hide">👥 Team</button>
     </div>
 
@@ -70,6 +71,13 @@
 
     <section id="ts" class="hide"><p class="meta">Testimonies appear in the app only after you approve them.</p><div id="tss"></div></section>
     <section id="rep" class="hide"><div id="reps"></div></section>
+    <section id="ch" class="hide">
+      <div class="card"><h3>Open a church page</h3><p class="meta">Speak to the pastor first. The pastor and the second leader each need an account in the Ninth Hour app before you add them. Then give the code to the pastor: members type it in the app, and a leader lets them in. You cannot read a church's messages.</p>
+        <input id="chname" maxlength="80" placeholder="Church name"><br><br><input id="chplace" maxlength="60" placeholder="Town"><br><br>
+        <input id="chpastor" type="email" placeholder="Pastor's email"><br><br><input id="chsecond" type="email" placeholder="Second leader's email">
+        <button id="chadd">Open the page</button><p id="chmsg" class="meta"></p></div>
+      <div id="chs"></div>
+    </section>
     <section id="team" class="hide">
       <div class="card"><h3>Add a team member</h3><p class="meta">They first create an account here (or in the app) with their email, then you add them.</p>
         <div class="row"><input id="addem" type="email" placeholder="their email" style="max-width:320px">
@@ -83,7 +91,7 @@
 <script type="module">
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js';
 import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword, sendPasswordResetEmail, sendEmailVerification, signOut } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js';
-import { getFirestore, collection, query, where, onSnapshot, doc, getDoc, getDocs, setDoc, deleteDoc, updateDoc, addDoc, serverTimestamp, increment, Timestamp } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
+import { getFirestore, collection, query, where, onSnapshot, doc, getDoc, getDocs, setDoc, deleteDoc, updateDoc, addDoc, serverTimestamp, increment, Timestamp, writeBatch, arrayUnion } from 'https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js';
 
 // Same public config as the app (src/constants/firebase.ts). Security comes from firestore.rules.
 const CONFIG = { apiKey: 'AIzaSyAV3781JtlMFNzjqPgqimLLfvadBudYWdM', authDomain: 'ninth-hour-b8507.firebaseapp.com', projectId: 'ninth-hour-b8507', storageBucket: 'ninth-hour-b8507.firebasestorage.app', messagingSenderId: '830925813492', appId: '1:830925813492:web:46dee0b94a3c2d88b2d0a1',};
@@ -102,7 +110,7 @@ let me = null, myName = '', isAdmin = false, unsub = [];
 
 document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => {
   document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
-  ['req', 'co', 'ts', 'rep', 'team'].forEach((s) => show(s, s === b.dataset.tab));
+  ['req', 'co', 'ts', 'rep', 'ch', 'team'].forEach((s) => show(s, s === b.dataset.tab));
 });
 $('signin').onclick = () => signInWithEmailAndPassword(auth, $('em').value.trim(), $('pw').value).catch((e) => $('loginmsg').textContent = 'Could not sign in: ' + e.code);
 $('signup').onclick = async () => { try { const c = await createUserWithEmailAndPassword(auth, $('em').value.trim(), $('pw').value); await setDoc(doc(db, 'users', c.user.uid), { name: c.user.email.split('@')[0], email: c.user.email.toLowerCase(), lang: 'en', createdAt: serverTimestamp() }); await sendEmailVerification(c.user); } catch (e) { $('loginmsg').textContent = 'Could not create: ' + e.code; } };
@@ -119,8 +127,8 @@ onAuthStateChanged(auth, async (u) => {
   let t = null; try { t = (await getDoc(doc(db, 'team', u.uid))).data(); } catch {}
   if (!owner && !t) { $('ntemail').textContent = u.email; show('verify', OWNERS.includes(u.email) && !u.emailVerified); return show('notteam'); }
   isAdmin = owner || t?.role === 'admin'; myName = t?.name || u.email.split('@')[0];
-  show('teamtab', isAdmin); show('app');
-  watchRequests(); watchCounsel(); watchTestimonies(); watchReports(); if (isAdmin) watchTeam();
+  show('teamtab', isAdmin); show('chtab', isAdmin); show('app');
+  watchRequests(); watchCounsel(); watchTestimonies(); watchReports(); if (isAdmin) { watchTeam(); watchChurches(); }
 });
 
 // ---------- Requests ----------
@@ -226,8 +234,14 @@ function watchTestimonies() {
 // ---------- Reports ----------
 function watchReports() {
   unsub.push(onSnapshot(collection(db, 'reports'), (s) => {
-    $('reps').innerHTML = s.docs.map((d) => { const r = d.data(); if (r.prayerId) return `<div class="card urgent"><p>Prayer in the circle <b>${esc(r.circleName)}</b> reported · <span class="meta">${when(r.at)}</span></p><p style="white-space:pre-wrap">${esc(r.text)}</p><p class="meta">Written by ${esc(r.writerName || 'someone with no name')} · account ${esc(r.writer)}<br>Circle ${esc(r.circleId)} · prayer ${esc(r.prayerId)}</p><p class="meta">If someone is in danger, call 999 or their local emergency number first. Keep this report until the prayer has been dealt with: dismissing it deletes our only copy.</p><button data-del="${esc(r.circleId)}/${esc(r.prayerId)}">Delete this prayer from the circle</button> <button class="ghost" data-id="${d.id}">Dismiss</button></div>`; return `<div class="card urgent"><p>Testimony <b>${esc(r.testimonyId)}</b> reported · <span class="meta">${when(r.at)}</span></p><p class="meta">${esc(r.reason)}</p><button class="ghost" data-id="${d.id}">Dismiss</button></div>`; }).join('') || '<p class="meta">No reports.</p>';
+    $('reps').innerHTML = s.docs.map((d) => { const r = d.data(); if (r.churchId) return `<div class="card urgent"><p>Words in the church <b>${esc(r.churchName)}</b> reported (${esc({ talk: 'church conversation', notices: 'notice', private: 'private message' }[r.part])}) · <span class="meta">${when(r.at)}</span></p><p style="white-space:pre-wrap">${esc(r.text)}</p><p class="meta">Written by ${esc(r.writerName || 'someone with no name')} · account ${esc(r.writer)}</p>${r.part === 'private' ? '<p class="meta">A private message: only the two people can read it there. If it is about a leader, speak to the other leader.</p>' : `<button class="bad" data-chdel="${esc(r.churchId)}/${esc(r.part)}/${esc(r.messageId)}">Delete it from the church</button>`}<button class="ghost" data-id="${d.id}">Dismiss this report</button></div>`; if (r.prayerId) return `<div class="card urgent"><p>Prayer in the circle <b>${esc(r.circleName)}</b> reported · <span class="meta">${when(r.at)}</span></p><p style="white-space:pre-wrap">${esc(r.text)}</p><p class="meta">Written by ${esc(r.writerName || 'someone with no name')} · account ${esc(r.writer)}<br>Circle ${esc(r.circleId)} · prayer ${esc(r.prayerId)}</p><p class="meta">If someone is in danger, call 999 or their local emergency number first. Keep this report until the prayer has been dealt with: dismissing it deletes our only copy.</p><button data-del="${esc(r.circleId)}/${esc(r.prayerId)}">Delete this prayer from the circle</button> <button class="ghost" data-id="${d.id}">Dismiss</button></div>`; return `<div class="card urgent"><p>Testimony <b>${esc(r.testimonyId)}</b> reported · <span class="meta">${when(r.at)}</span></p><p class="meta">${esc(r.reason)}</p><button class="ghost" data-id="${d.id}">Dismiss</button></div>`; }).join('') || '<p class="meta">No reports.</p>';
     $('reps').querySelectorAll('button[data-id]').forEach((b) => b.onclick = () => deleteDoc(doc(db, 'reports', b.dataset.id)));
+    $('reps').querySelectorAll('button[data-chdel]').forEach((b) => b.onclick = async () => {
+      if (!confirm('Delete these words for everyone in the church? This cannot be undone. The report stays here until you dismiss it.')) return;
+      b.disabled = true;
+      try { await deleteDoc(doc(db, 'churches', ...b.dataset.chdel.split('/'))); b.textContent = '✓ Deleted from the church'; }
+      catch { b.disabled = false; alert('It could not be deleted. Check your internet and try again.'); }
+    });
     $('reps').querySelectorAll('button[data-del]').forEach((b) => b.onclick = async () => {
       if (!confirm('Delete this prayer for everyone in the circle? This cannot be undone. The report stays here until you dismiss it.')) return;
       const [c, p] = b.dataset.del.split('/');
@@ -237,6 +251,43 @@ function watchReports() {
     });
   }));
 }
+
+// ---------- Churches ----------
+const LETTERS = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+const newCode = () => Array.from(crypto.getRandomValues(new Uint32Array(6)), (n) => LETTERS[n % LETTERS.length]).join('');
+async function person(email) {
+  const s = await getDocs(query(collection(db, 'users'), where('email', '==', email.trim().toLowerCase())));
+  if (s.empty) throw new Error(`No account with the email ${email.trim()} yet. Ask them to create one in the app first.`);
+  return { uid: s.docs[0].id, name: s.docs[0].data().name || 'Leader' };
+}
+function watchChurches() {
+  unsub.push(onSnapshot(collection(db, 'churches'), (s) => {
+    $('chs').innerHTML = s.docs.map((d) => { const c = d.data(); return `<div class="card"><p><b>${esc(c.name)}</b> · ${esc(c.place)} · ${c.members.length} people<br>Code: <b>${esc(c.code)}</b><br><span class="meta">Pastor: ${esc(c.names[c.pastor])} · Leaders: ${c.leaders.map((u) => esc(c.names[u])).join(', ')}</span></p>
+      <div class="row"><input id="le-${d.id}" type="email" placeholder="Another leader's email" style="max-width:280px"><button class="ghost" data-lead="${d.id}">Add leader</button></div>
+      ${c.leaders.filter((u) => u !== c.pastor).map((u) => `<button class="ghost" data-unlead="${d.id}/${u}">${esc(c.names[u])} is no longer a leader</button>`).join('')}<button class="bad" data-close="${d.id}">Close this church page</button></div>`; }).join('') || '<p class="meta">No churches yet.</p>';
+    const ch = (id) => s.docs.find((d) => d.id === id);
+    const on = (attr, f) => $('chs').querySelectorAll(`button[data-${attr}]`).forEach((b) => b.onclick = async () => { try { await f(b.dataset[attr]); } catch (e) { alert(e.message); } });
+    on('lead', async (id) => { const p = await person($('le-' + id).value); await updateDoc(ch(id).ref, { leaders: arrayUnion(p.uid), members: arrayUnion(p.uid), [`names.${p.uid}`]: p.name }); });
+    on('unlead', async (k) => { const [id, u] = k.split('/'); if (confirm('They stay in the church as a member. Carry on?')) await updateDoc(ch(id).ref, { leaders: ch(id).data().leaders.filter((x) => x !== u) }); });
+    on('close', async (id) => { if (!confirm('Close this church page for everybody? They lose it straight away and it cannot be undone. Its old messages can then be read by nobody, but must still be erased in the Firebase console.')) return; const b = writeBatch(db); b.delete(doc(db, 'churchCodes', ch(id).data().code)); b.delete(ch(id).ref); await b.commit(); });
+  }, (e) => $('chs').textContent = e.message));
+}
+$('chadd').onclick = async () => {
+  const say = (t) => $('chmsg').textContent = t, name = $('chname').value.trim();
+  if (!name || !$('chpastor').value.trim() || !$('chsecond').value.trim()) return say('Fill in the church, the pastor and the second leader.');
+  $('chadd').disabled = true;
+  try {
+    const a = await person($('chpastor').value), b = await person($('chsecond').value);
+    if (a.uid === b.uid) throw new Error('The pastor and the second leader must be two people.');
+    let code = newCode(); while ((await getDoc(doc(db, 'churchCodes', code))).exists() || (await getDoc(doc(db, 'circleCodes', code))).exists()) code = newCode();
+    const ref = doc(collection(db, 'churches')), batch = writeBatch(db);
+    batch.set(ref, { name, place: $('chplace').value.trim(), pastor: a.uid, leaders: [a.uid, b.uid], members: [a.uid, b.uid], names: { [a.uid]: a.name, [b.uid]: b.name }, code, createdAt: serverTimestamp() });
+    batch.set(doc(db, 'churchCodes', code), { church: ref.id, name });
+    await batch.commit();
+    say(`Open. The code is ${code}.`); ['chname', 'chplace', 'chpastor', 'chsecond'].forEach((i) => $(i).value = '');
+  } catch (e) { say(e.message); }
+  $('chadd').disabled = false;
+};
 
 // ---------- Team ----------
 function watchTeam() {

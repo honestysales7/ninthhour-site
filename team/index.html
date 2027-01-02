@@ -74,7 +74,7 @@
     <section id="ch" class="hide">
       <div class="card"><h3>Open a church page</h3><p class="meta">Speak to the pastor first. The pastor and the second leader each need an account in the Ninth Hour app before you add them. Then give the code to the pastor: members type it in the app, and a leader lets them in. You cannot read a church's messages.</p>
         <input id="chname" maxlength="80" placeholder="Church name"><br><br><input id="chplace" maxlength="60" placeholder="Town"><br><br>
-        <input id="chpastor" type="email" placeholder="Pastor's email"><br><br><input id="chsecond" type="email" placeholder="Second leader's email">
+        <input id="chpastor" type="email" placeholder="Pastor's email"><br><br><input id="chsecond" type="email" placeholder="Second leader's email (leave empty only for a made-up test church)">
         <button id="chadd">Open the page</button><p id="chmsg" class="meta"></p></div>
       <div id="chs"></div>
     </section>
@@ -274,14 +274,15 @@ function watchChurches() {
 }
 $('chadd').onclick = async () => {
   const say = (t) => $('chmsg').textContent = t, name = $('chname').value.trim();
-  if (!name || !$('chpastor').value.trim() || !$('chsecond').value.trim()) return say('Fill in the church, the pastor and the second leader.');
+  if (!name || !$('chpastor').value.trim()) return say('Fill in the church and the pastor.');
+  if (!$('chsecond').value.trim() && !confirm('No second leader? That is only for a made-up test church. A real church needs two, so that members can write to somebody else about the pastor.')) return;
   $('chadd').disabled = true;
   try {
-    const a = await person($('chpastor').value), b = await person($('chsecond').value);
-    if (a.uid === b.uid) throw new Error('The pastor and the second leader must be two people.');
+    const a = await person($('chpastor').value), b = $('chsecond').value.trim() ? await person($('chsecond').value) : null;
+    if (b && a.uid === b.uid) throw new Error('The pastor and the second leader must be two people.');
     let code = newCode(); while ((await getDoc(doc(db, 'churchCodes', code))).exists() || (await getDoc(doc(db, 'circleCodes', code))).exists()) code = newCode();
     const ref = doc(collection(db, 'churches')), batch = writeBatch(db);
-    batch.set(ref, { name, place: $('chplace').value.trim(), pastor: a.uid, leaders: [a.uid, b.uid], members: [a.uid, b.uid], names: { [a.uid]: a.name, [b.uid]: b.name }, code, createdAt: serverTimestamp() });
+    batch.set(ref, { name, place: $('chplace').value.trim(), pastor: a.uid, leaders: b ? [a.uid, b.uid] : [a.uid], members: b ? [a.uid, b.uid] : [a.uid], names: { [a.uid]: a.name, ...(b ? { [b.uid]: b.name } : {}) }, code, createdAt: serverTimestamp() });
     batch.set(doc(db, 'churchCodes', code), { church: ref.id, name });
     await batch.commit();
     say(`Open. The code is ${code}.`); ['chname', 'chplace', 'chpastor', 'chsecond'].forEach((i) => $(i).value = '');
